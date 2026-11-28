@@ -2,7 +2,7 @@
  "admins": [],
  "teams": [
   {
-   "id": "HLgvZXR7_c",
+   "id": "miqYlLEjJe",
    "name": "Borussia Dortmund",
    "shortName": "Dortmund",
    "tag": "BVB",
@@ -15,10 +15,10 @@
    "description": "",
    "slug": "borussia-dortmund",
    "active": true,
-   "createdAt": "2026-11-24T07:22:02.121Z"
+   "createdAt": "2026-11-28T22:17:46.312Z"
   },
   {
-   "id": "she7D7tktK",
+   "id": "dAU7f_xfOl",
    "name": "Real Madrid",
    "shortName": "Real Madrid",
    "tag": "RMA",
@@ -31,10 +31,10 @@
    "description": "",
    "slug": "real-madrid",
    "active": true,
-   "createdAt": "2026-11-24T07:22:02.122Z"
+   "createdAt": "2026-11-28T22:17:46.312Z"
   },
   {
-   "id": "PIb0UhzsMa",
+   "id": "uNpSd3gzM3",
    "name": "Barcelona",
    "shortName": "Barcelona",
    "tag": "FCB",
@@ -47,10 +47,10 @@
    "description": "",
    "slug": "barcelona",
    "active": true,
-   "createdAt": "2026-11-24T07:22:02.122Z"
+   "createdAt": "2026-11-28T22:17:46.312Z"
   },
   {
-   "id": "v7tkqAxSDm",
+   "id": "6pK8hsoDHS",
    "name": "Paris Saint-Germain",
    "shortName": "PSG",
    "tag": "PSG",
@@ -63,11 +63,11 @@
    "description": "",
    "slug": "paris-saint-germain",
    "active": true,
-   "createdAt": "2026-11-24T07:22:02.122Z",
+   "createdAt": "2026-11-28T22:17:46.312Z",
    "goalResetRound": 2
   },
   {
-   "id": "9OFjDvUpq-",
+   "id": "W5UWC79tOv",
    "name": "AC Milan",
    "shortName": "AC Milan",
    "tag": "ACM",
@@ -80,10 +80,10 @@
    "description": "",
    "slug": "ac-milan",
    "active": true,
-   "createdAt": "2026-11-24T07:22:02.122Z"
+   "createdAt": "2026-11-28T22:17:46.312Z"
   },
   {
-   "id": "EBbaHWs3jH",
+   "id": "rg78sKrXt7",
    "name": "Manchester United",
    "shortName": "Man United",
    "tag": "MUN",
@@ -96,10 +96,10 @@
    "description": "",
    "slug": "manchester-united",
    "active": true,
-   "createdAt": "2026-11-24T07:22:02.122Z"
+   "createdAt": "2026-11-28T22:17:46.312Z"
   },
   {
-   "id": "NizdaHvSyr",
+   "id": "YxCiDrNTnK",
    "name": "Chelsea",
    "shortName": "Chelsea",
    "tag": "CHE",
@@ -112,10 +112,10 @@
    "description": "",
    "slug": "chelsea",
    "active": true,
-   "createdAt": "2026-11-24T07:22:02.122Z"
+   "createdAt": "2026-11-28T22:17:46.312Z"
   },
   {
-   "id": "vHa7-cy0eH",
+   "id": "S2oi42eoZB",
    "name": "Inter Milan",
    "shortName": "Inter",
    "tag": "INT",
@@ -128,18 +128,18 @@
    "description": "",
    "slug": "inter-milan",
    "active": true,
-   "createdAt": "2026-11-24T07:22:02.123Z",
+   "createdAt": "2026-11-28T22:17:46.312Z",
    "goalResetRound": 1
   }
  ],
  "players": [
   {
-   "id": "iXGoY_iyRd",
-   "name": "🇮🇱",
+   "id": "eg9_EtqdBX",
+   "name": "Northpole",
    "discordId": "",
-   "roblox": "",
-   "teamId": "9OFjDvUpq-",
-   "position": "",
+   "roblox": "V4LNW",
+   "teamId": "W5UWC79tOv",
+   "position": "CF",
    "number": "",
    "base": {
     "goals": 0,
@@ -149,14 +149,14 @@
     "saves": 0
    },
    "active": true,
-   "createdAt": "2026-11-06T13:56:00.000Z"
+   "createdAt": "2026-11-06T05:56:00.000Z"
   },
   {
-   "id": "FW7oW0LSlx",
+   "id": "BGjQK3iZ9t",
    "name": "xzamxr",
    "discordId": "",
    "roblox": "Xzamxr",
-   "teamId": "9OFjDvUpq-",
+   "teamId": "W5UWC79tOv",
    "position": "",
    "number": "",
    "base": {
@@ -167,15 +167,15 @@
     "saves": 0
    },
    "active": true,
-   "createdAt": "2026-11-06T13:56:00.000Z"
+   "createdAt": "2026-11-06T05:56:00.000Z"
   },
   {
-   "id": "yhcjRxXDBw",
+   "id": "dZ7-9clv9w",
    "name": "Cure",
    "discordId": "",
    "roblox": "TheOne_Cure",
-   "teamId": "9OFjDvUpq-",
-   "position": "",
+   "teamId": "W5UWC79tOv",
+   "position": "RF",
    "number": "",
    "base": {
     "goals": 0,
@@ -185,14 +185,14 @@
     "saves": 0
    },
    "active": true,
-   "createdAt": "2026-11-06T13:56:00.000Z"
+   "createdAt": "2026-11-06T05:56:00.000Z"
   },
   {
-   "id": "XE2I7IpE4Z",
+   "id": "UV4o7zK9R1",
    "name": "slash",
    "discordId": "",
    "roblox": "patataconyuca",
-   "teamId": "9OFjDvUpq-",
+   "teamId": "W5UWC79tOv",
    "position": "",
    "number": "",
    "base": {
@@ -203,14 +203,14 @@
     "saves": 0
    },
    "active": true,
-   "createdAt": "2026-11-06T13:56:00.000Z"
+   "createdAt": "2026-11-06T05:56:00.000Z"
   },
   {
-   "id": "3BGoHIKXFP",
+   "id": "HLLieD6Cqz",
    "name": "kuzan",
    "discordId": "",
    "roblox": "shootgone777",
-   "teamId": "9OFjDvUpq-",
+   "teamId": "W5UWC79tOv",
    "position": "",
    "number": "",
    "base": {
@@ -221,15 +221,15 @@
     "saves": 0
    },
    "active": true,
-   "createdAt": "2026-11-06T13:56:00.000Z"
+   "createdAt": "2026-11-06T05:56:00.000Z"
   },
   {
-   "id": "ravFd1RmCF",
+   "id": "ThDesdhzQM",
    "name": "Guti",
    "discordId": "",
    "roblox": "G_utii",
-   "teamId": "9OFjDvUpq-",
-   "position": "",
+   "teamId": "W5UWC79tOv",
+   "position": "CM",
    "number": "",
    "base": {
     "goals": 0,
@@ -239,15 +239,15 @@
     "saves": 0
    },
    "active": true,
-   "createdAt": "2026-11-06T13:56:00.000Z"
+   "createdAt": "2026-11-06T05:56:00.000Z"
   },
   {
-   "id": "p8q1rS_d6j",
+   "id": "BdooYcF0Jr",
    "name": "yogi",
    "discordId": "",
    "roblox": "F000TYY",
-   "teamId": "9OFjDvUpq-",
-   "position": "",
+   "teamId": "W5UWC79tOv",
+   "position": "LB",
    "number": "",
    "base": {
     "goals": 0,
@@ -257,14 +257,14 @@
     "saves": 0
    },
    "active": true,
-   "createdAt": "2026-11-06T13:56:00.000Z"
+   "createdAt": "2026-11-06T05:56:00.000Z"
   },
   {
-   "id": "Lxhy1_9m4D",
+   "id": "7nh5fAupp0",
    "name": "unknown-user (AC Milan)",
    "discordId": "",
    "roblox": "",
-   "teamId": "9OFjDvUpq-",
+   "teamId": "W5UWC79tOv",
    "position": "",
    "number": "",
    "base": {
@@ -275,14 +275,14 @@
     "saves": 0
    },
    "active": true,
-   "createdAt": "2026-11-06T13:56:00.000Z"
+   "createdAt": "2026-11-06T05:56:00.000Z"
   },
   {
-   "id": "L10JBXhnnl",
+   "id": "aNftldOlsH",
    "name": "Neshee",
    "discordId": "",
    "roblox": "xxSlashee",
-   "teamId": "EBbaHWs3jH",
+   "teamId": "rg78sKrXt7",
    "position": "",
    "number": "",
    "base": {
@@ -293,14 +293,14 @@
     "saves": 0
    },
    "active": true,
-   "createdAt": "2026-11-06T13:56:00.000Z"
+   "createdAt": "2026-11-06T05:56:00.000Z"
   },
   {
-   "id": "-MRb1BR12u",
+   "id": "WvgR0p4h2D",
    "name": "CrossFIT",
    "discordId": "",
    "roblox": "",
-   "teamId": "EBbaHWs3jH",
+   "teamId": "rg78sKrXt7",
    "position": "",
    "number": "",
    "base": {
@@ -311,14 +311,14 @@
     "saves": 0
    },
    "active": true,
-   "createdAt": "2026-11-06T13:56:00.000Z"
+   "createdAt": "2026-11-06T05:56:00.000Z"
   },
   {
-   "id": "3xYMvfZUIk",
+   "id": "IJmQD51j66",
    "name": "blud",
    "discordId": "",
    "roblox": "Robloxian98954639",
-   "teamId": "EBbaHWs3jH",
+   "teamId": "rg78sKrXt7",
    "position": "",
    "number": "",
    "base": {
@@ -329,14 +329,14 @@
     "saves": 0
    },
    "active": true,
-   "createdAt": "2026-11-06T13:56:00.000Z"
+   "createdAt": "2026-11-06T05:56:00.000Z"
   },
   {
-   "id": "E0eg6K2jZi",
+   "id": "EqZNEfbsEF",
    "name": "Vxbr4",
    "discordId": "",
    "roblox": "vxbr4",
-   "teamId": "EBbaHWs3jH",
+   "teamId": "rg78sKrXt7",
    "position": "",
    "number": "",
    "base": {
@@ -347,14 +347,14 @@
     "saves": 0
    },
    "active": true,
-   "createdAt": "2026-11-06T13:56:00.000Z"
+   "createdAt": "2026-11-06T05:56:00.000Z"
   },
   {
-   "id": "jiTUSsxslr",
+   "id": "OBBI-pwo_o",
    "name": "Texis",
    "discordId": "",
    "roblox": "SlashRTexis",
-   "teamId": "EBbaHWs3jH",
+   "teamId": "rg78sKrXt7",
    "position": "",
    "number": "",
    "base": {
@@ -365,14 +365,14 @@
     "saves": 0
    },
    "active": true,
-   "createdAt": "2026-11-06T13:56:00.000Z"
+   "createdAt": "2026-11-06T05:56:00.000Z"
   },
   {
-   "id": "ULc1yKct3g",
+   "id": "v2C1AA2bXZ",
    "name": "Ryukkj",
    "discordId": "",
    "roblox": "yRyu9x",
-   "teamId": "EBbaHWs3jH",
+   "teamId": "rg78sKrXt7",
    "position": "",
    "number": "",
    "base": {
@@ -383,14 +383,14 @@
     "saves": 0
    },
    "active": true,
-   "createdAt": "2026-11-06T13:56:00.000Z"
+   "createdAt": "2026-11-06T05:56:00.000Z"
   },
   {
-   "id": "KnmFqdab61",
+   "id": "tesR-sY6jZ",
    "name": "yNoel4x",
    "discordId": "",
    "roblox": "",
-   "teamId": "EBbaHWs3jH",
+   "teamId": "rg78sKrXt7",
    "position": "",
    "number": "",
    "base": {
@@ -401,14 +401,14 @@
     "saves": 0
    },
    "active": true,
-   "createdAt": "2026-11-06T13:56:00.000Z"
+   "createdAt": "2026-11-06T05:56:00.000Z"
   },
   {
-   "id": "0h6NwMm80v",
+   "id": "OkKSak8RlP",
    "name": "VITOR SARROP GK🧤",
    "discordId": "",
    "roblox": "",
-   "teamId": "EBbaHWs3jH",
+   "teamId": "rg78sKrXt7",
    "position": "",
    "number": "",
    "base": {
@@ -419,14 +419,14 @@
     "saves": 0
    },
    "active": true,
-   "createdAt": "2026-11-06T13:56:00.000Z"
+   "createdAt": "2026-11-06T05:56:00.000Z"
   },
   {
-   "id": "0dm8uZ8MMX",
+   "id": "EqfgNvTktP",
    "name": "williamamus",
    "discordId": "",
    "roblox": "zheytgf",
-   "teamId": "HLgvZXR7_c",
+   "teamId": "miqYlLEjJe",
    "position": "",
    "number": "",
    "base": {
@@ -437,15 +437,15 @@
     "saves": 0
    },
    "active": true,
-   "createdAt": "2026-11-09T03:11:00.000Z"
+   "createdAt": "2026-11-08T19:11:00.000Z"
   },
   {
-   "id": "nKFmEGIAQr",
+   "id": "TVtypr-ey0",
    "name": "zzeerrooxx_",
    "discordId": "",
    "roblox": "",
-   "teamId": "HLgvZXR7_c",
-   "position": "",
+   "teamId": "miqYlLEjJe",
+   "position": "CM/LF",
    "number": "",
    "base": {
     "goals": 0,
@@ -455,14 +455,14 @@
     "saves": 0
    },
    "active": true,
-   "createdAt": "2026-11-09T03:11:00.000Z"
+   "createdAt": "2026-11-08T19:11:00.000Z"
   },
   {
-   "id": "Rj5pqepgfE",
+   "id": "S6LPbLY7yR",
    "name": "red1zk",
    "discordId": "",
    "roblox": "Red_RobloxTeOdio",
-   "teamId": "HLgvZXR7_c",
+   "teamId": "miqYlLEjJe",
    "position": "",
    "number": "",
    "base": {
@@ -473,14 +473,14 @@
     "saves": 0
    },
    "active": true,
-   "createdAt": "2026-11-09T03:11:00.000Z"
+   "createdAt": "2026-11-08T19:11:00.000Z"
   },
   {
-   "id": "4yUz1-1LOm",
+   "id": "isw5eURtr_",
    "name": "ttnokia",
    "discordId": "",
    "roblox": "rip_zoro17812",
-   "teamId": "HLgvZXR7_c",
+   "teamId": "miqYlLEjJe",
    "position": "",
    "number": "",
    "base": {
@@ -491,15 +491,15 @@
     "saves": 0
    },
    "active": true,
-   "createdAt": "2026-11-09T03:11:00.000Z"
+   "createdAt": "2026-11-08T19:11:00.000Z"
   },
   {
-   "id": "trXay1ZIIg",
+   "id": "orEv6D9tHB",
    "name": "KR_Snowy",
    "discordId": "",
    "roblox": "Snxwyloafa",
-   "teamId": "HLgvZXR7_c",
-   "position": "",
+   "teamId": "uNpSd3gzM3",
+   "position": "GK",
    "number": "",
    "base": {
     "goals": 0,
@@ -509,14 +509,14 @@
     "saves": 0
    },
    "active": true,
-   "createdAt": "2026-11-09T03:11:00.000Z"
+   "createdAt": "2026-11-08T19:11:00.000Z"
   },
   {
-   "id": "a3aNmYA3n5",
+   "id": "d7U2UPWdW_",
    "name": "ZIUTEK",
    "discordId": "",
    "roblox": "zygzusiek",
-   "teamId": "HLgvZXR7_c",
+   "teamId": "miqYlLEjJe",
    "position": "",
    "number": "",
    "base": {
@@ -527,14 +527,14 @@
     "saves": 0
    },
    "active": true,
-   "createdAt": "2026-11-09T03:11:00.000Z"
+   "createdAt": "2026-11-08T19:11:00.000Z"
   },
   {
-   "id": "GPfptAA7e7",
+   "id": "cXg5UbiHhS",
    "name": "leoxpe",
    "discordId": "",
    "roblox": "",
-   "teamId": "HLgvZXR7_c",
+   "teamId": "miqYlLEjJe",
    "position": "",
    "number": "",
    "base": {
@@ -545,14 +545,14 @@
     "saves": 0
    },
    "active": true,
-   "createdAt": "2026-11-09T03:11:00.000Z"
+   "createdAt": "2026-11-08T19:11:00.000Z"
   },
   {
-   "id": "vjryd_fzj8",
+   "id": "1FZg4T1HDC",
    "name": "vqk",
    "discordId": "",
    "roblox": "olegmaster42",
-   "teamId": "she7D7tktK",
+   "teamId": "dAU7f_xfOl",
    "position": "",
    "number": "",
    "base": {
@@ -563,14 +563,14 @@
     "saves": 0
    },
    "active": true,
-   "createdAt": "2026-11-09T03:11:00.000Z"
+   "createdAt": "2026-11-08T19:11:00.000Z"
   },
   {
-   "id": "P3IJ_2zWYu",
+   "id": "uxuB1obqF6",
    "name": "Mizu",
    "discordId": "",
    "roblox": "El_Anayaaa",
-   "teamId": "she7D7tktK",
+   "teamId": "dAU7f_xfOl",
    "position": "",
    "number": "",
    "base": {
@@ -581,15 +581,15 @@
     "saves": 0
    },
    "active": true,
-   "createdAt": "2026-11-09T03:11:00.000Z"
+   "createdAt": "2026-11-08T19:11:00.000Z"
   },
   {
-   "id": "2geD6DOgQL",
+   "id": "iw5B739Ewx",
    "name": "Robot_kubiki",
    "discordId": "",
    "roblox": "Robot2001_rubbit",
-   "teamId": "she7D7tktK",
-   "position": "",
+   "teamId": "6pK8hsoDHS",
+   "position": "CF",
    "number": "",
    "base": {
     "goals": 0,
@@ -599,15 +599,15 @@
     "saves": 0
    },
    "active": true,
-   "createdAt": "2026-11-09T03:11:00.000Z"
+   "createdAt": "2026-11-08T19:11:00.000Z"
   },
   {
-   "id": "MdUtD73jHs",
+   "id": "zccGUJQrXX",
    "name": "Abyss9",
    "discordId": "",
    "roblox": "yakday678",
-   "teamId": "she7D7tktK",
-   "position": "",
+   "teamId": "dAU7f_xfOl",
+   "position": "RF",
    "number": "",
    "base": {
     "goals": 0,
@@ -617,14 +617,14 @@
     "saves": 0
    },
    "active": true,
-   "createdAt": "2026-11-09T03:11:00.000Z"
+   "createdAt": "2026-11-08T19:11:00.000Z"
   },
   {
-   "id": "DlX9294-mT",
+   "id": "-Em6SSvqAU",
    "name": "Rio",
    "discordId": "",
    "roblox": "diyarfanb0y",
-   "teamId": "she7D7tktK",
+   "teamId": "dAU7f_xfOl",
    "position": "",
    "number": "",
    "base": {
@@ -635,14 +635,14 @@
     "saves": 0
    },
    "active": true,
-   "createdAt": "2026-11-09T03:11:00.000Z"
+   "createdAt": "2026-11-08T19:11:00.000Z"
   },
   {
-   "id": "EJvB3wuVzr",
+   "id": "d-apze4z1y",
    "name": "Valery",
    "discordId": "",
    "roblox": "HIBIKll",
-   "teamId": "she7D7tktK",
+   "teamId": "dAU7f_xfOl",
    "position": "",
    "number": "",
    "base": {
@@ -653,14 +653,14 @@
     "saves": 0
    },
    "active": true,
-   "createdAt": "2026-11-09T03:11:00.000Z"
+   "createdAt": "2026-11-08T19:11:00.000Z"
   },
   {
-   "id": "omWnhCKZnu",
+   "id": "553FRj50sZ",
    "name": "Santzware",
    "discordId": "",
    "roblox": "santi_241134",
-   "teamId": "she7D7tktK",
+   "teamId": "dAU7f_xfOl",
    "position": "",
    "number": "",
    "base": {
@@ -671,14 +671,14 @@
     "saves": 0
    },
    "active": true,
-   "createdAt": "2026-11-09T03:11:00.000Z"
+   "createdAt": "2026-11-08T19:11:00.000Z"
   },
   {
-   "id": "FNek9E_08L",
+   "id": "b5uMIzU3oe",
    "name": "netfetcher",
    "discordId": "",
    "roblox": "",
-   "teamId": "she7D7tktK",
+   "teamId": "dAU7f_xfOl",
    "position": "",
    "number": "",
    "base": {
@@ -689,14 +689,14 @@
     "saves": 0
    },
    "active": true,
-   "createdAt": "2026-11-09T03:11:00.000Z"
+   "createdAt": "2026-11-08T19:11:00.000Z"
   },
   {
-   "id": "phhRLCweWl",
+   "id": "6uzhYgKfYM",
    "name": "Crazy_Normal",
    "discordId": "",
    "roblox": "Fullynormal2",
-   "teamId": "she7D7tktK",
+   "teamId": "dAU7f_xfOl",
    "position": "",
    "number": "",
    "base": {
@@ -707,15 +707,15 @@
     "saves": 0
    },
    "active": true,
-   "createdAt": "2026-11-09T03:11:00.000Z"
+   "createdAt": "2026-11-08T19:11:00.000Z"
   },
   {
-   "id": "BzoXKprlTH",
+   "id": "ufifVQXebg",
    "name": "xeerien",
    "discordId": "",
    "roblox": "",
-   "teamId": "she7D7tktK",
-   "position": "",
+   "teamId": "dAU7f_xfOl",
+   "position": "RB",
    "number": "",
    "base": {
     "goals": 0,
@@ -725,14 +725,14 @@
     "saves": 0
    },
    "active": true,
-   "createdAt": "2026-11-09T03:11:00.000Z"
+   "createdAt": "2026-11-08T19:11:00.000Z"
   },
   {
-   "id": "SZ4oYHmtOc",
+   "id": "bo6qcirjGO",
    "name": "fico",
    "discordId": "",
    "roblox": "ficoRiper",
-   "teamId": "she7D7tktK",
+   "teamId": "dAU7f_xfOl",
    "position": "",
    "number": "",
    "base": {
@@ -743,15 +743,15 @@
     "saves": 0
    },
    "active": true,
-   "createdAt": "2026-11-09T03:11:00.000Z"
+   "createdAt": "2026-11-08T19:11:00.000Z"
   },
   {
-   "id": "jfWooOgyFb",
+   "id": "8mqO6OH4Nt",
    "name": "qwps",
    "discordId": "",
    "roblox": "MYC4SHB0X",
-   "teamId": "NizdaHvSyr",
-   "position": "",
+   "teamId": "YxCiDrNTnK",
+   "position": "RF",
    "number": "",
    "base": {
     "goals": 0,
@@ -761,15 +761,15 @@
     "saves": 0
    },
    "active": true,
-   "createdAt": "2026-11-12T01:41:00.000Z"
+   "createdAt": "2026-11-11T17:41:00.000Z"
   },
   {
-   "id": "1xsAlc0--H",
+   "id": "hdPjbVOPHl",
    "name": "awex",
    "discordId": "",
    "roblox": "asvwex",
-   "teamId": "NizdaHvSyr",
-   "position": "",
+   "teamId": "YxCiDrNTnK",
+   "position": "GK",
    "number": "",
    "base": {
     "goals": 0,
@@ -779,15 +779,15 @@
     "saves": 0
    },
    "active": true,
-   "createdAt": "2026-11-12T01:41:00.000Z"
+   "createdAt": "2026-11-11T17:41:00.000Z"
   },
   {
-   "id": "1_xXfI7R-k",
+   "id": "8BF38BOHZ-",
    "name": "Domates",
    "discordId": "",
    "roblox": "kaya4513",
-   "teamId": "NizdaHvSyr",
-   "position": "",
+   "teamId": "YxCiDrNTnK",
+   "position": "LF",
    "number": "",
    "base": {
     "goals": 0,
@@ -797,15 +797,15 @@
     "saves": 0
    },
    "active": true,
-   "createdAt": "2026-11-12T01:41:00.000Z"
+   "createdAt": "2026-11-11T17:41:00.000Z"
   },
   {
-   "id": "THp2qCG5o0",
+   "id": "l8ZuUNDjSq",
    "name": "Winny",
    "discordId": "",
    "roblox": "Winnyfrancais",
-   "teamId": "NizdaHvSyr",
-   "position": "",
+   "teamId": "YxCiDrNTnK",
+   "position": "CF",
    "number": "",
    "base": {
     "goals": 0,
@@ -815,14 +815,14 @@
     "saves": 0
    },
    "active": true,
-   "createdAt": "2026-11-12T01:41:00.000Z"
+   "createdAt": "2026-11-11T17:41:00.000Z"
   },
   {
-   "id": "thnhqQCIvu",
+   "id": "8PfJXPY6p7",
    "name": "josehh556hh",
    "discordId": "",
    "roblox": "",
-   "teamId": "NizdaHvSyr",
+   "teamId": "YxCiDrNTnK",
    "position": "",
    "number": "",
    "base": {
@@ -833,15 +833,15 @@
     "saves": 0
    },
    "active": true,
-   "createdAt": "2026-11-12T01:41:00.000Z"
+   "createdAt": "2026-11-11T17:41:00.000Z"
   },
   {
-   "id": "08lPuANsan",
+   "id": "jL-iUkIGI6",
    "name": "RH01",
    "discordId": "",
    "roblox": "callofnooby7",
-   "teamId": "NizdaHvSyr",
-   "position": "",
+   "teamId": "YxCiDrNTnK",
+   "position": "RB",
    "number": "",
    "base": {
     "goals": 0,
@@ -851,15 +851,15 @@
     "saves": 0
    },
    "active": true,
-   "createdAt": "2026-11-12T01:41:00.000Z"
+   "createdAt": "2026-11-11T17:41:00.000Z"
   },
   {
-   "id": "l_OP0D-VuA",
+   "id": "Z955zLfMwj",
    "name": "WhoAreYou",
    "discordId": "",
    "roblox": "hiyourese",
-   "teamId": "NizdaHvSyr",
-   "position": "",
+   "teamId": "6pK8hsoDHS",
+   "position": "RB",
    "number": "",
    "base": {
     "goals": 0,
@@ -869,14 +869,14 @@
     "saves": 0
    },
    "active": true,
-   "createdAt": "2026-11-12T01:41:00.000Z"
+   "createdAt": "2026-11-11T17:41:00.000Z"
   },
   {
-   "id": "p82HPk60aD",
+   "id": "rIKByWN-o7",
    "name": "MARC",
    "discordId": "",
    "roblox": "MarcSR492012",
-   "teamId": "vHa7-cy0eH",
+   "teamId": "S2oi42eoZB",
    "position": "",
    "number": "",
    "base": {
@@ -887,14 +887,14 @@
     "saves": 0
    },
    "active": true,
-   "createdAt": "2026-11-12T01:41:00.000Z"
+   "createdAt": "2026-11-11T17:41:00.000Z"
   },
   {
-   "id": "EgoUgGLOt9",
+   "id": "IYewPqzDTr",
    "name": "Vexintii",
    "discordId": "",
    "roblox": "",
-   "teamId": "vHa7-cy0eH",
+   "teamId": "S2oi42eoZB",
    "position": "",
    "number": "",
    "base": {
@@ -905,14 +905,14 @@
     "saves": 0
    },
    "active": true,
-   "createdAt": "2026-11-12T01:41:00.000Z"
+   "createdAt": "2026-11-11T17:41:00.000Z"
   },
   {
-   "id": "3TqtHncEWd",
+   "id": "mprP83LP3x",
    "name": "tekky",
    "discordId": "",
    "roblox": "10kingfromsea3",
-   "teamId": "vHa7-cy0eH",
+   "teamId": "S2oi42eoZB",
    "position": "",
    "number": "",
    "base": {
@@ -923,14 +923,14 @@
     "saves": 0
    },
    "active": true,
-   "createdAt": "2026-11-12T01:41:00.000Z"
+   "createdAt": "2026-11-11T17:41:00.000Z"
   },
   {
-   "id": "RuYBkK3xC6",
-   "name": "unknown-user (Inter Milan)",
+   "id": "ayIhMyU56t",
+   "name": "unknown-user (Inter)",
    "discordId": "",
    "roblox": "",
-   "teamId": "vHa7-cy0eH",
+   "teamId": "S2oi42eoZB",
    "position": "",
    "number": "",
    "base": {
@@ -941,14 +941,14 @@
     "saves": 0
    },
    "active": true,
-   "createdAt": "2026-11-12T01:41:00.000Z"
+   "createdAt": "2026-11-11T17:41:00.000Z"
   },
   {
-   "id": "FZD1c9o4u_",
+   "id": "UcT9rqjyZq",
    "name": "yGouzinn",
    "discordId": "",
    "roblox": "",
-   "teamId": "vHa7-cy0eH",
+   "teamId": "S2oi42eoZB",
    "position": "",
    "number": "",
    "base": {
@@ -959,14 +959,14 @@
     "saves": 0
    },
    "active": true,
-   "createdAt": "2026-11-12T01:41:00.000Z"
+   "createdAt": "2026-11-11T17:41:00.000Z"
   },
   {
-   "id": "CkREdy90fh",
+   "id": "xJqwEdDENa",
    "name": "Presi",
    "discordId": "",
    "roblox": "CHD201410",
-   "teamId": "vHa7-cy0eH",
+   "teamId": "S2oi42eoZB",
    "position": "",
    "number": "",
    "base": {
@@ -977,14 +977,14 @@
     "saves": 0
    },
    "active": true,
-   "createdAt": "2026-11-12T01:41:00.000Z"
+   "createdAt": "2026-11-11T17:41:00.000Z"
   },
   {
-   "id": "RNpQRck2wL",
+   "id": "y_MLMm-G4P",
    "name": "18pm",
    "discordId": "",
    "roblox": "iSo0Kr",
-   "teamId": "she7D7tktK",
+   "teamId": "dAU7f_xfOl",
    "position": "",
    "number": "",
    "base": {
@@ -995,15 +995,15 @@
     "saves": 0
    },
    "active": true,
-   "createdAt": "2026-11-15T07:27:00.000Z"
+   "createdAt": "2026-11-14T23:27:00.000Z"
   },
   {
-   "id": "kRcXbG4F-D",
+   "id": "cvB4G87m3z",
    "name": "Jav",
    "discordId": "",
    "roblox": "BH_jav",
-   "teamId": "she7D7tktK",
-   "position": "",
+   "teamId": "6pK8hsoDHS",
+   "position": "RF/CF",
    "number": "",
    "base": {
     "goals": 0,
@@ -1013,15 +1013,15 @@
     "saves": 0
    },
    "active": true,
-   "createdAt": "2026-11-15T07:27:00.000Z"
+   "createdAt": "2026-11-14T23:27:00.000Z"
   },
   {
-   "id": "NG8-zfkSZC",
+   "id": "HIdzjfw2UE",
    "name": "yum",
    "discordId": "",
    "roblox": "inviu3",
-   "teamId": "she7D7tktK",
-   "position": "",
+   "teamId": "YxCiDrNTnK",
+   "position": "LB",
    "number": "",
    "base": {
     "goals": 0,
@@ -1031,14 +1031,14 @@
     "saves": 0
    },
    "active": true,
-   "createdAt": "2026-11-15T07:27:00.000Z"
+   "createdAt": "2026-11-14T23:27:00.000Z"
   },
   {
-   "id": "y4hR9yXvvg",
+   "id": "E6z3UAaaeq",
    "name": "Sevhz",
    "discordId": "",
    "roblox": "",
-   "teamId": "she7D7tktK",
+   "teamId": "dAU7f_xfOl",
    "position": "",
    "number": "",
    "base": {
@@ -1049,14 +1049,14 @@
     "saves": 0
    },
    "active": true,
-   "createdAt": "2026-11-15T07:27:00.000Z"
+   "createdAt": "2026-11-14T23:27:00.000Z"
   },
   {
-   "id": "wl8JWgLJMS",
+   "id": "pwIVUEAtQd",
    "name": "RIP_SANJI",
    "discordId": "",
    "roblox": "Edubr458r",
-   "teamId": "she7D7tktK",
+   "teamId": "dAU7f_xfOl",
    "position": "",
    "number": "",
    "base": {
@@ -1067,14 +1067,14 @@
     "saves": 0
    },
    "active": true,
-   "createdAt": "2026-11-15T07:27:00.000Z"
+   "createdAt": "2026-11-14T23:27:00.000Z"
   },
   {
-   "id": "ahzyOaaGrY",
+   "id": "NIIOsdRgok",
    "name": "Slender",
    "discordId": "",
    "roblox": "superslender000s",
-   "teamId": "she7D7tktK",
+   "teamId": "dAU7f_xfOl",
    "position": "",
    "number": "",
    "base": {
@@ -1085,15 +1085,15 @@
     "saves": 0
    },
    "active": true,
-   "createdAt": "2026-11-15T07:27:00.000Z"
+   "createdAt": "2026-11-14T23:27:00.000Z"
   },
   {
-   "id": "35EId4IT4D",
+   "id": "BpUajn8J_Q",
    "name": "veixca",
    "discordId": "",
    "roblox": "",
-   "teamId": "she7D7tktK",
-   "position": "",
+   "teamId": "dAU7f_xfOl",
+   "position": "CM",
    "number": "",
    "base": {
     "goals": 0,
@@ -1103,15 +1103,15 @@
     "saves": 0
    },
    "active": true,
-   "createdAt": "2026-11-15T07:27:00.000Z"
+   "createdAt": "2026-11-14T23:27:00.000Z"
   },
   {
-   "id": "hiBx6_G0NE",
+   "id": "_tyn0vi2QJ",
    "name": "NEW_ARES",
    "discordId": "",
    "roblox": "mehmetefeee2022",
-   "teamId": "vHa7-cy0eH",
-   "position": "",
+   "teamId": "S2oi42eoZB",
+   "position": "LF/CF",
    "number": "",
    "base": {
     "goals": 0,
@@ -1121,15 +1121,15 @@
     "saves": 0
    },
    "active": true,
-   "createdAt": "2026-11-15T07:27:00.000Z"
+   "createdAt": "2026-11-14T23:27:00.000Z"
   },
   {
-   "id": "MClkDyyRn6",
+   "id": "GHQSPtxVFy",
    "name": "BJK_Hasars",
    "discordId": "",
    "roblox": "hAsAnHBjK1903",
-   "teamId": "vHa7-cy0eH",
-   "position": "",
+   "teamId": "S2oi42eoZB",
+   "position": "CF/LF",
    "number": "",
    "base": {
     "goals": 0,
@@ -1139,14 +1139,14 @@
     "saves": 0
    },
    "active": true,
-   "createdAt": "2026-11-15T07:27:00.000Z"
+   "createdAt": "2026-11-14T23:27:00.000Z"
   },
   {
-   "id": "tpAhcN4s2S",
+   "id": "B9Kzz94Exo",
    "name": "lord",
    "discordId": "",
    "roblox": "ManhuntRockLee",
-   "teamId": "vHa7-cy0eH",
+   "teamId": "S2oi42eoZB",
    "position": "",
    "number": "",
    "base": {
@@ -1157,15 +1157,15 @@
     "saves": 0
    },
    "active": true,
-   "createdAt": "2026-11-15T07:27:00.000Z"
+   "createdAt": "2026-11-14T23:27:00.000Z"
   },
   {
-   "id": "M0wHHnfFB8",
+   "id": "_0mUIPZYQA",
    "name": "Cristophere Karambus",
    "discordId": "",
    "roblox": "",
-   "teamId": "vHa7-cy0eH",
-   "position": "",
+   "teamId": "S2oi42eoZB",
+   "position": "LB",
    "number": "",
    "base": {
     "goals": 0,
@@ -1175,14 +1175,14 @@
     "saves": 0
    },
    "active": true,
-   "createdAt": "2026-11-15T07:27:00.000Z"
+   "createdAt": "2026-11-14T23:27:00.000Z"
   },
   {
-   "id": "157doMkFkD",
+   "id": "uOMhwV5y9X",
    "name": "Lkf7",
    "discordId": "",
    "roblox": "Robloxian474436416",
-   "teamId": "vHa7-cy0eH",
+   "teamId": "S2oi42eoZB",
    "position": "",
    "number": "",
    "base": {
@@ -1193,14 +1193,14 @@
     "saves": 0
    },
    "active": true,
-   "createdAt": "2026-11-15T07:27:00.000Z"
+   "createdAt": "2026-11-14T23:27:00.000Z"
   },
   {
-   "id": "cmm7LQSa9T",
+   "id": "rMSxjTqHDG",
    "name": "Sam",
    "discordId": "",
    "roblox": "eidveni",
-   "teamId": "vHa7-cy0eH",
+   "teamId": "S2oi42eoZB",
    "position": "",
    "number": "",
    "base": {
@@ -1211,14 +1211,14 @@
     "saves": 0
    },
    "active": true,
-   "createdAt": "2026-11-15T07:27:00.000Z"
+   "createdAt": "2026-11-14T23:27:00.000Z"
   },
   {
-   "id": "C9mgwv74Kh",
+   "id": "ekuL9ZG5l2",
    "name": "gioo",
    "discordId": "",
    "roblox": "giovanito_gamer123",
-   "teamId": "vHa7-cy0eH",
+   "teamId": "S2oi42eoZB",
    "position": "",
    "number": "",
    "base": {
@@ -1229,15 +1229,15 @@
     "saves": 0
    },
    "active": true,
-   "createdAt": "2026-11-15T07:27:00.000Z"
+   "createdAt": "2026-11-14T23:27:00.000Z"
   },
   {
-   "id": "EuzcUK_eiS",
+   "id": "p9eTPxB9PI",
    "name": "jvsplexx",
    "discordId": "",
    "roblox": "sllvrnn",
-   "teamId": "vHa7-cy0eH",
-   "position": "",
+   "teamId": "S2oi42eoZB",
+   "position": "RB",
    "number": "",
    "base": {
     "goals": 0,
@@ -1247,14 +1247,14 @@
     "saves": 0
    },
    "active": true,
-   "createdAt": "2026-11-15T07:27:00.000Z"
+   "createdAt": "2026-11-14T23:27:00.000Z"
   },
   {
-   "id": "v79zfEPjYz",
+   "id": "JXYX5K_eyd",
    "name": "Just",
    "discordId": "",
    "roblox": "J1xsmo",
-   "teamId": "vHa7-cy0eH",
+   "teamId": "S2oi42eoZB",
    "position": "",
    "number": "",
    "base": {
@@ -1265,15 +1265,15 @@
     "saves": 0
    },
    "active": true,
-   "createdAt": "2026-11-15T07:27:00.000Z"
+   "createdAt": "2026-11-14T23:27:00.000Z"
   },
   {
-   "id": "eAvniJg4IU",
+   "id": "7p4gi7MR_y",
    "name": "Xques",
    "discordId": "",
    "roblox": "YunaRikka1",
-   "teamId": "vHa7-cy0eH",
-   "position": "",
+   "teamId": "S2oi42eoZB",
+   "position": "GK",
    "number": "",
    "base": {
     "goals": 0,
@@ -1283,14 +1283,14 @@
     "saves": 0
    },
    "active": true,
-   "createdAt": "2026-11-15T07:27:00.000Z"
+   "createdAt": "2026-11-14T23:27:00.000Z"
   },
   {
-   "id": "nmIDnn1CiQ",
+   "id": "s6ZDLdyqP4",
    "name": "Razaryn",
    "discordId": "",
    "roblox": "",
-   "teamId": "EBbaHWs3jH",
+   "teamId": "rg78sKrXt7",
    "position": "",
    "number": "",
    "base": {
@@ -1301,14 +1301,14 @@
     "saves": 0
    },
    "active": true,
-   "createdAt": "2026-11-16T07:34:00.000Z"
+   "createdAt": "2026-11-15T23:34:00.000Z"
   },
   {
-   "id": "XpUbbtk75O",
+   "id": "FBfDyJSa4w",
    "name": "Kachuga",
    "discordId": "",
    "roblox": "gabrieltong31",
-   "teamId": "EBbaHWs3jH",
+   "teamId": "rg78sKrXt7",
    "position": "",
    "number": "",
    "base": {
@@ -1319,14 +1319,14 @@
     "saves": 0
    },
    "active": true,
-   "createdAt": "2026-11-16T07:34:00.000Z"
+   "createdAt": "2026-11-15T23:34:00.000Z"
   },
   {
-   "id": "N2eWxjGFAZ",
+   "id": "J2rG1Pcz1W",
    "name": "Loreee",
    "discordId": "",
    "roblox": "TheBlackElMejor",
-   "teamId": "EBbaHWs3jH",
+   "teamId": "rg78sKrXt7",
    "position": "",
    "number": "",
    "base": {
@@ -1337,14 +1337,14 @@
     "saves": 0
    },
    "active": true,
-   "createdAt": "2026-11-16T07:34:00.000Z"
+   "createdAt": "2026-11-15T23:34:00.000Z"
   },
   {
-   "id": "xn3cj5wNpE",
+   "id": "xmCZnHVXR2",
    "name": "Syr",
    "discordId": "",
    "roblox": "",
-   "teamId": "EBbaHWs3jH",
+   "teamId": "rg78sKrXt7",
    "position": "",
    "number": "",
    "base": {
@@ -1355,14 +1355,14 @@
     "saves": 0
    },
    "active": true,
-   "createdAt": "2026-11-16T07:34:00.000Z"
+   "createdAt": "2026-11-15T23:34:00.000Z"
   },
   {
-   "id": "qz1dffq9dH",
+   "id": "i7P8_8V-y_",
    "name": "chozanblud",
    "discordId": "",
    "roblox": "",
-   "teamId": "EBbaHWs3jH",
+   "teamId": "rg78sKrXt7",
    "position": "",
    "number": "",
    "base": {
@@ -1373,14 +1373,14 @@
     "saves": 0
    },
    "active": true,
-   "createdAt": "2026-11-16T07:34:00.000Z"
+   "createdAt": "2026-11-15T23:34:00.000Z"
   },
   {
-   "id": "UuQbeVbYMt",
+   "id": "qkd7stC1XX",
    "name": "lory",
    "discordId": "",
    "roblox": "Loryvx1",
-   "teamId": "v7tkqAxSDm",
+   "teamId": "6pK8hsoDHS",
    "position": "",
    "number": "",
    "base": {
@@ -1391,14 +1391,14 @@
     "saves": 0
    },
    "active": true,
-   "createdAt": "2026-11-16T07:34:00.000Z"
+   "createdAt": "2026-11-15T23:34:00.000Z"
   },
   {
-   "id": "bIb1XzXC4Q",
+   "id": "XYwgpjTSp7",
    "name": "KrkGusta",
    "discordId": "",
    "roblox": "GustavoGarciaA",
-   "teamId": "v7tkqAxSDm",
+   "teamId": "6pK8hsoDHS",
    "position": "",
    "number": "",
    "base": {
@@ -1409,14 +1409,14 @@
     "saves": 0
    },
    "active": true,
-   "createdAt": "2026-11-16T07:34:00.000Z"
+   "createdAt": "2026-11-15T23:34:00.000Z"
   },
   {
-   "id": "W9L177cW3j",
+   "id": "ptgBXOXFL9",
    "name": "GutiOwnsMe",
    "discordId": "",
    "roblox": "tearsfulldream",
-   "teamId": "v7tkqAxSDm",
+   "teamId": "6pK8hsoDHS",
    "position": "",
    "number": "",
    "base": {
@@ -1427,14 +1427,14 @@
     "saves": 0
    },
    "active": true,
-   "createdAt": "2026-11-16T07:34:00.000Z"
+   "createdAt": "2026-11-15T23:34:00.000Z"
   },
   {
-   "id": "eIZpXsmmUH",
-   "name": "jotapê",
+   "id": "UvJCzonXlb",
+   "name": "hoje é meu aniversário",
    "discordId": "",
    "roblox": "",
-   "teamId": "v7tkqAxSDm",
+   "teamId": "6pK8hsoDHS",
    "position": "",
    "number": "",
    "base": {
@@ -1445,15 +1445,15 @@
     "saves": 0
    },
    "active": true,
-   "createdAt": "2026-11-16T07:34:00.000Z"
+   "createdAt": "2026-11-15T23:34:00.000Z"
   },
   {
-   "id": "w5ffNNOH3H",
+   "id": "-Zg4Ws4nox",
    "name": "wyrez",
    "discordId": "",
    "roblox": "wyrezirve",
-   "teamId": "PIb0UhzsMa",
-   "position": "",
+   "teamId": "uNpSd3gzM3",
+   "position": "CF",
    "number": "",
    "base": {
     "goals": 0,
@@ -1463,15 +1463,15 @@
     "saves": 0
    },
    "active": true,
-   "createdAt": "2026-11-16T17:08:00.000Z"
+   "createdAt": "2026-11-16T09:08:00.000Z"
   },
   {
-   "id": "SUWIkdsJ0N",
+   "id": "BtL-b1jiQ2",
    "name": "Ronaldo",
    "discordId": "",
    "roblox": "MrHackCodTR",
-   "teamId": "PIb0UhzsMa",
-   "position": "",
+   "teamId": "uNpSd3gzM3",
+   "position": "RF",
    "number": "",
    "base": {
     "goals": 0,
@@ -1481,14 +1481,14 @@
     "saves": 0
    },
    "active": true,
-   "createdAt": "2026-11-16T17:08:00.000Z"
+   "createdAt": "2026-11-16T09:08:00.000Z"
   },
   {
-   "id": "i0ZxcCphsn",
-   "name": "Rafa new acc",
+   "id": "MVIaAo26eq",
+   "name": "Rafa",
    "discordId": "",
    "roblox": "",
-   "teamId": "PIb0UhzsMa",
+   "teamId": "uNpSd3gzM3",
    "position": "",
    "number": "",
    "base": {
@@ -1499,14 +1499,14 @@
     "saves": 0
    },
    "active": true,
-   "createdAt": "2026-11-16T17:08:00.000Z"
+   "createdAt": "2026-11-16T09:08:00.000Z"
   },
   {
-   "id": "8fzEVNSXUj",
+   "id": "aPjPxmaNWO",
    "name": "gotahgotha",
    "discordId": "",
    "roblox": "",
-   "teamId": "PIb0UhzsMa",
+   "teamId": "uNpSd3gzM3",
    "position": "",
    "number": "",
    "base": {
@@ -1517,14 +1517,14 @@
     "saves": 0
    },
    "active": true,
-   "createdAt": "2026-11-16T17:08:00.000Z"
+   "createdAt": "2026-11-16T09:08:00.000Z"
   },
   {
-   "id": "O98vUe4icR",
+   "id": "mMuW0syB56",
    "name": "KING_NASRmobutu",
    "discordId": "",
    "roblox": "MrKanashiJR",
-   "teamId": "NizdaHvSyr",
+   "teamId": "YxCiDrNTnK",
    "position": "",
    "number": "",
    "base": {
@@ -1535,14 +1535,14 @@
     "saves": 0
    },
    "active": true,
-   "createdAt": "2026-11-16T17:38:00.000Z"
+   "createdAt": "2026-11-16T09:38:00.000Z"
   },
   {
-   "id": "U0lYdMxSoV",
+   "id": "mcme3J4S_A",
    "name": "P_99",
    "discordId": "",
    "roblox": "Camelo3O",
-   "teamId": "NizdaHvSyr",
+   "teamId": "YxCiDrNTnK",
    "position": "",
    "number": "",
    "base": {
@@ -1553,14 +1553,14 @@
     "saves": 0
    },
    "active": true,
-   "createdAt": "2026-11-16T17:38:00.000Z"
+   "createdAt": "2026-11-16T09:38:00.000Z"
   },
   {
-   "id": "wS9EeOoFXO",
+   "id": "MZlX1IMyHC",
    "name": "leozito",
    "discordId": "",
    "roblox": "leozitogamer123",
-   "teamId": "NizdaHvSyr",
+   "teamId": "YxCiDrNTnK",
    "position": "",
    "number": "",
    "base": {
@@ -1571,14 +1571,14 @@
     "saves": 0
    },
    "active": true,
-   "createdAt": "2026-11-16T17:38:00.000Z"
+   "createdAt": "2026-11-16T09:38:00.000Z"
   },
   {
-   "id": "wUccSNDTbr",
+   "id": "iY4sd6vYST",
    "name": "Mud",
    "discordId": "",
    "roblox": "MudPnW",
-   "teamId": "NizdaHvSyr",
+   "teamId": "YxCiDrNTnK",
    "position": "",
    "number": "",
    "base": {
@@ -1589,14 +1589,14 @@
     "saves": 0
    },
    "active": true,
-   "createdAt": "2026-11-16T17:38:00.000Z"
+   "createdAt": "2026-11-16T09:38:00.000Z"
   },
   {
-   "id": "OMJlZ5Ag9C",
+   "id": "lvsgzsQtpn",
    "name": "nosafe_word",
    "discordId": "",
    "roblox": "",
-   "teamId": "9OFjDvUpq-",
+   "teamId": "W5UWC79tOv",
    "position": "",
    "number": "",
    "base": {
@@ -1607,15 +1607,15 @@
     "saves": 0
    },
    "active": true,
-   "createdAt": "2026-11-16T17:38:00.000Z"
+   "createdAt": "2026-11-16T09:38:00.000Z"
   },
   {
-   "id": "yYjY42nLS0",
+   "id": "QhOSyB62-Z",
    "name": "Espathra",
    "discordId": "",
    "roblox": "nolia_sinclair",
-   "teamId": "9OFjDvUpq-",
-   "position": "",
+   "teamId": "W5UWC79tOv",
+   "position": "RB",
    "number": "",
    "base": {
     "goals": 0,
@@ -1625,14 +1625,14 @@
     "saves": 0
    },
    "active": true,
-   "createdAt": "2026-11-16T17:38:00.000Z"
+   "createdAt": "2026-11-16T09:38:00.000Z"
   },
   {
-   "id": "7En_IEpLi9",
+   "id": "1ZRN2SZ6sf",
    "name": "Lolet",
    "discordId": "",
    "roblox": "Lolet_SmallSausage",
-   "teamId": "9OFjDvUpq-",
+   "teamId": "W5UWC79tOv",
    "position": "",
    "number": "",
    "base": {
@@ -1643,15 +1643,15 @@
     "saves": 0
    },
    "active": true,
-   "createdAt": "2026-11-16T17:38:00.000Z"
+   "createdAt": "2026-11-16T09:38:00.000Z"
   },
   {
-   "id": "yEXuqfGpsO",
+   "id": "YkuUFz5rg9",
    "name": "YoMinha",
    "discordId": "",
    "roblox": "YoM1nha",
-   "teamId": "9OFjDvUpq-",
-   "position": "",
+   "teamId": "rg78sKrXt7",
+   "position": "GK/CM",
    "number": "",
    "base": {
     "goals": 0,
@@ -1661,14 +1661,14 @@
     "saves": 0
    },
    "active": true,
-   "createdAt": "2026-11-16T17:38:00.000Z"
+   "createdAt": "2026-11-16T09:38:00.000Z"
   },
   {
-   "id": "lsV2sA2po7",
+   "id": "dbZaNlMyqH",
    "name": "Catloafa",
    "discordId": "",
    "roblox": "Cxtloafa",
-   "teamId": "9OFjDvUpq-",
+   "teamId": "W5UWC79tOv",
    "position": "",
    "number": "",
    "base": {
@@ -1679,26 +1679,566 @@
     "saves": 0
    },
    "active": true,
-   "createdAt": "2026-11-16T17:38:00.000Z"
+   "createdAt": "2026-11-16T09:38:00.000Z"
+  },
+  {
+   "id": "M_s2hgKv5j",
+   "name": "Inestrie",
+   "discordId": "",
+   "roblox": "",
+   "teamId": "YxCiDrNTnK",
+   "position": "RF",
+   "number": "",
+   "base": {
+    "goals": 0,
+    "assists": 0,
+    "cleanSheets": 0,
+    "tackles": 0,
+    "saves": 0
+   },
+   "active": true,
+   "createdAt": "2026-11-24T20:26:00.000Z"
+  },
+  {
+   "id": "TtgyDg9cM-",
+   "name": "yopu",
+   "discordId": "",
+   "roblox": "Y0PU",
+   "teamId": "YxCiDrNTnK",
+   "position": "CM",
+   "number": "",
+   "base": {
+    "goals": 0,
+    "assists": 0,
+    "cleanSheets": 0,
+    "tackles": 0,
+    "saves": 0
+   },
+   "active": true,
+   "createdAt": "2026-11-24T20:26:00.000Z"
+  },
+  {
+   "id": "ReNgZqapIS",
+   "name": "Lynn1x",
+   "discordId": "",
+   "roblox": "",
+   "teamId": "uNpSd3gzM3",
+   "position": "CM/LF",
+   "number": "",
+   "base": {
+    "goals": 0,
+    "assists": 0,
+    "cleanSheets": 0,
+    "tackles": 0,
+    "saves": 0
+   },
+   "active": true,
+   "createdAt": "2026-11-24T20:26:00.000Z"
+  },
+  {
+   "id": "_0YUxpORwn",
+   "name": "Ryo",
+   "discordId": "",
+   "roblox": "koichikunuwubaaka",
+   "teamId": "miqYlLEjJe",
+   "position": "CM",
+   "number": "",
+   "base": {
+    "goals": 0,
+    "assists": 0,
+    "cleanSheets": 0,
+    "tackles": 0,
+    "saves": 0
+   },
+   "active": true,
+   "createdAt": "2026-11-24T20:26:00.000Z"
+  },
+  {
+   "id": "RZvxakfuj_",
+   "name": "slewz_y",
+   "discordId": "",
+   "roblox": "slewzyv",
+   "teamId": "uNpSd3gzM3",
+   "position": "RB",
+   "number": "",
+   "base": {
+    "goals": 0,
+    "assists": 0,
+    "cleanSheets": 0,
+    "tackles": 0,
+    "saves": 0
+   },
+   "active": true,
+   "createdAt": "2026-11-24T20:26:00.000Z"
+  },
+  {
+   "id": "BxpZVM8856",
+   "name": "q7q",
+   "discordId": "",
+   "roblox": "xqq7q",
+   "teamId": "miqYlLEjJe",
+   "position": "RF",
+   "number": "",
+   "base": {
+    "goals": 0,
+    "assists": 0,
+    "cleanSheets": 0,
+    "tackles": 0,
+    "saves": 0
+   },
+   "active": true,
+   "createdAt": "2026-11-24T20:59:00.000Z"
+  },
+  {
+   "id": "yxaY_kw0An",
+   "name": "k4isermdrrrrrr",
+   "discordId": "",
+   "roblox": "",
+   "teamId": "miqYlLEjJe",
+   "position": "CF",
+   "number": "",
+   "base": {
+    "goals": 0,
+    "assists": 0,
+    "cleanSheets": 0,
+    "tackles": 0,
+    "saves": 0
+   },
+   "active": true,
+   "createdAt": "2026-11-24T20:59:00.000Z"
+  },
+  {
+   "id": "ziGPq0evoc",
+   "name": "yzi",
+   "discordId": "",
+   "roblox": "yzinako",
+   "teamId": "miqYlLEjJe",
+   "position": "LF/RB",
+   "number": "",
+   "base": {
+    "goals": 0,
+    "assists": 0,
+    "cleanSheets": 0,
+    "tackles": 0,
+    "saves": 0
+   },
+   "active": true,
+   "createdAt": "2026-11-24T20:59:00.000Z"
+  },
+  {
+   "id": "VxRx12pk9H",
+   "name": "Tils",
+   "discordId": "",
+   "roblox": "RyMpelLLlTilsXen",
+   "teamId": "miqYlLEjJe",
+   "position": "RB",
+   "number": "",
+   "base": {
+    "goals": 0,
+    "assists": 0,
+    "cleanSheets": 0,
+    "tackles": 0,
+    "saves": 0
+   },
+   "active": true,
+   "createdAt": "2026-11-24T20:59:00.000Z"
+  },
+  {
+   "id": "cAvzZhZe_J",
+   "name": "Honour",
+   "discordId": "",
+   "roblox": "9cdsg",
+   "teamId": "dAU7f_xfOl",
+   "position": "GK",
+   "number": "",
+   "base": {
+    "goals": 0,
+    "assists": 0,
+    "cleanSheets": 0,
+    "tackles": 0,
+    "saves": 0
+   },
+   "active": true,
+   "createdAt": "2026-11-24T20:59:00.000Z"
+  },
+  {
+   "id": "kh5or_hYJH",
+   "name": "Temito",
+   "discordId": "",
+   "roblox": "TEMITOXD333",
+   "teamId": "miqYlLEjJe",
+   "position": "LB",
+   "number": "",
+   "base": {
+    "goals": 0,
+    "assists": 0,
+    "cleanSheets": 0,
+    "tackles": 0,
+    "saves": 0
+   },
+   "active": true,
+   "createdAt": "2026-11-24T20:59:00.000Z"
+  },
+  {
+   "id": "oqPr1o6oj-",
+   "name": "Fin",
+   "discordId": "",
+   "roblox": "Tgrbart",
+   "teamId": "rg78sKrXt7",
+   "position": "RB/LB",
+   "number": "",
+   "base": {
+    "goals": 0,
+    "assists": 0,
+    "cleanSheets": 0,
+    "tackles": 0,
+    "saves": 0
+   },
+   "active": true,
+   "createdAt": "2026-11-24T20:59:00.000Z"
+  },
+  {
+   "id": "fQgMe9qyBE",
+   "name": "gabrielelk31",
+   "discordId": "",
+   "roblox": "",
+   "teamId": "rg78sKrXt7",
+   "position": "RF/LF",
+   "number": "",
+   "base": {
+    "goals": 0,
+    "assists": 0,
+    "cleanSheets": 0,
+    "tackles": 0,
+    "saves": 0
+   },
+   "active": true,
+   "createdAt": "2026-11-24T20:59:00.000Z"
+  },
+  {
+   "id": "UadyB__Rr6",
+   "name": "JiraiyaIsDihGreat",
+   "discordId": "",
+   "roblox": "",
+   "teamId": "rg78sKrXt7",
+   "position": "LF/GK",
+   "number": "",
+   "base": {
+    "goals": 0,
+    "assists": 0,
+    "cleanSheets": 0,
+    "tackles": 0,
+    "saves": 0
+   },
+   "active": true,
+   "createdAt": "2026-11-24T20:59:00.000Z"
+  },
+  {
+   "id": "IW8TgJy7hJ",
+   "name": "Arkonxxz",
+   "discordId": "",
+   "roblox": "dejvisnonsomyn",
+   "teamId": "rg78sKrXt7",
+   "position": "CF",
+   "number": "",
+   "base": {
+    "goals": 0,
+    "assists": 0,
+    "cleanSheets": 0,
+    "tackles": 0,
+    "saves": 0
+   },
+   "active": true,
+   "createdAt": "2026-11-24T20:59:00.000Z"
+  },
+  {
+   "id": "m8oFuuRs1t",
+   "name": "diegovot",
+   "discordId": "",
+   "roblox": "kendalhome1",
+   "teamId": "6pK8hsoDHS",
+   "position": "GK",
+   "number": "",
+   "base": {
+    "goals": 0,
+    "assists": 0,
+    "cleanSheets": 0,
+    "tackles": 0,
+    "saves": 0
+   },
+   "active": true,
+   "createdAt": "2026-11-24T20:59:00.000Z"
+  },
+  {
+   "id": "4eDbo5Kh0i",
+   "name": "estebvn47",
+   "discordId": "",
+   "roblox": "FortySevenkuatro77",
+   "teamId": "6pK8hsoDHS",
+   "position": "LB",
+   "number": "",
+   "base": {
+    "goals": 0,
+    "assists": 0,
+    "cleanSheets": 0,
+    "tackles": 0,
+    "saves": 0
+   },
+   "active": true,
+   "createdAt": "2026-11-24T20:59:00.000Z"
+  },
+  {
+   "id": "KPCABetcsF",
+   "name": "Matiks",
+   "discordId": "",
+   "roblox": "its_matik",
+   "teamId": "6pK8hsoDHS",
+   "position": "LF/RF",
+   "number": "",
+   "base": {
+    "goals": 0,
+    "assists": 0,
+    "cleanSheets": 0,
+    "tackles": 0,
+    "saves": 0
+   },
+   "active": true,
+   "createdAt": "2026-11-24T20:59:00.000Z"
+  },
+  {
+   "id": "JzzzqsgCYK",
+   "name": "BlogerSeeD",
+   "discordId": "",
+   "roblox": "",
+   "teamId": "6pK8hsoDHS",
+   "position": "CM",
+   "number": "",
+   "base": {
+    "goals": 0,
+    "assists": 0,
+    "cleanSheets": 0,
+    "tackles": 0,
+    "saves": 0
+   },
+   "active": true,
+   "createdAt": "2026-11-24T20:59:00.000Z"
+  },
+  {
+   "id": "58mDLR01w8",
+   "name": "holagb121",
+   "discordId": "",
+   "roblox": "",
+   "teamId": "6pK8hsoDHS",
+   "position": "RB",
+   "number": "",
+   "base": {
+    "goals": 0,
+    "assists": 0,
+    "cleanSheets": 0,
+    "tackles": 0,
+    "saves": 0
+   },
+   "active": true,
+   "createdAt": "2026-11-24T20:59:00.000Z"
+  },
+  {
+   "id": "znT3AU-ZjF",
+   "name": "Deam",
+   "discordId": "",
+   "roblox": "",
+   "teamId": "6pK8hsoDHS",
+   "position": "LF",
+   "number": "",
+   "base": {
+    "goals": 0,
+    "assists": 0,
+    "cleanSheets": 0,
+    "tackles": 0,
+    "saves": 0
+   },
+   "active": true,
+   "createdAt": "2026-11-24T20:59:00.000Z"
+  },
+  {
+   "id": "ARnt3I_faJ",
+   "name": "unkindled",
+   "discordId": "",
+   "roblox": "HeikeKun",
+   "teamId": "6pK8hsoDHS",
+   "position": "CM",
+   "number": "",
+   "base": {
+    "goals": 0,
+    "assists": 0,
+    "cleanSheets": 0,
+    "tackles": 0,
+    "saves": 0
+   },
+   "active": true,
+   "createdAt": "2026-11-24T20:59:00.000Z"
+  },
+  {
+   "id": "SYe8qIK5pe",
+   "name": "1uvsaffa1",
+   "discordId": "",
+   "roblox": "",
+   "teamId": "S2oi42eoZB",
+   "position": "RF",
+   "number": "",
+   "base": {
+    "goals": 0,
+    "assists": 0,
+    "cleanSheets": 0,
+    "tackles": 0,
+    "saves": 0
+   },
+   "active": true,
+   "createdAt": "2026-11-24T20:59:00.000Z"
+  },
+  {
+   "id": "UJx55E-6UC",
+   "name": "Goku",
+   "discordId": "",
+   "roblox": "Sukces2005",
+   "teamId": "S2oi42eoZB",
+   "position": "RB",
+   "number": "",
+   "base": {
+    "goals": 0,
+    "assists": 0,
+    "cleanSheets": 0,
+    "tackles": 0,
+    "saves": 0
+   },
+   "active": true,
+   "createdAt": "2026-11-24T20:59:00.000Z"
+  },
+  {
+   "id": "dnPNr7aThQ",
+   "name": "xL4ww",
+   "discordId": "",
+   "roblox": "zSk0sisk",
+   "teamId": "S2oi42eoZB",
+   "position": "CM",
+   "number": "",
+   "base": {
+    "goals": 0,
+    "assists": 0,
+    "cleanSheets": 0,
+    "tackles": 0,
+    "saves": 0
+   },
+   "active": true,
+   "createdAt": "2026-11-24T20:59:00.000Z"
+  },
+  {
+   "id": "8k3aGWZyZZ",
+   "name": "cross",
+   "discordId": "",
+   "roblox": "Faith_born",
+   "teamId": "W5UWC79tOv",
+   "position": "LB",
+   "number": "",
+   "base": {
+    "goals": 0,
+    "assists": 0,
+    "cleanSheets": 0,
+    "tackles": 0,
+    "saves": 0
+   },
+   "active": true,
+   "createdAt": "2026-11-28T20:04:00.000Z"
+  },
+  {
+   "id": "C1JnGe096Q",
+   "name": "LENNZZZZZ",
+   "discordId": "",
+   "roblox": "Pelican_3D",
+   "teamId": "W5UWC79tOv",
+   "position": "GK",
+   "number": "",
+   "base": {
+    "goals": 0,
+    "assists": 0,
+    "cleanSheets": 0,
+    "tackles": 0,
+    "saves": 0
+   },
+   "active": true,
+   "createdAt": "2026-11-28T20:04:00.000Z"
+  },
+  {
+   "id": "mJ4xIz-TJF",
+   "name": ".sevh",
+   "discordId": "",
+   "roblox": "",
+   "teamId": "dAU7f_xfOl",
+   "position": "CF",
+   "number": "",
+   "base": {
+    "goals": 0,
+    "assists": 0,
+    "cleanSheets": 0,
+    "tackles": 0,
+    "saves": 0
+   },
+   "active": true,
+   "createdAt": "2026-11-28T20:04:00.000Z"
+  },
+  {
+   "id": "C2s9WDxoNt",
+   "name": "neco",
+   "discordId": "",
+   "roblox": "2owua",
+   "teamId": "dAU7f_xfOl",
+   "position": "LF",
+   "number": "",
+   "base": {
+    "goals": 0,
+    "assists": 0,
+    "cleanSheets": 0,
+    "tackles": 0,
+    "saves": 0
+   },
+   "active": true,
+   "createdAt": "2026-11-28T20:04:00.000Z"
+  },
+  {
+   "id": "zrxblikn95",
+   "name": "zerox",
+   "discordId": "",
+   "roblox": "",
+   "teamId": "uNpSd3gzM3",
+   "position": "CM/LF",
+   "number": "",
+   "base": {
+    "goals": 0,
+    "assists": 0,
+    "cleanSheets": 0,
+    "tackles": 0,
+    "saves": 0
+   },
+   "active": true,
+   "createdAt": "2026-11-24T20:26:00.000Z"
   }
  ],
  "matches": [
   {
-   "id": "7D1FQhVFxu",
-   "homeTeamId": "9OFjDvUpq-",
-   "awayTeamId": "EBbaHWs3jH",
+   "id": "cZ-EJKCIbS",
+   "homeTeamId": "W5UWC79tOv",
+   "awayTeamId": "rg78sKrXt7",
    "venue": "",
-   "createdAt": "2026-11-06T13:56:00.000Z",
+   "createdAt": "2026-11-06T05:56:00.000Z",
    "round": "Gameweek 1",
    "scheduledAt": "2026-11-06T00:00:00.000Z",
    "notes": "Referee: Senior | Result by: ph4nt_0m | FF 4 minutes into 2t after score exceeded mercy rule | MVPs: xzamxr, Cure, yogi",
    "status": "completed",
    "homeScore": 18,
    "awayScore": 3,
-   "resultPublishedAt": "2026-11-06T13:56:00.000Z",
+   "resultPublishedAt": "2026-11-06T05:56:00.000Z",
    "stats": [
     {
-     "playerId": "iXGoY_iyRd",
+     "playerId": "eg9_EtqdBX",
      "goals": 3,
      "assists": 3,
      "cleanSheets": 0,
@@ -1706,7 +2246,7 @@
      "saves": 1
     },
     {
-     "playerId": "FW7oW0LSlx",
+     "playerId": "BGjQK3iZ9t",
      "goals": 6,
      "assists": 5,
      "cleanSheets": 0,
@@ -1714,7 +2254,7 @@
      "saves": 1
     },
     {
-     "playerId": "yhcjRxXDBw",
+     "playerId": "dZ7-9clv9w",
      "goals": 8,
      "assists": 1,
      "cleanSheets": 0,
@@ -1722,7 +2262,7 @@
      "saves": 0
     },
     {
-     "playerId": "XE2I7IpE4Z",
+     "playerId": "UV4o7zK9R1",
      "goals": 1,
      "assists": 2,
      "cleanSheets": 0,
@@ -1730,7 +2270,7 @@
      "saves": 1
     },
     {
-     "playerId": "3BGoHIKXFP",
+     "playerId": "HLLieD6Cqz",
      "goals": 1,
      "assists": 1,
      "cleanSheets": 0,
@@ -1738,7 +2278,7 @@
      "saves": 0
     },
     {
-     "playerId": "ravFd1RmCF",
+     "playerId": "ThDesdhzQM",
      "goals": 1,
      "assists": 1,
      "cleanSheets": 0,
@@ -1746,7 +2286,7 @@
      "saves": 1
     },
     {
-     "playerId": "p8q1rS_d6j",
+     "playerId": "BdooYcF0Jr",
      "goals": 0,
      "assists": 3,
      "cleanSheets": 0,
@@ -1754,7 +2294,7 @@
      "saves": 3
     },
     {
-     "playerId": "Lxhy1_9m4D",
+     "playerId": "7nh5fAupp0",
      "goals": 0,
      "assists": 0,
      "cleanSheets": 0,
@@ -1762,7 +2302,7 @@
      "saves": 3
     },
     {
-     "playerId": "L10JBXhnnl",
+     "playerId": "aNftldOlsH",
      "goals": 3,
      "assists": 0,
      "cleanSheets": 0,
@@ -1770,7 +2310,7 @@
      "saves": 0
     },
     {
-     "playerId": "-MRb1BR12u",
+     "playerId": "WvgR0p4h2D",
      "goals": 0,
      "assists": 2,
      "cleanSheets": 0,
@@ -1778,7 +2318,7 @@
      "saves": 0
     },
     {
-     "playerId": "3xYMvfZUIk",
+     "playerId": "IJmQD51j66",
      "goals": 0,
      "assists": 0,
      "cleanSheets": 0,
@@ -1786,7 +2326,7 @@
      "saves": 2
     },
     {
-     "playerId": "E0eg6K2jZi",
+     "playerId": "EqZNEfbsEF",
      "goals": 0,
      "assists": 0,
      "cleanSheets": 0,
@@ -1794,7 +2334,7 @@
      "saves": 1
     },
     {
-     "playerId": "ULc1yKct3g",
+     "playerId": "v2C1AA2bXZ",
      "goals": 0,
      "assists": 0,
      "cleanSheets": 0,
@@ -1802,7 +2342,7 @@
      "saves": 1
     },
     {
-     "playerId": "KnmFqdab61",
+     "playerId": "tesR-sY6jZ",
      "goals": 0,
      "assists": 1,
      "cleanSheets": 0,
@@ -1810,7 +2350,7 @@
      "saves": 0
     },
     {
-     "playerId": "0h6NwMm80v",
+     "playerId": "OkKSak8RlP",
      "goals": 0,
      "assists": 0,
      "cleanSheets": 0,
@@ -1820,21 +2360,21 @@
    ]
   },
   {
-   "id": "Wh6QLVptnr",
-   "homeTeamId": "HLgvZXR7_c",
-   "awayTeamId": "she7D7tktK",
+   "id": "wqRuflOhjE",
+   "homeTeamId": "miqYlLEjJe",
+   "awayTeamId": "dAU7f_xfOl",
    "venue": "",
-   "createdAt": "2026-11-09T03:11:00.000Z",
+   "createdAt": "2026-11-08T19:11:00.000Z",
    "round": "Gameweek 1",
    "scheduledAt": "2026-11-07T19:00:00.000Z",
    "notes": "Referee: Pure | Broadcaster: Senior (amiej444) | Result by: Rain | MVPs: williamamus, leoxpe, zerox / ttnokia",
    "status": "completed",
    "homeScore": 14,
    "awayScore": 12,
-   "resultPublishedAt": "2026-11-09T03:11:00.000Z",
+   "resultPublishedAt": "2026-11-08T19:11:00.000Z",
    "stats": [
     {
-     "playerId": "0dm8uZ8MMX",
+     "playerId": "EqfgNvTktP",
      "goals": 7,
      "assists": 4,
      "cleanSheets": 0,
@@ -1842,7 +2382,7 @@
      "saves": 0
     },
     {
-     "playerId": "nKFmEGIAQr",
+     "playerId": "TVtypr-ey0",
      "goals": 4,
      "assists": 6,
      "cleanSheets": 0,
@@ -1850,7 +2390,7 @@
      "saves": 1
     },
     {
-     "playerId": "Rj5pqepgfE",
+     "playerId": "S6LPbLY7yR",
      "goals": 2,
      "assists": 2,
      "cleanSheets": 0,
@@ -1858,7 +2398,7 @@
      "saves": 1
     },
     {
-     "playerId": "4yUz1-1LOm",
+     "playerId": "isw5eURtr_",
      "goals": 0,
      "assists": 1,
      "cleanSheets": 0,
@@ -1866,7 +2406,7 @@
      "saves": 1
     },
     {
-     "playerId": "trXay1ZIIg",
+     "playerId": "orEv6D9tHB",
      "goals": 1,
      "assists": 1,
      "cleanSheets": 0,
@@ -1874,7 +2414,7 @@
      "saves": 1
     },
     {
-     "playerId": "a3aNmYA3n5",
+     "playerId": "d7U2UPWdW_",
      "goals": 0,
      "assists": 0,
      "cleanSheets": 0,
@@ -1882,7 +2422,7 @@
      "saves": 2
     },
     {
-     "playerId": "GPfptAA7e7",
+     "playerId": "cXg5UbiHhS",
      "goals": 0,
      "assists": 0,
      "cleanSheets": 0,
@@ -1890,7 +2430,7 @@
      "saves": 12
     },
     {
-     "playerId": "vjryd_fzj8",
+     "playerId": "1FZg4T1HDC",
      "goals": 3,
      "assists": 3,
      "cleanSheets": 0,
@@ -1898,7 +2438,7 @@
      "saves": 0
     },
     {
-     "playerId": "P3IJ_2zWYu",
+     "playerId": "uxuB1obqF6",
      "goals": 0,
      "assists": 0,
      "cleanSheets": 0,
@@ -1906,7 +2446,7 @@
      "saves": 3
     },
     {
-     "playerId": "2geD6DOgQL",
+     "playerId": "iw5B739Ewx",
      "goals": 2,
      "assists": 2,
      "cleanSheets": 0,
@@ -1914,7 +2454,7 @@
      "saves": 0
     },
     {
-     "playerId": "MdUtD73jHs",
+     "playerId": "zccGUJQrXX",
      "goals": 2,
      "assists": 2,
      "cleanSheets": 0,
@@ -1922,7 +2462,7 @@
      "saves": 0
     },
     {
-     "playerId": "DlX9294-mT",
+     "playerId": "-Em6SSvqAU",
      "goals": 0,
      "assists": 0,
      "cleanSheets": 0,
@@ -1930,7 +2470,7 @@
      "saves": 3
     },
     {
-     "playerId": "EJvB3wuVzr",
+     "playerId": "d-apze4z1y",
      "goals": 0,
      "assists": 0,
      "cleanSheets": 0,
@@ -1938,7 +2478,7 @@
      "saves": 6
     },
     {
-     "playerId": "omWnhCKZnu",
+     "playerId": "553FRj50sZ",
      "goals": 2,
      "assists": 0,
      "cleanSheets": 0,
@@ -1946,7 +2486,7 @@
      "saves": 0
     },
     {
-     "playerId": "FNek9E_08L",
+     "playerId": "b5uMIzU3oe",
      "goals": 0,
      "assists": 0,
      "cleanSheets": 0,
@@ -1954,7 +2494,7 @@
      "saves": 7
     },
     {
-     "playerId": "phhRLCweWl",
+     "playerId": "6uzhYgKfYM",
      "goals": 0,
      "assists": 0,
      "cleanSheets": 0,
@@ -1962,7 +2502,7 @@
      "saves": 1
     },
     {
-     "playerId": "BzoXKprlTH",
+     "playerId": "ufifVQXebg",
      "goals": 3,
      "assists": 0,
      "cleanSheets": 0,
@@ -1970,7 +2510,7 @@
      "saves": 1
     },
     {
-     "playerId": "SZ4oYHmtOc",
+     "playerId": "bo6qcirjGO",
      "goals": 0,
      "assists": 0,
      "cleanSheets": 0,
@@ -1980,21 +2520,21 @@
    ]
   },
   {
-   "id": "_Xh5MVZ1bd",
-   "homeTeamId": "NizdaHvSyr",
-   "awayTeamId": "vHa7-cy0eH",
+   "id": "b4ABBW5pTP",
+   "homeTeamId": "YxCiDrNTnK",
+   "awayTeamId": "S2oi42eoZB",
    "venue": "",
-   "createdAt": "2026-11-12T01:41:00.000Z",
+   "createdAt": "2026-11-11T17:41:00.000Z",
    "round": "Gameweek 1",
    "scheduledAt": "2026-11-08T18:00:00.000Z",
    "notes": "Referee: slydoctor765 | Commentator: Rari | Broadcaster: Jello (randompablo12) | Result by: Rain | MVPs: Domates, WhoAreYou, qwps",
    "status": "completed",
    "homeScore": 20,
    "awayScore": 5,
-   "resultPublishedAt": "2026-11-12T01:41:00.000Z",
+   "resultPublishedAt": "2026-11-11T17:41:00.000Z",
    "stats": [
     {
-     "playerId": "jfWooOgyFb",
+     "playerId": "8mqO6OH4Nt",
      "goals": 4,
      "assists": 2,
      "cleanSheets": 0,
@@ -2002,7 +2542,7 @@
      "saves": 0
     },
     {
-     "playerId": "1xsAlc0--H",
+     "playerId": "hdPjbVOPHl",
      "goals": 0,
      "assists": 0,
      "cleanSheets": 0,
@@ -2010,7 +2550,7 @@
      "saves": 6
     },
     {
-     "playerId": "1_xXfI7R-k",
+     "playerId": "8BF38BOHZ-",
      "goals": 8,
      "assists": 4,
      "cleanSheets": 0,
@@ -2018,7 +2558,7 @@
      "saves": 0
     },
     {
-     "playerId": "THp2qCG5o0",
+     "playerId": "l8ZuUNDjSq",
      "goals": 2,
      "assists": 2,
      "cleanSheets": 0,
@@ -2026,7 +2566,7 @@
      "saves": 0
     },
     {
-     "playerId": "thnhqQCIvu",
+     "playerId": "8PfJXPY6p7",
      "goals": 1,
      "assists": 1,
      "cleanSheets": 0,
@@ -2034,7 +2574,7 @@
      "saves": 0
     },
     {
-     "playerId": "08lPuANsan",
+     "playerId": "jL-iUkIGI6",
      "goals": 1,
      "assists": 0,
      "cleanSheets": 0,
@@ -2042,7 +2582,7 @@
      "saves": 1
     },
     {
-     "playerId": "l_OP0D-VuA",
+     "playerId": "Z955zLfMwj",
      "goals": 1,
      "assists": 5,
      "cleanSheets": 0,
@@ -2050,7 +2590,7 @@
      "saves": 1
     },
     {
-     "playerId": "p82HPk60aD",
+     "playerId": "rIKByWN-o7",
      "goals": 1,
      "assists": 1,
      "cleanSheets": 0,
@@ -2058,7 +2598,7 @@
      "saves": 0
     },
     {
-     "playerId": "EgoUgGLOt9",
+     "playerId": "IYewPqzDTr",
      "goals": 4,
      "assists": 0,
      "cleanSheets": 0,
@@ -2066,7 +2606,7 @@
      "saves": 0
     },
     {
-     "playerId": "3TqtHncEWd",
+     "playerId": "mprP83LP3x",
      "goals": 0,
      "assists": 2,
      "cleanSheets": 0,
@@ -2074,7 +2614,7 @@
      "saves": 4
     },
     {
-     "playerId": "RuYBkK3xC6",
+     "playerId": "ayIhMyU56t",
      "goals": 0,
      "assists": 3,
      "cleanSheets": 0,
@@ -2082,7 +2622,7 @@
      "saves": 4
     },
     {
-     "playerId": "FZD1c9o4u_",
+     "playerId": "UcT9rqjyZq",
      "goals": 0,
      "assists": 0,
      "cleanSheets": 0,
@@ -2090,7 +2630,7 @@
      "saves": 0
     },
     {
-     "playerId": "CkREdy90fh",
+     "playerId": "xJqwEdDENa",
      "goals": 0,
      "assists": 1,
      "cleanSheets": 0,
@@ -2100,36 +2640,36 @@
    ]
   },
   {
-   "id": "appgTa7-pg",
-   "homeTeamId": "PIb0UhzsMa",
-   "awayTeamId": "v7tkqAxSDm",
+   "id": "h9dUhH62NR",
+   "homeTeamId": "uNpSd3gzM3",
+   "awayTeamId": "6pK8hsoDHS",
    "venue": "",
-   "createdAt": "2026-11-12T17:15:00.000Z",
+   "createdAt": "2026-11-12T09:15:00.000Z",
    "round": "Gameweek 1",
    "scheduledAt": "2026-11-07T19:00:00.000Z",
    "notes": "Referee: Rain | Result by: Rain | No stats as all players left before we can take proper ss",
    "status": "completed",
    "homeScore": 11,
    "awayScore": 3,
-   "resultPublishedAt": "2026-11-12T17:15:00.000Z",
+   "resultPublishedAt": "2026-11-12T09:15:00.000Z",
    "stats": []
   },
   {
-   "id": "Bn4-F04fd7",
-   "homeTeamId": "vHa7-cy0eH",
-   "awayTeamId": "she7D7tktK",
+   "id": "qRhSDBnLmN",
+   "homeTeamId": "S2oi42eoZB",
+   "awayTeamId": "dAU7f_xfOl",
    "venue": "",
-   "createdAt": "2026-11-15T07:27:00.000Z",
+   "createdAt": "2026-11-14T23:27:00.000Z",
    "round": "Gameweek 2",
    "scheduledAt": "2026-11-14T19:00:00.000Z",
    "notes": "Referee: 「𝐂𝐡á𝐦éł𝐞𝐨𝐧」 | Commentator: Rari | Broadcaster: Jello (randompablo12) | Result by: ph4nt_0m | MVPs: BJK_Hasars, NEW_ARES, Xques",
    "status": "completed",
    "homeScore": 24,
    "awayScore": 12,
-   "resultPublishedAt": "2026-11-15T07:27:00.000Z",
+   "resultPublishedAt": "2026-11-14T23:27:00.000Z",
    "stats": [
     {
-     "playerId": "vjryd_fzj8",
+     "playerId": "1FZg4T1HDC",
      "goals": 0,
      "assists": 2,
      "cleanSheets": 0,
@@ -2137,7 +2677,7 @@
      "saves": 0
     },
     {
-     "playerId": "RNpQRck2wL",
+     "playerId": "y_MLMm-G4P",
      "goals": 0,
      "assists": 0,
      "cleanSheets": 0,
@@ -2145,7 +2685,7 @@
      "saves": 1
     },
     {
-     "playerId": "2geD6DOgQL",
+     "playerId": "iw5B739Ewx",
      "goals": 3,
      "assists": 0,
      "cleanSheets": 0,
@@ -2153,7 +2693,7 @@
      "saves": 0
     },
     {
-     "playerId": "kRcXbG4F-D",
+     "playerId": "cvB4G87m3z",
      "goals": 2,
      "assists": 2,
      "cleanSheets": 0,
@@ -2161,7 +2701,7 @@
      "saves": 1
     },
     {
-     "playerId": "DlX9294-mT",
+     "playerId": "-Em6SSvqAU",
      "goals": 0,
      "assists": 0,
      "cleanSheets": 0,
@@ -2169,7 +2709,7 @@
      "saves": 4
     },
     {
-     "playerId": "NG8-zfkSZC",
+     "playerId": "HIdzjfw2UE",
      "goals": 0,
      "assists": 0,
      "cleanSheets": 0,
@@ -2177,7 +2717,7 @@
      "saves": 0
     },
     {
-     "playerId": "y4hR9yXvvg",
+     "playerId": "E6z3UAaaeq",
      "goals": 1,
      "assists": 1,
      "cleanSheets": 0,
@@ -2185,7 +2725,7 @@
      "saves": 0
     },
     {
-     "playerId": "wl8JWgLJMS",
+     "playerId": "pwIVUEAtQd",
      "goals": 2,
      "assists": 0,
      "cleanSheets": 0,
@@ -2193,7 +2733,7 @@
      "saves": 0
     },
     {
-     "playerId": "phhRLCweWl",
+     "playerId": "6uzhYgKfYM",
      "goals": 0,
      "assists": 1,
      "cleanSheets": 0,
@@ -2201,7 +2741,7 @@
      "saves": 0
     },
     {
-     "playerId": "ahzyOaaGrY",
+     "playerId": "NIIOsdRgok",
      "goals": 0,
      "assists": 0,
      "cleanSheets": 0,
@@ -2209,7 +2749,7 @@
      "saves": 1
     },
     {
-     "playerId": "35EId4IT4D",
+     "playerId": "BpUajn8J_Q",
      "goals": 0,
      "assists": 0,
      "cleanSheets": 0,
@@ -2217,7 +2757,7 @@
      "saves": 2
     },
     {
-     "playerId": "hiBx6_G0NE",
+     "playerId": "_tyn0vi2QJ",
      "goals": 7,
      "assists": 6,
      "cleanSheets": 0,
@@ -2225,7 +2765,7 @@
      "saves": 0
     },
     {
-     "playerId": "MClkDyyRn6",
+     "playerId": "GHQSPtxVFy",
      "goals": 10,
      "assists": 3,
      "cleanSheets": 0,
@@ -2233,7 +2773,7 @@
      "saves": 0
     },
     {
-     "playerId": "tpAhcN4s2S",
+     "playerId": "B9Kzz94Exo",
      "goals": 4,
      "assists": 4,
      "cleanSheets": 0,
@@ -2241,7 +2781,7 @@
      "saves": 0
     },
     {
-     "playerId": "M0wHHnfFB8",
+     "playerId": "_0mUIPZYQA",
      "goals": 0,
      "assists": 1,
      "cleanSheets": 0,
@@ -2249,7 +2789,7 @@
      "saves": 2
     },
     {
-     "playerId": "157doMkFkD",
+     "playerId": "uOMhwV5y9X",
      "goals": 0,
      "assists": 1,
      "cleanSheets": 0,
@@ -2257,7 +2797,7 @@
      "saves": 1
     },
     {
-     "playerId": "cmm7LQSa9T",
+     "playerId": "rMSxjTqHDG",
      "goals": 0,
      "assists": 1,
      "cleanSheets": 0,
@@ -2265,7 +2805,7 @@
      "saves": 2
     },
     {
-     "playerId": "C9mgwv74Kh",
+     "playerId": "ekuL9ZG5l2",
      "goals": 0,
      "assists": 1,
      "cleanSheets": 0,
@@ -2273,7 +2813,7 @@
      "saves": 0
     },
     {
-     "playerId": "EuzcUK_eiS",
+     "playerId": "p9eTPxB9PI",
      "goals": 0,
      "assists": 1,
      "cleanSheets": 0,
@@ -2281,7 +2821,7 @@
      "saves": 0
     },
     {
-     "playerId": "v79zfEPjYz",
+     "playerId": "JXYX5K_eyd",
      "goals": 0,
      "assists": 0,
      "cleanSheets": 0,
@@ -2289,7 +2829,7 @@
      "saves": 0
     },
     {
-     "playerId": "eAvniJg4IU",
+     "playerId": "7p4gi7MR_y",
      "goals": 0,
      "assists": 0,
      "cleanSheets": 0,
@@ -2299,21 +2839,21 @@
    ]
   },
   {
-   "id": "fsI2lfk2Ba",
-   "homeTeamId": "EBbaHWs3jH",
-   "awayTeamId": "v7tkqAxSDm",
+   "id": "LD5esb9mi7",
+   "homeTeamId": "rg78sKrXt7",
+   "awayTeamId": "6pK8hsoDHS",
    "venue": "",
-   "createdAt": "2026-11-16T07:34:00.000Z",
+   "createdAt": "2026-11-15T23:34:00.000Z",
    "round": "Gameweek 2",
    "scheduledAt": "2026-11-15T19:00:00.000Z",
    "notes": "Referee: ph4nt_0m | Result by: Rain | 2t psg ff +5 goals for man u",
    "status": "completed",
    "homeScore": 16,
    "awayScore": 5,
-   "resultPublishedAt": "2026-11-16T07:34:00.000Z",
+   "resultPublishedAt": "2026-11-15T23:34:00.000Z",
    "stats": [
     {
-     "playerId": "nmIDnn1CiQ",
+     "playerId": "s6ZDLdyqP4",
      "goals": 3,
      "assists": 1,
      "cleanSheets": 0,
@@ -2321,7 +2861,7 @@
      "saves": 0
     },
     {
-     "playerId": "XpUbbtk75O",
+     "playerId": "FBfDyJSa4w",
      "goals": 2,
      "assists": 0,
      "cleanSheets": 0,
@@ -2329,7 +2869,7 @@
      "saves": 0
     },
     {
-     "playerId": "N2eWxjGFAZ",
+     "playerId": "J2rG1Pcz1W",
      "goals": 0,
      "assists": 1,
      "cleanSheets": 0,
@@ -2337,7 +2877,7 @@
      "saves": 3
     },
     {
-     "playerId": "xn3cj5wNpE",
+     "playerId": "xmCZnHVXR2",
      "goals": 0,
      "assists": 0,
      "cleanSheets": 0,
@@ -2345,7 +2885,7 @@
      "saves": 3
     },
     {
-     "playerId": "qz1dffq9dH",
+     "playerId": "i7P8_8V-y_",
      "goals": 0,
      "assists": 1,
      "cleanSheets": 0,
@@ -2353,7 +2893,7 @@
      "saves": 1
     },
     {
-     "playerId": "-MRb1BR12u",
+     "playerId": "WvgR0p4h2D",
      "goals": 3,
      "assists": 3,
      "cleanSheets": 0,
@@ -2361,7 +2901,7 @@
      "saves": 0
     },
     {
-     "playerId": "UuQbeVbYMt",
+     "playerId": "qkd7stC1XX",
      "goals": 4,
      "assists": 1,
      "cleanSheets": 0,
@@ -2369,7 +2909,7 @@
      "saves": 0
     },
     {
-     "playerId": "bIb1XzXC4Q",
+     "playerId": "XYwgpjTSp7",
      "goals": 1,
      "assists": 0,
      "cleanSheets": 0,
@@ -2377,7 +2917,7 @@
      "saves": 0
     },
     {
-     "playerId": "W9L177cW3j",
+     "playerId": "ptgBXOXFL9",
      "goals": 0,
      "assists": 0,
      "cleanSheets": 0,
@@ -2385,7 +2925,7 @@
      "saves": 1
     },
     {
-     "playerId": "eIZpXsmmUH",
+     "playerId": "UvJCzonXlb",
      "goals": 0,
      "assists": 0,
      "cleanSheets": 0,
@@ -2395,21 +2935,21 @@
    ]
   },
   {
-   "id": "t5m5w0weEV",
-   "homeTeamId": "PIb0UhzsMa",
-   "awayTeamId": "HLgvZXR7_c",
+   "id": "oG2XRg4_Gv",
+   "homeTeamId": "uNpSd3gzM3",
+   "awayTeamId": "miqYlLEjJe",
    "venue": "",
-   "createdAt": "2026-11-16T17:08:00.000Z",
+   "createdAt": "2026-11-16T09:08:00.000Z",
    "round": "Gameweek 2",
    "scheduledAt": "2026-11-15T19:00:00.000Z",
    "notes": "Referee: Senior | Result by: Rain | no stats as they all left | bvb ff +7 goals for barcelona",
    "status": "completed",
    "homeScore": 13,
    "awayScore": 2,
-   "resultPublishedAt": "2026-11-16T17:08:00.000Z",
+   "resultPublishedAt": "2026-11-16T09:08:00.000Z",
    "stats": [
     {
-     "playerId": "w5ffNNOH3H",
+     "playerId": "-Zg4Ws4nox",
      "goals": 4,
      "assists": 1,
      "cleanSheets": 0,
@@ -2417,7 +2957,7 @@
      "saves": 0
     },
     {
-     "playerId": "SUWIkdsJ0N",
+     "playerId": "BtL-b1jiQ2",
      "goals": 0,
      "assists": 1,
      "cleanSheets": 0,
@@ -2425,7 +2965,7 @@
      "saves": 0
     },
     {
-     "playerId": "i0ZxcCphsn",
+     "playerId": "MVIaAo26eq",
      "goals": 0,
      "assists": 4,
      "cleanSheets": 0,
@@ -2435,21 +2975,21 @@
    ]
   },
   {
-   "id": "cPMsqJpAPP",
-   "homeTeamId": "NizdaHvSyr",
-   "awayTeamId": "9OFjDvUpq-",
+   "id": "_consiRw3-",
+   "homeTeamId": "YxCiDrNTnK",
+   "awayTeamId": "W5UWC79tOv",
    "venue": "",
-   "createdAt": "2026-11-16T17:38:00.000Z",
+   "createdAt": "2026-11-16T09:38:00.000Z",
    "round": "Gameweek 2",
    "scheduledAt": "2026-11-15T19:00:00.000Z",
    "notes": "Referee: Balerina capuchina | Commentator: NAZARI0_RONALDO | Broadcaster: Jello (randompablo12) | Result by: Rain | MVPs: awex, qwps, Cure",
    "status": "completed",
    "homeScore": 10,
    "awayScore": 7,
-   "resultPublishedAt": "2026-11-16T17:38:00.000Z",
+   "resultPublishedAt": "2026-11-16T09:38:00.000Z",
    "stats": [
     {
-     "playerId": "jfWooOgyFb",
+     "playerId": "8mqO6OH4Nt",
      "goals": 5,
      "assists": 0,
      "cleanSheets": 0,
@@ -2457,7 +2997,7 @@
      "saves": 1
     },
     {
-     "playerId": "1xsAlc0--H",
+     "playerId": "hdPjbVOPHl",
      "goals": 0,
      "assists": 0,
      "cleanSheets": 0,
@@ -2465,7 +3005,7 @@
      "saves": 9
     },
     {
-     "playerId": "1_xXfI7R-k",
+     "playerId": "8BF38BOHZ-",
      "goals": 2,
      "assists": 2,
      "cleanSheets": 0,
@@ -2473,7 +3013,7 @@
      "saves": 0
     },
     {
-     "playerId": "THp2qCG5o0",
+     "playerId": "l8ZuUNDjSq",
      "goals": 3,
      "assists": 1,
      "cleanSheets": 0,
@@ -2481,7 +3021,7 @@
      "saves": 0
     },
     {
-     "playerId": "thnhqQCIvu",
+     "playerId": "8PfJXPY6p7",
      "goals": 0,
      "assists": 1,
      "cleanSheets": 0,
@@ -2489,7 +3029,7 @@
      "saves": 0
     },
     {
-     "playerId": "08lPuANsan",
+     "playerId": "jL-iUkIGI6",
      "goals": 0,
      "assists": 0,
      "cleanSheets": 0,
@@ -2497,7 +3037,7 @@
      "saves": 1
     },
     {
-     "playerId": "l_OP0D-VuA",
+     "playerId": "Z955zLfMwj",
      "goals": 0,
      "assists": 2,
      "cleanSheets": 0,
@@ -2505,7 +3045,7 @@
      "saves": 0
     },
     {
-     "playerId": "O98vUe4icR",
+     "playerId": "mMuW0syB56",
      "goals": 0,
      "assists": 1,
      "cleanSheets": 0,
@@ -2513,7 +3053,7 @@
      "saves": 1
     },
     {
-     "playerId": "U0lYdMxSoV",
+     "playerId": "mcme3J4S_A",
      "goals": 0,
      "assists": 1,
      "cleanSheets": 0,
@@ -2521,7 +3061,7 @@
      "saves": 1
     },
     {
-     "playerId": "wS9EeOoFXO",
+     "playerId": "MZlX1IMyHC",
      "goals": 0,
      "assists": 0,
      "cleanSheets": 0,
@@ -2529,7 +3069,7 @@
      "saves": 1
     },
     {
-     "playerId": "wUccSNDTbr",
+     "playerId": "iY4sd6vYST",
      "goals": 0,
      "assists": 1,
      "cleanSheets": 0,
@@ -2537,7 +3077,7 @@
      "saves": 0
     },
     {
-     "playerId": "yhcjRxXDBw",
+     "playerId": "dZ7-9clv9w",
      "goals": 5,
      "assists": 0,
      "cleanSheets": 0,
@@ -2545,7 +3085,7 @@
      "saves": 0
     },
     {
-     "playerId": "p8q1rS_d6j",
+     "playerId": "BdooYcF0Jr",
      "goals": 1,
      "assists": 0,
      "cleanSheets": 0,
@@ -2553,7 +3093,7 @@
      "saves": 0
     },
     {
-     "playerId": "OMJlZ5Ag9C",
+     "playerId": "lvsgzsQtpn",
      "goals": 1,
      "assists": 1,
      "cleanSheets": 0,
@@ -2561,7 +3101,7 @@
      "saves": 1
     },
     {
-     "playerId": "yYjY42nLS0",
+     "playerId": "QhOSyB62-Z",
      "goals": 0,
      "assists": 0,
      "cleanSheets": 0,
@@ -2569,7 +3109,7 @@
      "saves": 2
     },
     {
-     "playerId": "XE2I7IpE4Z",
+     "playerId": "UV4o7zK9R1",
      "goals": 0,
      "assists": 3,
      "cleanSheets": 0,
@@ -2577,7 +3117,7 @@
      "saves": 0
     },
     {
-     "playerId": "ravFd1RmCF",
+     "playerId": "ThDesdhzQM",
      "goals": 0,
      "assists": 1,
      "cleanSheets": 0,
@@ -2585,7 +3125,7 @@
      "saves": 0
     },
     {
-     "playerId": "7En_IEpLi9",
+     "playerId": "1ZRN2SZ6sf",
      "goals": 0,
      "assists": 1,
      "cleanSheets": 0,
@@ -2593,7 +3133,7 @@
      "saves": 4
     },
     {
-     "playerId": "yEXuqfGpsO",
+     "playerId": "YkuUFz5rg9",
      "goals": 0,
      "assists": 0,
      "cleanSheets": 0,
@@ -2601,7 +3141,7 @@
      "saves": 2
     },
     {
-     "playerId": "lsV2sA2po7",
+     "playerId": "dbZaNlMyqH",
      "goals": 0,
      "assists": 0,
      "cleanSheets": 0,
@@ -2609,7 +3149,7 @@
      "saves": 1
     },
     {
-     "playerId": "Lxhy1_9m4D",
+     "playerId": "7nh5fAupp0",
      "goals": 0,
      "assists": 0,
      "cleanSheets": 0,
@@ -2619,62 +3159,550 @@
    ]
   },
   {
-   "id": "ifgkidarjk",
-   "homeTeamId": "she7D7tktK",
-   "awayTeamId": "9OFjDvUpq-",
+   "id": "dh8jXfBBpG",
+   "homeTeamId": "YxCiDrNTnK",
+   "awayTeamId": "uNpSd3gzM3",
    "venue": "",
-   "createdAt": "2026-11-19T21:14:00+08:00",
+   "createdAt": "2026-11-24T20:26:00.000Z",
    "round": "Gameweek 3",
-   "scheduledAt": "2026-11-23T04:00:00.000Z",
-   "status": "scheduled",
-   "homeScore": null,
-   "awayScore": null,
-   "notes": "Time not announced yet (window 19-23 Nov)"
+   "scheduledAt": "2026-11-24T20:26:00.000Z",
+   "notes": "Referee: Rain | MVPs: Winny, awex, wyrez",
+   "status": "completed",
+   "homeScore": 12,
+   "awayScore": 11,
+   "resultPublishedAt": "2026-11-24T20:26:00.000Z",
+   "stats": [
+    {
+     "playerId": "8BF38BOHZ-",
+     "goals": 3,
+     "assists": 3,
+     "cleanSheets": 0,
+     "tackles": 0,
+     "saves": 0
+    },
+    {
+     "playerId": "M_s2hgKv5j",
+     "goals": 1,
+     "assists": 2,
+     "cleanSheets": 0,
+     "tackles": 4,
+     "saves": 1
+    },
+    {
+     "playerId": "l8ZuUNDjSq",
+     "goals": 7,
+     "assists": 2,
+     "cleanSheets": 0,
+     "tackles": 4,
+     "saves": 0
+    },
+    {
+     "playerId": "HIdzjfw2UE",
+     "goals": 0,
+     "assists": 1,
+     "cleanSheets": 0,
+     "tackles": 7,
+     "saves": 2
+    },
+    {
+     "playerId": "hdPjbVOPHl",
+     "goals": 0,
+     "assists": 0,
+     "cleanSheets": 0,
+     "tackles": 2,
+     "saves": 17
+    },
+    {
+     "playerId": "jL-iUkIGI6",
+     "goals": 0,
+     "assists": 1,
+     "cleanSheets": 0,
+     "tackles": 4,
+     "saves": 1
+    },
+    {
+     "playerId": "TtgyDg9cM-",
+     "goals": 0,
+     "assists": 0,
+     "cleanSheets": 0,
+     "tackles": 5,
+     "saves": 4
+    },
+    {
+     "playerId": "8mqO6OH4Nt",
+     "goals": 1,
+     "assists": 1,
+     "cleanSheets": 0,
+     "tackles": 1,
+     "saves": 0
+    },
+    {
+     "playerId": "ReNgZqapIS",
+     "goals": 3,
+     "assists": 3,
+     "cleanSheets": 0,
+     "tackles": 6,
+     "saves": 0
+    },
+    {
+     "playerId": "zrxblikn95",
+     "goals": 0,
+     "assists": 1,
+     "cleanSheets": 0,
+     "tackles": 0,
+     "saves": 0
+    },
+    {
+     "playerId": "BtL-b1jiQ2",
+     "goals": 1,
+     "assists": 2,
+     "cleanSheets": 0,
+     "tackles": 3,
+     "saves": 0
+    },
+    {
+     "playerId": "-Zg4Ws4nox",
+     "goals": 7,
+     "assists": 4,
+     "cleanSheets": 0,
+     "tackles": 1,
+     "saves": 0
+    },
+    {
+     "playerId": "orEv6D9tHB",
+     "goals": 0,
+     "assists": 0,
+     "cleanSheets": 0,
+     "tackles": 0,
+     "saves": 3
+    },
+    {
+     "playerId": "_0YUxpORwn",
+     "goals": 0,
+     "assists": 0,
+     "cleanSheets": 0,
+     "tackles": 0,
+     "saves": 2
+    },
+    {
+     "playerId": "RZvxakfuj_",
+     "goals": 0,
+     "assists": 0,
+     "cleanSheets": 0,
+     "tackles": 2,
+     "saves": 5
+    }
+   ]
   },
   {
-   "id": "14j5geon00",
-   "homeTeamId": "NizdaHvSyr",
-   "awayTeamId": "PIb0UhzsMa",
+   "id": "svkN54d57g",
+   "homeTeamId": "miqYlLEjJe",
+   "awayTeamId": "rg78sKrXt7",
    "venue": "",
-   "createdAt": "2026-11-19T21:14:00+08:00",
-   "round": "Gameweek 3",
-   "scheduledAt": "2026-11-23T04:00:00.000Z",
-   "status": "scheduled",
-   "homeScore": null,
-   "awayScore": null,
-   "notes": "Time not announced yet (window 19-23 Nov)"
-  },
-  {
-   "id": "d933c4788f",
-   "homeTeamId": "EBbaHWs3jH",
-   "awayTeamId": "HLgvZXR7_c",
-   "venue": "",
-   "createdAt": "2026-11-19T21:14:00+08:00",
+   "createdAt": "2026-11-24T20:59:00.000Z",
    "round": "Gameweek 3",
    "scheduledAt": "2026-11-22T20:00:00.000Z",
-   "status": "scheduled",
-   "homeScore": null,
-   "awayScore": null,
-   "notes": "Referee: Senior (amiej444) | Result by: Rain"
+   "notes": "Referee: senior | Result by: Rain | MVPs: q7q, k4isermdrrrrrr, Honour",
+   "status": "completed",
+   "homeScore": 19,
+   "awayScore": 8,
+   "resultPublishedAt": "2026-11-24T20:59:00.000Z",
+   "stats": [
+    {
+     "playerId": "_0YUxpORwn",
+     "goals": 1,
+     "assists": 0,
+     "cleanSheets": 0,
+     "tackles": 3,
+     "saves": 3
+    },
+    {
+     "playerId": "BxpZVM8856",
+     "goals": 8,
+     "assists": 2,
+     "cleanSheets": 0,
+     "tackles": 5,
+     "saves": 0
+    },
+    {
+     "playerId": "yxaY_kw0An",
+     "goals": 6,
+     "assists": 2,
+     "cleanSheets": 0,
+     "tackles": 5,
+     "saves": 0
+    },
+    {
+     "playerId": "ziGPq0evoc",
+     "goals": 0,
+     "assists": 3,
+     "cleanSheets": 0,
+     "tackles": 3,
+     "saves": 0
+    },
+    {
+     "playerId": "VxRx12pk9H",
+     "goals": 1,
+     "assists": 0,
+     "cleanSheets": 0,
+     "tackles": 0,
+     "saves": 0
+    },
+    {
+     "playerId": "cAvzZhZe_J",
+     "goals": 0,
+     "assists": 0,
+     "cleanSheets": 0,
+     "tackles": 1,
+     "saves": 7
+    },
+    {
+     "playerId": "kh5or_hYJH",
+     "goals": 0,
+     "assists": 1,
+     "cleanSheets": 0,
+     "tackles": 4,
+     "saves": 0
+    },
+    {
+     "playerId": "oqPr1o6oj-",
+     "goals": 1,
+     "assists": 0,
+     "cleanSheets": 0,
+     "tackles": 9,
+     "saves": 1
+    },
+    {
+     "playerId": "fQgMe9qyBE",
+     "goals": 0,
+     "assists": 2,
+     "cleanSheets": 0,
+     "tackles": 4,
+     "saves": 1
+    },
+    {
+     "playerId": "YkuUFz5rg9",
+     "goals": 0,
+     "assists": 0,
+     "cleanSheets": 0,
+     "tackles": 1,
+     "saves": 2
+    },
+    {
+     "playerId": "UadyB__Rr6",
+     "goals": 0,
+     "assists": 0,
+     "cleanSheets": 0,
+     "tackles": 1,
+     "saves": 7
+    },
+    {
+     "playerId": "IW8TgJy7hJ",
+     "goals": 2,
+     "assists": 2,
+     "cleanSheets": 0,
+     "tackles": 1,
+     "saves": 0
+    }
+   ]
   },
   {
-   "id": "v13m075f6w",
-   "homeTeamId": "vHa7-cy0eH",
-   "awayTeamId": "v7tkqAxSDm",
+   "id": "EsULyV_-xp",
+   "homeTeamId": "6pK8hsoDHS",
+   "awayTeamId": "S2oi42eoZB",
    "venue": "",
-   "createdAt": "2026-11-19T21:14:00+08:00",
+   "createdAt": "2026-11-24T20:59:00.000Z",
    "round": "Gameweek 3",
    "scheduledAt": "2026-11-22T20:00:00.000Z",
+   "notes": "Referee: Rain | Broadcaster: Rain | Result by: Rain | MVPs: Jav, Xques, 1uvsaffa1",
+   "status": "completed",
+   "homeScore": 12,
+   "awayScore": 6,
+   "resultPublishedAt": "2026-11-24T20:59:00.000Z",
+   "stats": [
+    {
+     "playerId": "m8oFuuRs1t",
+     "goals": 0,
+     "assists": 0,
+     "cleanSheets": 0,
+     "tackles": 1,
+     "saves": 11
+    },
+    {
+     "playerId": "4eDbo5Kh0i",
+     "goals": 1,
+     "assists": 0,
+     "cleanSheets": 0,
+     "tackles": 5,
+     "saves": 2
+    },
+    {
+     "playerId": "KPCABetcsF",
+     "goals": 2,
+     "assists": 2,
+     "cleanSheets": 0,
+     "tackles": 4,
+     "saves": 0
+    },
+    {
+     "playerId": "iw5B739Ewx",
+     "goals": 2,
+     "assists": 0,
+     "cleanSheets": 0,
+     "tackles": 6,
+     "saves": 0
+    },
+    {
+     "playerId": "cvB4G87m3z",
+     "goals": 6,
+     "assists": 2,
+     "cleanSheets": 0,
+     "tackles": 3,
+     "saves": 0
+    },
+    {
+     "playerId": "Z955zLfMwj",
+     "goals": 0,
+     "assists": 0,
+     "cleanSheets": 0,
+     "tackles": 5,
+     "saves": 0
+    },
+    {
+     "playerId": "JzzzqsgCYK",
+     "goals": 0,
+     "assists": 1,
+     "cleanSheets": 0,
+     "tackles": 3,
+     "saves": 0
+    },
+    {
+     "playerId": "58mDLR01w8",
+     "goals": 0,
+     "assists": 1,
+     "cleanSheets": 0,
+     "tackles": 4,
+     "saves": 0
+    },
+    {
+     "playerId": "znT3AU-ZjF",
+     "goals": 1,
+     "assists": 4,
+     "cleanSheets": 0,
+     "tackles": 4,
+     "saves": 0
+    },
+    {
+     "playerId": "ARnt3I_faJ",
+     "goals": 0,
+     "assists": 1,
+     "cleanSheets": 0,
+     "tackles": 1,
+     "saves": 0
+    },
+    {
+     "playerId": "SYe8qIK5pe",
+     "goals": 3,
+     "assists": 3,
+     "cleanSheets": 0,
+     "tackles": 5,
+     "saves": 0
+    },
+    {
+     "playerId": "_tyn0vi2QJ",
+     "goals": 1,
+     "assists": 0,
+     "cleanSheets": 0,
+     "tackles": 3,
+     "saves": 3
+    },
+    {
+     "playerId": "GHQSPtxVFy",
+     "goals": 1,
+     "assists": 3,
+     "cleanSheets": 0,
+     "tackles": 2,
+     "saves": 0
+    },
+    {
+     "playerId": "_0mUIPZYQA",
+     "goals": 0,
+     "assists": 0,
+     "cleanSheets": 0,
+     "tackles": 3,
+     "saves": 3
+    },
+    {
+     "playerId": "UJx55E-6UC",
+     "goals": 0,
+     "assists": 0,
+     "cleanSheets": 0,
+     "tackles": 3,
+     "saves": 2
+    },
+    {
+     "playerId": "7p4gi7MR_y",
+     "goals": 0,
+     "assists": 0,
+     "cleanSheets": 0,
+     "tackles": 1,
+     "saves": 14
+    },
+    {
+     "playerId": "dnPNr7aThQ",
+     "goals": 0,
+     "assists": 0,
+     "cleanSheets": 0,
+     "tackles": 1,
+     "saves": 3
+    },
+    {
+     "playerId": "p9eTPxB9PI",
+     "goals": 1,
+     "assists": 0,
+     "cleanSheets": 0,
+     "tackles": 3,
+     "saves": 0
+    }
+   ]
+  },
+  {
+   "id": "aEmlydSm3g",
+   "homeTeamId": "W5UWC79tOv",
+   "awayTeamId": "dAU7f_xfOl",
+   "venue": "",
+   "createdAt": "2026-11-28T20:04:00.000Z",
+   "round": "Gameweek 3",
+   "scheduledAt": "2026-11-28T20:04:00.000Z",
+   "notes": "Referee: Rain | +2 goals for loan abuse | + 2 goals for loan abuse | + 3 goals for ff midway through match (3 mins into 1t ) | MVPs: Northpole, cross, Cure",
+   "status": "completed",
+   "homeScore": 11,
+   "awayScore": 3,
+   "resultPublishedAt": "2026-11-28T20:04:00.000Z",
+   "stats": [
+    {
+     "playerId": "eg9_EtqdBX",
+     "goals": 3,
+     "assists": 0,
+     "cleanSheets": 0,
+     "tackles": 2,
+     "saves": 0
+    },
+    {
+     "playerId": "8k3aGWZyZZ",
+     "goals": 1,
+     "assists": 0,
+     "cleanSheets": 0,
+     "tackles": 5,
+     "saves": 2
+    },
+    {
+     "playerId": "dZ7-9clv9w",
+     "goals": 1,
+     "assists": 3,
+     "cleanSheets": 0,
+     "tackles": 0,
+     "saves": 0
+    },
+    {
+     "playerId": "ThDesdhzQM",
+     "goals": 0,
+     "assists": 1,
+     "cleanSheets": 0,
+     "tackles": 1,
+     "saves": 0
+    },
+    {
+     "playerId": "BdooYcF0Jr",
+     "goals": 0,
+     "assists": 1,
+     "cleanSheets": 0,
+     "tackles": 1,
+     "saves": 2
+    },
+    {
+     "playerId": "C1JnGe096Q",
+     "goals": 0,
+     "assists": 0,
+     "cleanSheets": 0,
+     "tackles": 0,
+     "saves": 2
+    },
+    {
+     "playerId": "mJ4xIz-TJF",
+     "goals": 1,
+     "assists": 0,
+     "cleanSheets": 0,
+     "tackles": 0,
+     "saves": 0
+    },
+    {
+     "playerId": "zccGUJQrXX",
+     "goals": 0,
+     "assists": 1,
+     "cleanSheets": 0,
+     "tackles": 1,
+     "saves": 0
+    }
+   ]
+  },
+  {
+   "id": "gw40hpsi13",
+   "homeTeamId": "dAU7f_xfOl",
+   "awayTeamId": "uNpSd3gzM3",
+   "venue": "",
+   "createdAt": "2026-11-27T12:00:00+08:00",
+   "round": "Gameweek 4",
+   "scheduledAt": "2026-11-29T19:15:00.000Z",
    "status": "scheduled",
    "homeScore": null,
    "awayScore": null,
-   "notes": "Referee: Rain | Broadcaster: Rain | Result by: Rain"
+   "notes": "Result by: Rain"
+  },
+  {
+   "id": "gw41yvy582",
+   "homeTeamId": "miqYlLEjJe",
+   "awayTeamId": "6pK8hsoDHS",
+   "venue": "",
+   "createdAt": "2026-11-27T12:00:00+08:00",
+   "round": "Gameweek 4",
+   "scheduledAt": "2026-11-29T18:00:00.000Z",
+   "status": "scheduled",
+   "homeScore": null,
+   "awayScore": null,
+   "notes": "Referee: NAZARI0_RONALDO | Commentator: NAZARI0_RONALDO | Broadcaster: Rain (maybe) | Result by: Rain"
+  },
+  {
+   "id": "gw42c16yrv",
+   "homeTeamId": "W5UWC79tOv",
+   "awayTeamId": "S2oi42eoZB",
+   "venue": "",
+   "createdAt": "2026-11-27T12:00:00+08:00",
+   "round": "Gameweek 4",
+   "scheduledAt": "2026-12-01T04:00:00.000Z",
+   "status": "scheduled",
+   "homeScore": null,
+   "awayScore": null,
+   "notes": "Time to be decided (window 27 Nov - 1 Dec)"
+  },
+  {
+   "id": "gw43id8nl9",
+   "homeTeamId": "YxCiDrNTnK",
+   "awayTeamId": "rg78sKrXt7",
+   "venue": "",
+   "createdAt": "2026-11-27T12:00:00+08:00",
+   "round": "Gameweek 4",
+   "scheduledAt": "2026-12-01T04:00:00.000Z",
+   "status": "scheduled",
+   "homeScore": null,
+   "awayScore": null,
+   "notes": "Time to be decided (window 27 Nov - 1 Dec)"
   }
  ],
  "news": [
   {
-   "id": "RPeewFL_Sj",
-   "slug": "playeroftheweekgameweek1domates-daAMK",
+   "id": "a4m9WyLRn0",
+   "slug": "playeroftheweekgameweek1domates-EIi9X",
    "title": "Player of the Week, Gameweek 1: Domates",
    "excerpt": "Chelsea's Domates takes the GW1 award after dropping 8 goals against Inter Milan.",
    "body": "After a wonderful game against Inter Milan, dropping 8 goals, Domates (Chelsea) has been named Gameweek 1 Player of the Week.",
@@ -2685,8 +3713,8 @@
    "author": "League Staff"
   },
   {
-   "id": "ioukx6FqsB",
-   "slug": "uclplayeroftheweekarescrownedforgameweek-p9JEB",
+   "id": "vcA5zw4mkR",
+   "slug": "uclplayeroftheweekarescrownedforgameweek-kq8_M",
    "title": "UCL Player of the Week: ARES crowned for Gameweek 2",
    "excerpt": "Inter Milan's NEW_ARES takes the GW2 Player of the Week award.",
    "body": "Inter Milan's very own NEW_ARES takes home the prestigious Player of the Week award following an outstanding all-round performance in Gameweek 2.\n\n7 goals | 6 assists | 8 tackles\n\nWith 13 goal contributions and 8 successful tackles, Ares has proven himself a complete player, dominating both offensively and defensively.\n\nDespite strong competition from Hasar, who recorded 10 goals and 3 assists, Ares takes the award thanks to his exceptional overall contribution on the pitch. A well-deserved award for Inter Milan's star player. Can he maintain this form heading into the next gameweek?\n\nGFX credit: Vexintii",
@@ -2697,8 +3725,8 @@
    "author": "League Staff"
   },
   {
-   "id": "Pq9BXCeMnO",
-   "slug": "teamoftheweekgameweek1-zDaEC",
+   "id": "21-FJAqHjA",
+   "slug": "teamoftheweekgameweek1-hnOBb",
    "title": "Team of the Week, Gameweek 1",
    "excerpt": "The Gameweek 1 Team of the Week is revealed.",
    "body": "CF: williamamus (Borussia Dortmund)\nRF: qwps (Chelsea)\nLF: unknown-user (Chelsea)\nCM: WhoAreYou (Chelsea)\nRB: ttnokia (Borussia Dortmund)\nLB: Mizu (Real Madrid)\nGK: leoxpe (Borussia Dortmund)",
@@ -2709,8 +3737,8 @@
    "author": "League Staff"
   },
   {
-   "id": "4dYdbfQvFr",
-   "slug": "teamoftheweekgameweek2-PvnOB",
+   "id": "1zs_HA7EZn",
+   "slug": "teamoftheweekgameweek2-D7jRk",
    "title": "Team of the Week, Gameweek 2",
    "excerpt": "The Gameweek 2 Team of the Week has officially been revealed.",
    "body": "After another exciting gameweek filled with outstanding performances, these 11 players have earned their place in the Gameweek 2 Team of the Week.\n\nCF: qwps (Chelsea)\nRF: NEW_ARES (Inter Milan)\nLF: lord (Inter Milan)\nCAM: BJK_Hasars (Inter Milan)\nCM: slash (AC Milan)\nCM: jvsplexx (Inter Milan)\nRB: Cristophere Karambus (Inter Milan)\nCB: leozito (Chelsea)\nCB: Guti (AC Milan)\nLB: Espathra (AC Milan)\nGK: Xques (Inter Milan)\n\nFrom crucial saves and solid defending to brilliant playmaking and clinical finishing, these players have proven their quality. Congratulations to everyone selected!",
@@ -2718,6 +3746,42 @@
    "category": "Awards",
    "published": true,
    "publishedAt": "2026-11-18T06:48:00.000Z",
+   "author": "League Staff"
+  },
+  {
+   "id": "hKQ3Y1Eysg",
+   "slug": "qwpsdomateschelseasdeadliestduo-abX_b",
+   "title": "QWPS & DOMATES: Chelsea's deadliest duo",
+   "excerpt": "11 goals in 3 games for QWPS, 13 for DOMATES. Chelsea have two players making every appearance count.",
+   "body": "11 goals in just 3 games for QWPS. 13 goals for DOMATES. Let that sink in for a moment.\n\nWhile others are still trying to find their rhythm, Chelsea have two players making every single appearance count. QWPS has been absolutely incredible over his last three games, scoring 11 goals, while DOMATES has been equally impressive with 13 goals to his name. Two players, two incredible goal tallies, and a partnership that is becoming increasingly difficult for anyone to ignore. This isn't just a good run of form anymore. It's a statement.\n\nGame after game, QWPS has shown exactly what Chelsea needed from him. Whether it's finding space between defenders, taking his chances when they come, or stepping up when the team needs someone to make the difference, he keeps delivering. Eleven goals don't happen by accident. Behind those numbers are performances filled with confidence, determination, and an incredible eye for goal.\n\nBut he's not doing it alone. DOMATES has been making his own statement, finding the back of the net 13 times and proving that he's just as dangerous in front of goal. Having two players capable of producing numbers like these gives Chelsea an entirely different level of attacking threat. Defenders can no longer focus on stopping just one player because leaving either of them with space could be enough to change the entire game.\n\nWhat makes this even more impressive is the possibility of what these two can achieve together. QWPS brings his finishing, confidence, and ability to turn opportunities into goals, while DOMATES has shown that he can be just as decisive. Individually, they've already made their mark. Together, they could become one of the most dangerous attacking partnerships in the competition.\n\n11 GOALS. 13 GOALS. 24 GOALS COMBINED.",
+   "imageUrl": "/img/chelsea-duo.jpg",
+   "category": "Spotlight",
+   "published": true,
+   "publishedAt": "2026-11-28T12:00:00+08:00",
+   "author": "League Staff"
+  },
+  {
+   "id": "t7W34gPzbg",
+   "slug": "gameweek3playerandteamoftheweekcomingsoo-7KjEI",
+   "title": "Gameweek 3: Player and Team of the Week coming soon",
+   "excerpt": "The Gameweek 3 awards are on the way. Here are the performances getting everyone talking.",
+   "body": "The Player of the Week and Team of the Week for Gameweek 3 are on the way. While we wait, here are the performances everyone is talking about:\n\nWinny (Chelsea): 7 goals, 2 assists and 4 tackles in the 12-11 win over Barcelona, and man of the match\nq7q (Borussia Dortmund): 8 goals and 2 assists in the 19-8 win over Manchester United, and man of the match\nJav (Paris Saint-Germain): 6 goals and 2 assists in the 12-6 win over Inter Milan, and man of the match\nwyrez (Barcelona): 7 goals and 4 assists in a narrow defeat to Chelsea\nawex (Chelsea): 17 saves in goal\n\nWho takes the award? Stay tuned.",
+   "imageUrl": "",
+   "category": "Awards",
+   "published": true,
+   "publishedAt": "2026-11-29T09:00:00+08:00",
+   "author": "League Staff"
+  },
+  {
+   "id": "GDn3mJNXyn",
+   "slug": "gameweek4fixtures-Od2W2",
+   "title": "Gameweek 4 fixtures",
+   "excerpt": "Real Madrid v Barcelona and Dortmund v PSG are set for Monday 30 November.",
+   "body": "Real Madrid vs Barcelona: Monday 30 November, 3:15 AM\nBorussia Dortmund vs Paris Saint-Germain: Monday 30 November, 2:00 AM\nAC Milan vs Inter Milan: time to be decided\nChelsea vs Manchester United: time to be decided\n\nTimes are Singapore time. Managers and assistant managers must agree a time by 28 November. Matches can be played from 27 November to 1 December.",
+   "imageUrl": "",
+   "category": "Fixtures",
+   "published": true,
+   "publishedAt": "2026-11-27T12:00:00+08:00",
    "author": "League Staff"
   }
  ],

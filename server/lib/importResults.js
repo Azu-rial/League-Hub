@@ -11,14 +11,21 @@ const STAT_FIRST = /\d+\s*(goals?|assists?|tackles?|saves?)\b/i;
 const TS_RE = /[—–-]\s*(\d{1,2})\/(\d{1,2})\/(\d{2}),\s*(\d{1,2}):(\d{2})\s*(AM|PM)\s*$/i;
 const HEADER_RE = /\|\s*([^|]+?)\s+(\d+)\s*[–—-]\s*(\d+)\s+([^|]+?)\s*\|/;
 
-function parseStamp(m) {
+const TS_TIME_RE = /[—–]\s*(Yesterday at\s*)?(\d{1,2}):(\d{2})\s*(AM|PM)\s*$/i;
+const TZ_HOURS = 8; // pasted Discord times are the viewer's local time (Singapore)
+function parseStamp(m, tz = TZ_HOURS) {
   let h = Number(m[4]) % 12;
   if (/pm/i.test(m[6])) h += 12;
-  return new Date(Date.UTC(2000 + Number(m[3]), Number(m[1]) - 1, Number(m[2]), h, Number(m[5]))).toISOString();
+  return new Date(Date.UTC(2000 + Number(m[3]), Number(m[1]) - 1, Number(m[2]), h, Number(m[5])) - tz * 3600000).toISOString();
 }
+const NON_TEAM = /^(statistics|stats|commentator|broadcaster|referee|cl|c_manager|ln2)$/i;
+const cleanMv = t => t.replace(/:\w+:/g, '').replace(/\([^)]*\)/g, '').replace(/@/g, '').replace(/\s+/g, ' ').trim();
 
 function parsePlayerLine(rest) {
   let s = rest.replace(/^@/, '');
+  let position = '', loan = false;
+  const pm = s.match(/\s*[-–—]\s*([A-Za-z]{1,3}(?:\/[A-Za-z]{1,3})*)(?:\s*\((loan)\))?\s*$/i);
+  if (pm) { position = pm[1].toUpperCase(); loan = !!pm[2]; s = s.slice(0, pm.index).trim(); }
   const first = s.search(STAT_FIRST);
   let head = first >= 0 ? s.slice(0, first) : s;
   const tail = first >= 0 ? s.slice(first) : '';
@@ -41,7 +48,7 @@ function parsePlayerLine(rest) {
     spare = '';
   }
   const leftover = spare.match(/\d+/);
-  return { name, roblox, stats, unlabelled: leftover ? leftover[0] : null };
+  return { name, roblox, stats, unlabelled: leftover ? leftover[0] : null, position, loan };
 }
 
 function parseResults(text, opts = {}) {
@@ -52,7 +59,15 @@ function parseResults(text, opts = {}) {
     const line = raw.replace(/^[>\s]+/, '').trim();
     if (!line) return;
     const ts = line.match(TS_RE);
-    if (ts) { stamp = parseStamp(ts); return; }
+    if (ts) { stamp = parseStamp(ts, opts.tzHours ?? TZ_HOURS); return; }
+    const tt = opts.today && line.match(TS_TIME_RE);
+    if (tt) {
+      const base = new Date(`${opts.today}T00:00:00Z`);
+      if (tt[1]) base.setUTCDate(base.getUTCDate() - 1);
+      const [yy, mo, dd] = base.toISOString().slice(0, 10).split('-').map(Number);
+      stamp = parseStamp([null, mo, dd, yy - 2000, tt[2], tt[3], tt[4]], opts.tzHours ?? TZ_HOURS);
+      return;
+    }
     const h = line.match(HEADER_RE);
     if (h && /^:/.test(line)) {
       finish();
@@ -67,6 +82,8 @@ function parseResults(text, opts = {}) {
     const mv = line.match(/^(🥇|🥈|🥉)\s*\|\s*(.+)$/u);
     if (mv) { cur.mvps.push(mv[2].replace(/:\w+:/g, '').replace(/\([^)]*\)/g, '').replace(/@/g, '').replace(/\s+/g, ' ').trim()); return; }
     const pl = line.match(/^:([A-Za-z_]+):\s*\|\s*(@.+)$/);
+    if (pl && /^manofthematch$/i.test(pl[1])) { cur.mvps.unshift(cleanMv(pl[2])); return; }
+    if (pl && NON_TEAM.test(pl[1])) return;
     if (pl) {
       const p = parsePlayerLine(pl[2]);
       if (!p.name) return;
@@ -74,7 +91,7 @@ function parseResults(text, opts = {}) {
       cur.stats.push({ teamRef: pl[1], ...p });
       return;
     }
-    if (/\bff\b|no stats/i.test(line) && !/^:\w+:\s*\|/.test(line)) cur.notes.push(line.replace(/:\w+:/g, '').replace(/\s+/g, ' ').trim());
+    if (/\bff\b|no stats|loan abuse|\+\s*\d+\s*goals?/i.test(line)) cur.notes.push(line.replace(/:\w+:/g, '').replace(/^\s*note\s*/i, '').replace(/^[\s|]+/, '').replace(/\s+/g, ' ').trim());
   });
   finish();
   return { matches, warnings };
@@ -98,7 +115,7 @@ function applyImport(d, parsed, news = [], opts = {}) {
     if (!home || !away) { rep.skipped.push(`${pm.home} ${pm.homeScore}-${pm.awayScore} ${pm.away}: team not found`); return; }
     const round = pm.round || 'Gameweek';
     const when = pm.date || new Date().toISOString();
-    const notes = [pm.referee ? `Referee: ${pm.referee}` : '', ...pm.notes, pm.mvps.length ? `MVPs: ${pm.mvps.join(', ')}` : ''].filter(Boolean).join(' | ');
+    const notes = [...new Set([pm.referee ? `Referee: ${pm.referee}` : '', ...pm.notes, pm.mvps.length ? `MVPs: ${pm.mvps.join(', ')}` : ''].filter(Boolean))].join(' | ');
     let m = d.matches.find(x => x.homeTeamId === home.id && x.awayTeamId === away.id && x.round === round);
     if (m) rep.matchesUpdated++;
     else { m = { id: nanoid(10), homeTeamId: home.id, awayTeamId: away.id, venue: '', createdAt: when }; d.matches.push(m); rep.matchesCreated++; }
@@ -117,8 +134,10 @@ function applyImport(d, parsed, news = [], opts = {}) {
         if (s.roblox && !p.roblox) p.roblox = s.roblox;
         if (did && !p.discordId) p.discordId = did;
         if (did && p.discordId === did && low(p.name) !== low(s.name) && !d.players.some(x => x !== p && low(x.name) === low(s.name))) p.name = s.name;
-        p.teamId = team.id; p.active = true; rep.playersUpdated++;
+        if (!s.loan) p.teamId = team.id;
+        p.active = true; rep.playersUpdated++;
       }
+      if (s.position) p.position = s.position;
       const e = byPlayer.get(p.id) || { playerId: p.id, goals: 0, assists: 0, cleanSheets: 0, tackles: 0, saves: 0 };
       KEYS.forEach(k => { e[k] += s.stats[k] || 0; });
       byPlayer.set(p.id, e);
