@@ -22,7 +22,7 @@
    "name": "Real Madrid",
    "shortName": "Real Madrid",
    "tag": "RMA",
-   "owner": "iHxrveyST",
+   "owner": "Vacant",
    "color": "#febe10",
    "ownerDiscordId": "",
    "roleId": "",
@@ -54,7 +54,7 @@
    "name": "Paris Saint-Germain",
    "shortName": "PSG",
    "tag": "PSG",
-   "owner": "velo",
+   "owner": "diegovot",
    "color": "#004170",
    "ownerDiscordId": "",
    "roleId": "",
@@ -192,7 +192,7 @@
    "name": "slash",
    "discordId": "",
    "roblox": "patataconyuca",
-   "teamId": "W5UWC79tOv",
+   "teamId": "",
    "position": "",
    "number": "",
    "base": {
@@ -257,14 +257,15 @@
     "saves": 0
    },
    "active": true,
-   "createdAt": "2026-11-06T05:56:00.000Z"
+   "createdAt": "2026-11-06T05:56:00.000Z",
+   "role": "Manager"
   },
   {
    "id": "7nh5fAupp0",
    "name": "unknown-user (AC Milan)",
    "discordId": "",
    "roblox": "",
-   "teamId": "W5UWC79tOv",
+   "teamId": "",
    "position": "",
    "number": "",
    "base": {
@@ -293,7 +294,8 @@
     "saves": 0
    },
    "active": true,
-   "createdAt": "2026-11-06T05:56:00.000Z"
+   "createdAt": "2026-11-06T05:56:00.000Z",
+   "role": "Manager"
   },
   {
    "id": "WvgR0p4h2D",
@@ -336,7 +338,7 @@
    "name": "Vxbr4",
    "discordId": "",
    "roblox": "vxbr4",
-   "teamId": "rg78sKrXt7",
+   "teamId": "",
    "position": "",
    "number": "",
    "base": {
@@ -372,7 +374,7 @@
    "name": "Ryukkj",
    "discordId": "",
    "roblox": "yRyu9x",
-   "teamId": "rg78sKrXt7",
+   "teamId": "",
    "position": "",
    "number": "",
    "base": {
@@ -390,7 +392,7 @@
    "name": "yNoel4x",
    "discordId": "",
    "roblox": "",
-   "teamId": "rg78sKrXt7",
+   "teamId": "",
    "position": "",
    "number": "",
    "base": {
@@ -408,7 +410,7 @@
    "name": "VITOR SARROP GK🧤",
    "discordId": "",
    "roblox": "",
-   "teamId": "rg78sKrXt7",
+   "teamId": "",
    "position": "",
    "number": "",
    "base": {
@@ -426,7 +428,7 @@
    "name": "williamamus",
    "discordId": "",
    "roblox": "zheytgf",
-   "teamId": "miqYlLEjJe",
+   "teamId": "",
    "position": "",
    "number": "",
    "base": {
@@ -444,7 +446,7 @@
    "name": "zzeerrooxx_",
    "discordId": "",
    "roblox": "",
-   "teamId": "miqYlLEjJe",
+   "teamId": "",
    "position": "CM/LF",
    "number": "",
    "base": {
@@ -462,7 +464,7 @@
    "name": "red1zk",
    "discordId": "",
    "roblox": "Red_RobloxTeOdio",
-   "teamId": "miqYlLEjJe",
+   "teamId": "dAU7f_xfOl",
    "position": "",
    "number": "",
    "base": {
@@ -480,7 +482,7 @@
    "name": "ttnokia",
    "discordId": "",
    "roblox": "rip_zoro17812",
-   "teamId": "miqYlLEjJe",
+   "teamId": "",
    "position": "",
    "number": "",
    "base": {
@@ -516,7 +518,7 @@
    "name": "ZIUTEK",
    "discordId": "",
    "roblox": "zygzusiek",
-   "teamId": "miqYlLEjJe",
+   "teamId": "uNpSd3gzM3",
    "position": "",
    "number": "",
    "base": {
@@ -534,7 +536,7 @@
    "name": "leoxpe",
    "discordId": "",
    "roblox": "",
-   "teamId": "miqYlLEjJe",
+   "teamId": "",
    "position": "",
    "number": "",
    "base": {
@@ -552,7 +554,7 @@
    "name": "vqk",
    "discordId": "",
    "roblox": "olegmaster42",
-   "teamId": "dAU7f_xfOl",
+   "teamId": "6pK8hsoDHS",
    "position": "",
    "number": "",
    "base": {
@@ -588,7 +590,7 @@
    "name": "Robot_kubiki",
    "discordId": "",
    "roblox": "Robot2001_rubbit",
-   "teamId": "6pK8hsoDHS",
+   "teamId": "",
    "position": "CF",
    "number": "",
    "base": {
@@ -642,7 +644,7 @@
    "name": "Valery",
    "discordId": "",
    "roblox": "HIBIKll",
-   "teamId": "dAU7f_xfOl",
+   "teamId": "miqYlLEjJe",
    "position": "",
    "number": "",
    "base": {
@@ -660,7 +662,7 @@
    "name": "Santzware",
    "discordId": "",
    "roblox": "santi_241134",
-   "teamId": "dAU7f_xfOl",
+   "teamId": "miqYlLEjJe",
    "position": "",
    "number": "",
    "base": {
@@ -678,7 +680,7 @@
    "name": "netfetcher",
    "discordId": "",
    "roblox": "",
-   "teamId": "dAU7f_xfOl",
+   "teamId": "",
    "position": "",
    "number": "",
    "base": {
@@ -696,7 +698,7 @@
    "name": "Crazy_Normal",
    "discordId": "",
    "roblox": "Fullynormal2",
-   "teamId": "dAU7f_xfOl",
+   "teamId": "",
    "position": "",
    "number": "",
    "base": {
@@ -732,7 +734,7 @@
    "name": "fico",
    "discordId": "",
    "roblox": "ficoRiper",
-   "teamId": "dAU7f_xfOl",
+   "teamId": "",
    "position": "",
    "number": "",
    "base": {
@@ -779,7 +781,8 @@
     "saves": 0
    },
    "active": true,
-   "createdAt": "2026-11-11T17:41:00.000Z"
+   "createdAt": "2026-11-11T17:41:00.000Z",
+   "role": "Manager"
   },
   {
    "id": "8BF38BOHZ-",
@@ -876,7 +879,7 @@
    "name": "MARC",
    "discordId": "",
    "roblox": "MarcSR492012",
-   "teamId": "S2oi42eoZB",
+   "teamId": "",
    "position": "",
    "number": "",
    "base": {
@@ -894,7 +897,7 @@
    "name": "Vexintii",
    "discordId": "",
    "roblox": "",
-   "teamId": "S2oi42eoZB",
+   "teamId": "miqYlLEjJe",
    "position": "",
    "number": "",
    "base": {
@@ -912,7 +915,7 @@
    "name": "tekky",
    "discordId": "",
    "roblox": "10kingfromsea3",
-   "teamId": "S2oi42eoZB",
+   "teamId": "rg78sKrXt7",
    "position": "",
    "number": "",
    "base": {
@@ -930,7 +933,7 @@
    "name": "unknown-user (Inter)",
    "discordId": "",
    "roblox": "",
-   "teamId": "S2oi42eoZB",
+   "teamId": "",
    "position": "",
    "number": "",
    "base": {
@@ -947,8 +950,8 @@
    "id": "UcT9rqjyZq",
    "name": "yGouzinn",
    "discordId": "",
-   "roblox": "",
-   "teamId": "S2oi42eoZB",
+   "roblox": "yGouzinn",
+   "teamId": "W5UWC79tOv",
    "position": "",
    "number": "",
    "base": {
@@ -966,7 +969,7 @@
    "name": "Presi",
    "discordId": "",
    "roblox": "CHD201410",
-   "teamId": "S2oi42eoZB",
+   "teamId": "",
    "position": "",
    "number": "",
    "base": {
@@ -1038,7 +1041,7 @@
    "name": "Sevhz",
    "discordId": "",
    "roblox": "",
-   "teamId": "dAU7f_xfOl",
+   "teamId": "",
    "position": "",
    "number": "",
    "base": {
@@ -1056,7 +1059,7 @@
    "name": "RIP_SANJI",
    "discordId": "",
    "roblox": "Edubr458r",
-   "teamId": "dAU7f_xfOl",
+   "teamId": "",
    "position": "",
    "number": "",
    "base": {
@@ -1182,7 +1185,7 @@
    "name": "Lkf7",
    "discordId": "",
    "roblox": "Robloxian474436416",
-   "teamId": "S2oi42eoZB",
+   "teamId": "",
    "position": "",
    "number": "",
    "base": {
@@ -1218,7 +1221,7 @@
    "name": "gioo",
    "discordId": "",
    "roblox": "giovanito_gamer123",
-   "teamId": "S2oi42eoZB",
+   "teamId": "",
    "position": "",
    "number": "",
    "base": {
@@ -1247,7 +1250,8 @@
     "saves": 0
    },
    "active": true,
-   "createdAt": "2026-11-14T23:27:00.000Z"
+   "createdAt": "2026-11-14T23:27:00.000Z",
+   "role": "Assistant Manager"
   },
   {
    "id": "JXYX5K_eyd",
@@ -1308,7 +1312,7 @@
    "name": "Kachuga",
    "discordId": "",
    "roblox": "gabrieltong31",
-   "teamId": "rg78sKrXt7",
+   "teamId": "dAU7f_xfOl",
    "position": "",
    "number": "",
    "base": {
@@ -1326,7 +1330,7 @@
    "name": "Loreee",
    "discordId": "",
    "roblox": "TheBlackElMejor",
-   "teamId": "rg78sKrXt7",
+   "teamId": "",
    "position": "",
    "number": "",
    "base": {
@@ -1344,7 +1348,7 @@
    "name": "Syr",
    "discordId": "",
    "roblox": "",
-   "teamId": "rg78sKrXt7",
+   "teamId": "",
    "position": "",
    "number": "",
    "base": {
@@ -1362,7 +1366,7 @@
    "name": "chozanblud",
    "discordId": "",
    "roblox": "",
-   "teamId": "rg78sKrXt7",
+   "teamId": "",
    "position": "",
    "number": "",
    "base": {
@@ -1380,7 +1384,7 @@
    "name": "lory",
    "discordId": "",
    "roblox": "Loryvx1",
-   "teamId": "6pK8hsoDHS",
+   "teamId": "",
    "position": "",
    "number": "",
    "base": {
@@ -1398,7 +1402,7 @@
    "name": "KrkGusta",
    "discordId": "",
    "roblox": "GustavoGarciaA",
-   "teamId": "6pK8hsoDHS",
+   "teamId": "",
    "position": "",
    "number": "",
    "base": {
@@ -1416,7 +1420,7 @@
    "name": "GutiOwnsMe",
    "discordId": "",
    "roblox": "tearsfulldream",
-   "teamId": "6pK8hsoDHS",
+   "teamId": "",
    "position": "",
    "number": "",
    "base": {
@@ -1434,7 +1438,7 @@
    "name": "hoje é meu aniversário",
    "discordId": "",
    "roblox": "",
-   "teamId": "6pK8hsoDHS",
+   "teamId": "",
    "position": "",
    "number": "",
    "base": {
@@ -1463,7 +1467,8 @@
     "saves": 0
    },
    "active": true,
-   "createdAt": "2026-11-16T09:08:00.000Z"
+   "createdAt": "2026-11-16T09:08:00.000Z",
+   "role": "Manager"
   },
   {
    "id": "BtL-b1jiQ2",
@@ -1505,7 +1510,7 @@
    "id": "aPjPxmaNWO",
    "name": "gotahgotha",
    "discordId": "",
-   "roblox": "",
+   "roblox": "Gotahgotha",
    "teamId": "uNpSd3gzM3",
    "position": "",
    "number": "",
@@ -1542,7 +1547,7 @@
    "name": "P_99",
    "discordId": "",
    "roblox": "Camelo3O",
-   "teamId": "YxCiDrNTnK",
+   "teamId": "",
    "position": "",
    "number": "",
    "base": {
@@ -1578,7 +1583,7 @@
    "name": "Mud",
    "discordId": "",
    "roblox": "MudPnW",
-   "teamId": "YxCiDrNTnK",
+   "teamId": "",
    "position": "",
    "number": "",
    "base": {
@@ -1596,7 +1601,7 @@
    "name": "nosafe_word",
    "discordId": "",
    "roblox": "",
-   "teamId": "W5UWC79tOv",
+   "teamId": "",
    "position": "",
    "number": "",
    "base": {
@@ -1650,7 +1655,7 @@
    "name": "YoMinha",
    "discordId": "",
    "roblox": "YoM1nha",
-   "teamId": "rg78sKrXt7",
+   "teamId": "W5UWC79tOv",
    "position": "GK/CM",
    "number": "",
    "base": {
@@ -1740,7 +1745,7 @@
    "name": "Ryo",
    "discordId": "",
    "roblox": "koichikunuwubaaka",
-   "teamId": "miqYlLEjJe",
+   "teamId": "uNpSd3gzM3",
    "position": "CM",
    "number": "",
    "base": {
@@ -1830,7 +1835,7 @@
    "name": "Tils",
    "discordId": "",
    "roblox": "RyMpelLLlTilsXen",
-   "teamId": "miqYlLEjJe",
+   "teamId": "W5UWC79tOv",
    "position": "RB",
    "number": "",
    "base": {
@@ -1848,7 +1853,7 @@
    "name": "Honour",
    "discordId": "",
    "roblox": "9cdsg",
-   "teamId": "dAU7f_xfOl",
+   "teamId": "W5UWC79tOv",
    "position": "GK",
    "number": "",
    "base": {
@@ -1902,7 +1907,7 @@
    "name": "gabrielelk31",
    "discordId": "",
    "roblox": "",
-   "teamId": "rg78sKrXt7",
+   "teamId": "",
    "position": "RF/LF",
    "number": "",
    "base": {
@@ -1931,14 +1936,15 @@
     "saves": 0
    },
    "active": true,
-   "createdAt": "2026-11-24T20:59:00.000Z"
+   "createdAt": "2026-11-24T20:59:00.000Z",
+   "role": "Assistant Manager"
   },
   {
    "id": "IW8TgJy7hJ",
    "name": "Arkonxxz",
    "discordId": "",
    "roblox": "dejvisnonsomyn",
-   "teamId": "rg78sKrXt7",
+   "teamId": "",
    "position": "CF",
    "number": "",
    "base": {
@@ -1967,7 +1973,8 @@
     "saves": 0
    },
    "active": true,
-   "createdAt": "2026-11-24T20:59:00.000Z"
+   "createdAt": "2026-11-24T20:59:00.000Z",
+   "role": "Manager"
   },
   {
    "id": "4eDbo5Kh0i",
@@ -1992,7 +1999,7 @@
    "name": "Matiks",
    "discordId": "",
    "roblox": "its_matik",
-   "teamId": "6pK8hsoDHS",
+   "teamId": "dAU7f_xfOl",
    "position": "LF/RF",
    "number": "",
    "base": {
@@ -2010,7 +2017,7 @@
    "name": "BlogerSeeD",
    "discordId": "",
    "roblox": "",
-   "teamId": "6pK8hsoDHS",
+   "teamId": "",
    "position": "CM",
    "number": "",
    "base": {
@@ -2028,7 +2035,7 @@
    "name": "holagb121",
    "discordId": "",
    "roblox": "",
-   "teamId": "6pK8hsoDHS",
+   "teamId": "",
    "position": "RB",
    "number": "",
    "base": {
@@ -2046,7 +2053,7 @@
    "name": "Deam",
    "discordId": "",
    "roblox": "",
-   "teamId": "6pK8hsoDHS",
+   "teamId": "",
    "position": "LF",
    "number": "",
    "base": {
@@ -2064,7 +2071,7 @@
    "name": "unkindled",
    "discordId": "",
    "roblox": "HeikeKun",
-   "teamId": "6pK8hsoDHS",
+   "teamId": "",
    "position": "CM",
    "number": "",
    "base": {
@@ -2082,7 +2089,7 @@
    "name": "1uvsaffa1",
    "discordId": "",
    "roblox": "",
-   "teamId": "S2oi42eoZB",
+   "teamId": "",
    "position": "RF",
    "number": "",
    "base": {
@@ -2154,7 +2161,7 @@
    "name": "LENNZZZZZ",
    "discordId": "",
    "roblox": "Pelican_3D",
-   "teamId": "W5UWC79tOv",
+   "teamId": "uNpSd3gzM3",
    "position": "GK",
    "number": "",
    "base": {
@@ -2165,14 +2172,15 @@
     "saves": 0
    },
    "active": true,
-   "createdAt": "2026-11-28T20:04:00.000Z"
+   "createdAt": "2026-11-28T20:04:00.000Z",
+   "role": "Assistant Manager"
   },
   {
    "id": "mJ4xIz-TJF",
    "name": ".sevh",
    "discordId": "",
    "roblox": "",
-   "teamId": "dAU7f_xfOl",
+   "teamId": "",
    "position": "CF",
    "number": "",
    "base": {
@@ -2208,7 +2216,7 @@
    "name": "zerox",
    "discordId": "",
    "roblox": "",
-   "teamId": "uNpSd3gzM3",
+   "teamId": "",
    "position": "CM/LF",
    "number": "",
    "base": {
@@ -2220,6 +2228,1378 @@
    },
    "active": true,
    "createdAt": "2026-11-24T20:26:00.000Z"
+  },
+  {
+   "id": "rp23odrm11",
+   "name": "bolacha",
+   "discordId": "",
+   "roblox": "pepe021739",
+   "teamId": "YxCiDrNTnK",
+   "position": "",
+   "number": "",
+   "base": {
+    "goals": 0,
+    "assists": 0,
+    "cleanSheets": 0,
+    "tackles": 0,
+    "saves": 0
+   },
+   "active": true,
+   "createdAt": "2026-11-29T12:20:15.137Z",
+   "role": "Assistant Manager"
+  },
+  {
+   "id": "rpw348rfit",
+   "name": "Itzthatviper",
+   "discordId": "",
+   "roblox": "Vi_UnKn0wn",
+   "teamId": "YxCiDrNTnK",
+   "position": "",
+   "number": "",
+   "base": {
+    "goals": 0,
+    "assists": 0,
+    "cleanSheets": 0,
+    "tackles": 0,
+    "saves": 0
+   },
+   "active": true,
+   "createdAt": "2026-11-29T12:20:15.137Z"
+  },
+  {
+   "id": "rxvpzp4tu9",
+   "name": "jvjvandareto.",
+   "discordId": "",
+   "roblox": "",
+   "teamId": "YxCiDrNTnK",
+   "position": "",
+   "number": "",
+   "base": {
+    "goals": 0,
+    "assists": 0,
+    "cleanSheets": 0,
+    "tackles": 0,
+    "saves": 0
+   },
+   "active": true,
+   "createdAt": "2026-11-29T12:20:15.137Z"
+  },
+  {
+   "id": "r2ck92r3e5",
+   "name": "suzui",
+   "discordId": "",
+   "roblox": "Steyrt",
+   "teamId": "YxCiDrNTnK",
+   "position": "",
+   "number": "",
+   "base": {
+    "goals": 0,
+    "assists": 0,
+    "cleanSheets": 0,
+    "tackles": 0,
+    "saves": 0
+   },
+   "active": true,
+   "createdAt": "2026-11-29T12:20:15.137Z"
+  },
+  {
+   "id": "rkogt3jnu4",
+   "name": "nerickles",
+   "discordId": "1400585814680928376",
+   "roblox": "",
+   "teamId": "YxCiDrNTnK",
+   "position": "",
+   "number": "",
+   "base": {
+    "goals": 0,
+    "assists": 0,
+    "cleanSheets": 0,
+    "tackles": 0,
+    "saves": 0
+   },
+   "active": true,
+   "createdAt": "2026-11-29T12:20:15.137Z"
+  },
+  {
+   "id": "r1f55nxxsx",
+   "name": "PataoDoVasco2",
+   "discordId": "",
+   "roblox": "",
+   "teamId": "YxCiDrNTnK",
+   "position": "",
+   "number": "",
+   "base": {
+    "goals": 0,
+    "assists": 0,
+    "cleanSheets": 0,
+    "tackles": 0,
+    "saves": 0
+   },
+   "active": true,
+   "createdAt": "2026-11-29T12:20:15.137Z"
+  },
+  {
+   "id": "r9tkoeh8l0",
+   "name": "K_taraze",
+   "discordId": "",
+   "roblox": "",
+   "teamId": "YxCiDrNTnK",
+   "position": "",
+   "number": "",
+   "base": {
+    "goals": 0,
+    "assists": 0,
+    "cleanSheets": 0,
+    "tackles": 0,
+    "saves": 0
+   },
+   "active": true,
+   "createdAt": "2026-11-29T12:20:15.137Z"
+  },
+  {
+   "id": "racaxm0wqu",
+   "name": "alguemlegal123",
+   "discordId": "1200076242876121301",
+   "roblox": "",
+   "teamId": "YxCiDrNTnK",
+   "position": "",
+   "number": "",
+   "base": {
+    "goals": 0,
+    "assists": 0,
+    "cleanSheets": 0,
+    "tackles": 0,
+    "saves": 0
+   },
+   "active": true,
+   "createdAt": "2026-11-29T12:20:15.137Z"
+  },
+  {
+   "id": "rv8nspolbq",
+   "name": "Jayden",
+   "discordId": "",
+   "roblox": "Pingu698094",
+   "teamId": "YxCiDrNTnK",
+   "position": "",
+   "number": "",
+   "base": {
+    "goals": 0,
+    "assists": 0,
+    "cleanSheets": 0,
+    "tackles": 0,
+    "saves": 0
+   },
+   "active": true,
+   "createdAt": "2026-11-29T12:20:15.137Z"
+  },
+  {
+   "id": "rvgrluqvi2",
+   "name": "Santii",
+   "discordId": "",
+   "roblox": "SpreenDMD",
+   "teamId": "dAU7f_xfOl",
+   "position": "",
+   "number": "",
+   "base": {
+    "goals": 0,
+    "assists": 0,
+    "cleanSheets": 0,
+    "tackles": 0,
+    "saves": 0
+   },
+   "active": true,
+   "createdAt": "2026-11-29T12:20:15.137Z"
+  },
+  {
+   "id": "rtdp2879pc",
+   "name": "Monkeythegoat",
+   "discordId": "",
+   "roblox": "jakepaul2006055",
+   "teamId": "dAU7f_xfOl",
+   "position": "",
+   "number": "",
+   "base": {
+    "goals": 0,
+    "assists": 0,
+    "cleanSheets": 0,
+    "tackles": 0,
+    "saves": 0
+   },
+   "active": true,
+   "createdAt": "2026-11-29T12:20:15.137Z"
+  },
+  {
+   "id": "rjnkgdjr4d",
+   "name": "السفاح",
+   "discordId": "",
+   "roblox": "",
+   "teamId": "dAU7f_xfOl",
+   "position": "",
+   "number": "",
+   "base": {
+    "goals": 0,
+    "assists": 0,
+    "cleanSheets": 0,
+    "tackles": 0,
+    "saves": 0
+   },
+   "active": true,
+   "createdAt": "2026-11-29T12:20:15.137Z"
+  },
+  {
+   "id": "rbdi9eb9wn",
+   "name": "oclin",
+   "discordId": "",
+   "roblox": "henriqueguilherme443",
+   "teamId": "dAU7f_xfOl",
+   "position": "",
+   "number": "",
+   "base": {
+    "goals": 0,
+    "assists": 0,
+    "cleanSheets": 0,
+    "tackles": 0,
+    "saves": 0
+   },
+   "active": true,
+   "createdAt": "2026-11-29T12:20:15.137Z"
+  },
+  {
+   "id": "r63v2rnfcx",
+   "name": "Gabbesto",
+   "discordId": "",
+   "roblox": "",
+   "teamId": "dAU7f_xfOl",
+   "position": "",
+   "number": "",
+   "base": {
+    "goals": 0,
+    "assists": 0,
+    "cleanSheets": 0,
+    "tackles": 0,
+    "saves": 0
+   },
+   "active": true,
+   "createdAt": "2026-11-29T12:20:15.137Z"
+  },
+  {
+   "id": "rejo4hi1ir",
+   "name": "GoatDeath",
+   "discordId": "",
+   "roblox": "TheAdonis0",
+   "teamId": "W5UWC79tOv",
+   "position": "",
+   "number": "",
+   "base": {
+    "goals": 0,
+    "assists": 0,
+    "cleanSheets": 0,
+    "tackles": 0,
+    "saves": 0
+   },
+   "active": true,
+   "createdAt": "2026-11-29T12:20:15.137Z"
+  },
+  {
+   "id": "rk63z4n3wn",
+   "name": "bisnagotobiascm16.",
+   "discordId": "",
+   "roblox": "",
+   "teamId": "W5UWC79tOv",
+   "position": "",
+   "number": "",
+   "base": {
+    "goals": 0,
+    "assists": 0,
+    "cleanSheets": 0,
+    "tackles": 0,
+    "saves": 0
+   },
+   "active": true,
+   "createdAt": "2026-11-29T12:20:15.137Z"
+  },
+  {
+   "id": "rbq4idn6mm",
+   "name": "DANYBALL",
+   "discordId": "",
+   "roblox": "",
+   "teamId": "W5UWC79tOv",
+   "position": "",
+   "number": "",
+   "base": {
+    "goals": 0,
+    "assists": 0,
+    "cleanSheets": 0,
+    "tackles": 0,
+    "saves": 0
+   },
+   "active": true,
+   "createdAt": "2026-11-29T12:20:15.137Z"
+  },
+  {
+   "id": "rg6fqi2296",
+   "name": "otec",
+   "discordId": "",
+   "roblox": "Dripper5ek1",
+   "teamId": "W5UWC79tOv",
+   "position": "",
+   "number": "",
+   "base": {
+    "goals": 0,
+    "assists": 0,
+    "cleanSheets": 0,
+    "tackles": 0,
+    "saves": 0
+   },
+   "active": true,
+   "createdAt": "2026-11-29T12:20:15.137Z"
+  },
+  {
+   "id": "r5pwgdn48l",
+   "name": "summrsbiggestglazerkireikireikirei",
+   "discordId": "",
+   "roblox": "",
+   "teamId": "W5UWC79tOv",
+   "position": "",
+   "number": "",
+   "base": {
+    "goals": 0,
+    "assists": 0,
+    "cleanSheets": 0,
+    "tackles": 0,
+    "saves": 0
+   },
+   "active": true,
+   "createdAt": "2026-11-29T12:20:15.138Z"
+  },
+  {
+   "id": "rcm2gixwav",
+   "name": "pedro",
+   "discordId": "",
+   "roblox": "",
+   "teamId": "W5UWC79tOv",
+   "position": "",
+   "number": "",
+   "base": {
+    "goals": 0,
+    "assists": 0,
+    "cleanSheets": 0,
+    "tackles": 0,
+    "saves": 0
+   },
+   "active": true,
+   "createdAt": "2026-11-29T12:20:15.138Z"
+  },
+  {
+   "id": "rcdqodu79p",
+   "name": "ph4nt_0m",
+   "discordId": "",
+   "roblox": "F1_Phantom75",
+   "teamId": "S2oi42eoZB",
+   "position": "",
+   "number": "",
+   "base": {
+    "goals": 0,
+    "assists": 0,
+    "cleanSheets": 0,
+    "tackles": 0,
+    "saves": 0
+   },
+   "active": true,
+   "createdAt": "2026-11-29T12:20:15.138Z",
+   "role": "Manager"
+  },
+  {
+   "id": "rqc19bd5f0",
+   "name": "White.whiiteemogger",
+   "discordId": "",
+   "roblox": "",
+   "teamId": "S2oi42eoZB",
+   "position": "",
+   "number": "",
+   "base": {
+    "goals": 0,
+    "assists": 0,
+    "cleanSheets": 0,
+    "tackles": 0,
+    "saves": 0
+   },
+   "active": true,
+   "createdAt": "2026-11-29T12:20:15.138Z"
+  },
+  {
+   "id": "rqspw8b7y1",
+   "name": "ztannhauuseer",
+   "discordId": "",
+   "roblox": "",
+   "teamId": "S2oi42eoZB",
+   "position": "",
+   "number": "",
+   "base": {
+    "goals": 0,
+    "assists": 0,
+    "cleanSheets": 0,
+    "tackles": 0,
+    "saves": 0
+   },
+   "active": true,
+   "createdAt": "2026-11-29T12:20:15.138Z"
+  },
+  {
+   "id": "rplmupxf0z",
+   "name": "PATRICK JAIN",
+   "discordId": "",
+   "roblox": "",
+   "teamId": "S2oi42eoZB",
+   "position": "",
+   "number": "",
+   "base": {
+    "goals": 0,
+    "assists": 0,
+    "cleanSheets": 0,
+    "tackles": 0,
+    "saves": 0
+   },
+   "active": true,
+   "createdAt": "2026-11-29T12:20:15.138Z"
+  },
+  {
+   "id": "rrfbt5x544",
+   "name": "Thkenarki_",
+   "discordId": "",
+   "roblox": "",
+   "teamId": "S2oi42eoZB",
+   "position": "",
+   "number": "",
+   "base": {
+    "goals": 0,
+    "assists": 0,
+    "cleanSheets": 0,
+    "tackles": 0,
+    "saves": 0
+   },
+   "active": true,
+   "createdAt": "2026-11-29T12:20:15.138Z"
+  },
+  {
+   "id": "re315r8tvd",
+   "name": "Josueeesito",
+   "discordId": "",
+   "roblox": "",
+   "teamId": "S2oi42eoZB",
+   "position": "",
+   "number": "",
+   "base": {
+    "goals": 0,
+    "assists": 0,
+    "cleanSheets": 0,
+    "tackles": 0,
+    "saves": 0
+   },
+   "active": true,
+   "createdAt": "2026-11-29T12:20:15.138Z"
+  },
+  {
+   "id": "rzgksvq18l",
+   "name": "Indribo",
+   "discordId": "",
+   "roblox": "",
+   "teamId": "S2oi42eoZB",
+   "position": "",
+   "number": "",
+   "base": {
+    "goals": 0,
+    "assists": 0,
+    "cleanSheets": 0,
+    "tackles": 0,
+    "saves": 0
+   },
+   "active": true,
+   "createdAt": "2026-11-29T12:20:15.138Z"
+  },
+  {
+   "id": "rz794ggi6n",
+   "name": "Yinxis",
+   "discordId": "",
+   "roblox": "",
+   "teamId": "S2oi42eoZB",
+   "position": "",
+   "number": "",
+   "base": {
+    "goals": 0,
+    "assists": 0,
+    "cleanSheets": 0,
+    "tackles": 0,
+    "saves": 0
+   },
+   "active": true,
+   "createdAt": "2026-11-29T12:20:15.138Z"
+  },
+  {
+   "id": "rhg410vxhc",
+   "name": "Us shinelkk20ll",
+   "discordId": "",
+   "roblox": "",
+   "teamId": "S2oi42eoZB",
+   "position": "",
+   "number": "",
+   "base": {
+    "goals": 0,
+    "assists": 0,
+    "cleanSheets": 0,
+    "tackles": 0,
+    "saves": 0
+   },
+   "active": true,
+   "createdAt": "2026-11-29T12:20:15.138Z"
+  },
+  {
+   "id": "rtcvej04be",
+   "name": "Rubii",
+   "discordId": "",
+   "roblox": "xR4_bii",
+   "teamId": "S2oi42eoZB",
+   "position": "",
+   "number": "",
+   "base": {
+    "goals": 0,
+    "assists": 0,
+    "cleanSheets": 0,
+    "tackles": 0,
+    "saves": 0
+   },
+   "active": true,
+   "createdAt": "2026-11-29T12:20:15.138Z"
+  },
+  {
+   "id": "r38ylwuj1c",
+   "name": "Fran",
+   "discordId": "",
+   "roblox": "smdvdkdvd",
+   "teamId": "S2oi42eoZB",
+   "position": "",
+   "number": "",
+   "base": {
+    "goals": 0,
+    "assists": 0,
+    "cleanSheets": 0,
+    "tackles": 0,
+    "saves": 0
+   },
+   "active": true,
+   "createdAt": "2026-11-29T12:20:15.138Z"
+  },
+  {
+   "id": "r39co3lh3e",
+   "name": "ksglazixlt",
+   "discordId": "",
+   "roblox": "",
+   "teamId": "S2oi42eoZB",
+   "position": "",
+   "number": "",
+   "base": {
+    "goals": 0,
+    "assists": 0,
+    "cleanSheets": 0,
+    "tackles": 0,
+    "saves": 0
+   },
+   "active": true,
+   "createdAt": "2026-11-29T12:20:15.138Z"
+  },
+  {
+   "id": "rzkem7blkj",
+   "name": "cicless",
+   "discordId": "",
+   "roblox": "neublauu",
+   "teamId": "uNpSd3gzM3",
+   "position": "",
+   "number": "",
+   "base": {
+    "goals": 0,
+    "assists": 0,
+    "cleanSheets": 0,
+    "tackles": 0,
+    "saves": 0
+   },
+   "active": true,
+   "createdAt": "2026-11-29T12:20:15.138Z"
+  },
+  {
+   "id": "rukry9xehj",
+   "name": "rev",
+   "discordId": "",
+   "roblox": "revenantt777",
+   "teamId": "uNpSd3gzM3",
+   "position": "",
+   "number": "",
+   "base": {
+    "goals": 0,
+    "assists": 0,
+    "cleanSheets": 0,
+    "tackles": 0,
+    "saves": 0
+   },
+   "active": true,
+   "createdAt": "2026-11-29T12:20:15.138Z"
+  },
+  {
+   "id": "rml4623pfh",
+   "name": "Tadiesfromitalia",
+   "discordId": "",
+   "roblox": "",
+   "teamId": "uNpSd3gzM3",
+   "position": "",
+   "number": "",
+   "base": {
+    "goals": 0,
+    "assists": 0,
+    "cleanSheets": 0,
+    "tackles": 0,
+    "saves": 0
+   },
+   "active": true,
+   "createdAt": "2026-11-29T12:20:15.138Z"
+  },
+  {
+   "id": "rctsh1fxpp",
+   "name": "Tom",
+   "discordId": "",
+   "roblox": "TomStark506",
+   "teamId": "uNpSd3gzM3",
+   "position": "",
+   "number": "",
+   "base": {
+    "goals": 0,
+    "assists": 0,
+    "cleanSheets": 0,
+    "tackles": 0,
+    "saves": 0
+   },
+   "active": true,
+   "createdAt": "2026-11-29T12:20:15.138Z"
+  },
+  {
+   "id": "r7w911t538",
+   "name": "Leon",
+   "discordId": "",
+   "roblox": "",
+   "teamId": "uNpSd3gzM3",
+   "position": "",
+   "number": "",
+   "base": {
+    "goals": 0,
+    "assists": 0,
+    "cleanSheets": 0,
+    "tackles": 0,
+    "saves": 0
+   },
+   "active": true,
+   "createdAt": "2026-11-29T12:20:15.138Z"
+  },
+  {
+   "id": "ry634d76li",
+   "name": "gaelin2",
+   "discordId": "1516920220038729750",
+   "roblox": "",
+   "teamId": "uNpSd3gzM3",
+   "position": "",
+   "number": "",
+   "base": {
+    "goals": 0,
+    "assists": 0,
+    "cleanSheets": 0,
+    "tackles": 0,
+    "saves": 0
+   },
+   "active": true,
+   "createdAt": "2026-11-29T12:20:15.138Z"
+  },
+  {
+   "id": "rjt19inuaa",
+   "name": "minipresuntoxde",
+   "discordId": "1071988990380613662",
+   "roblox": "",
+   "teamId": "uNpSd3gzM3",
+   "position": "",
+   "number": "",
+   "base": {
+    "goals": 0,
+    "assists": 0,
+    "cleanSheets": 0,
+    "tackles": 0,
+    "saves": 0
+   },
+   "active": true,
+   "createdAt": "2026-11-29T12:20:15.138Z"
+  },
+  {
+   "id": "rjvbuluuy5",
+   "name": "Loki_Slayer25",
+   "discordId": "",
+   "roblox": "xLoki_Bizkit25",
+   "teamId": "uNpSd3gzM3",
+   "position": "",
+   "number": "",
+   "base": {
+    "goals": 0,
+    "assists": 0,
+    "cleanSheets": 0,
+    "tackles": 0,
+    "saves": 0
+   },
+   "active": true,
+   "createdAt": "2026-11-29T12:20:15.138Z"
+  },
+  {
+   "id": "roit15sat4",
+   "name": "octa",
+   "discordId": "",
+   "roblox": "messiankarador",
+   "teamId": "uNpSd3gzM3",
+   "position": "",
+   "number": "",
+   "base": {
+    "goals": 0,
+    "assists": 0,
+    "cleanSheets": 0,
+    "tackles": 0,
+    "saves": 0
+   },
+   "active": true,
+   "createdAt": "2026-11-29T12:20:15.138Z"
+  },
+  {
+   "id": "r9ahj06f55",
+   "name": "mazooo036",
+   "discordId": "",
+   "roblox": "",
+   "teamId": "uNpSd3gzM3",
+   "position": "",
+   "number": "",
+   "base": {
+    "goals": 0,
+    "assists": 0,
+    "cleanSheets": 0,
+    "tackles": 0,
+    "saves": 0
+   },
+   "active": true,
+   "createdAt": "2026-11-29T12:20:15.138Z"
+  },
+  {
+   "id": "rx7670meat",
+   "name": "hagi's good boy",
+   "discordId": "",
+   "roblox": "crazy11084",
+   "teamId": "miqYlLEjJe",
+   "position": "",
+   "number": "",
+   "base": {
+    "goals": 0,
+    "assists": 0,
+    "cleanSheets": 0,
+    "tackles": 0,
+    "saves": 0
+   },
+   "active": true,
+   "createdAt": "2026-11-29T12:20:15.138Z",
+   "role": "Assistant Manager"
+  },
+  {
+   "id": "rnqqlefynh",
+   "name": "HaytCat",
+   "discordId": "",
+   "roblox": "",
+   "teamId": "miqYlLEjJe",
+   "position": "",
+   "number": "",
+   "base": {
+    "goals": 0,
+    "assists": 0,
+    "cleanSheets": 0,
+    "tackles": 0,
+    "saves": 0
+   },
+   "active": true,
+   "createdAt": "2026-11-29T12:20:15.138Z",
+   "role": "Manager"
+  },
+  {
+   "id": "r4h0p8ka44",
+   "name": "Vorvos",
+   "discordId": "",
+   "roblox": "",
+   "teamId": "miqYlLEjJe",
+   "position": "",
+   "number": "",
+   "base": {
+    "goals": 0,
+    "assists": 0,
+    "cleanSheets": 0,
+    "tackles": 0,
+    "saves": 0
+   },
+   "active": true,
+   "createdAt": "2026-11-29T12:20:15.138Z"
+  },
+  {
+   "id": "r14iirqits",
+   "name": "ownedbybolacha",
+   "discordId": "",
+   "roblox": "seiadz",
+   "teamId": "miqYlLEjJe",
+   "position": "",
+   "number": "",
+   "base": {
+    "goals": 0,
+    "assists": 0,
+    "cleanSheets": 0,
+    "tackles": 0,
+    "saves": 0
+   },
+   "active": true,
+   "createdAt": "2026-11-29T12:20:15.138Z"
+  },
+  {
+   "id": "r952ooof2q",
+   "name": "ttnear",
+   "discordId": "",
+   "roblox": "near12000",
+   "teamId": "miqYlLEjJe",
+   "position": "",
+   "number": "",
+   "base": {
+    "goals": 0,
+    "assists": 0,
+    "cleanSheets": 0,
+    "tackles": 0,
+    "saves": 0
+   },
+   "active": true,
+   "createdAt": "2026-11-29T12:20:15.138Z"
+  },
+  {
+   "id": "r808x11f35",
+   "name": "kArALaLL",
+   "discordId": "",
+   "roblox": "iumeirah",
+   "teamId": "miqYlLEjJe",
+   "position": "",
+   "number": "",
+   "base": {
+    "goals": 0,
+    "assists": 0,
+    "cleanSheets": 0,
+    "tackles": 0,
+    "saves": 0
+   },
+   "active": true,
+   "createdAt": "2026-11-29T12:20:15.138Z"
+  },
+  {
+   "id": "rz0e820q7m",
+   "name": "shidokzh",
+   "discordId": "1383535345001435187",
+   "roblox": "",
+   "teamId": "miqYlLEjJe",
+   "position": "",
+   "number": "",
+   "base": {
+    "goals": 0,
+    "assists": 0,
+    "cleanSheets": 0,
+    "tackles": 0,
+    "saves": 0
+   },
+   "active": true,
+   "createdAt": "2026-11-29T12:20:15.138Z"
+  },
+  {
+   "id": "r7ocoy0s2h",
+   "name": "Nokia Of Doom",
+   "discordId": "",
+   "roblox": "",
+   "teamId": "miqYlLEjJe",
+   "position": "",
+   "number": "",
+   "base": {
+    "goals": 0,
+    "assists": 0,
+    "cleanSheets": 0,
+    "tackles": 0,
+    "saves": 0
+   },
+   "active": true,
+   "createdAt": "2026-11-29T12:20:15.138Z"
+  },
+  {
+   "id": "rqaj99nfbl",
+   "name": "sumtemplze",
+   "discordId": "",
+   "roblox": "",
+   "teamId": "miqYlLEjJe",
+   "position": "",
+   "number": "",
+   "base": {
+    "goals": 0,
+    "assists": 0,
+    "cleanSheets": 0,
+    "tackles": 0,
+    "saves": 0
+   },
+   "active": true,
+   "createdAt": "2026-11-29T12:20:15.138Z"
+  },
+  {
+   "id": "rph7ukgm7o",
+   "name": "Seeyun",
+   "discordId": "",
+   "roblox": "09988676",
+   "teamId": "miqYlLEjJe",
+   "position": "",
+   "number": "",
+   "base": {
+    "goals": 0,
+    "assists": 0,
+    "cleanSheets": 0,
+    "tackles": 0,
+    "saves": 0
+   },
+   "active": true,
+   "createdAt": "2026-11-29T12:20:15.138Z"
+  },
+  {
+   "id": "ro3xr7u7uo",
+   "name": "vazhniykolpak",
+   "discordId": "",
+   "roblox": "yukinokolpak",
+   "teamId": "miqYlLEjJe",
+   "position": "",
+   "number": "",
+   "base": {
+    "goals": 0,
+    "assists": 0,
+    "cleanSheets": 0,
+    "tackles": 0,
+    "saves": 0
+   },
+   "active": true,
+   "createdAt": "2026-11-29T12:20:15.138Z"
+  },
+  {
+   "id": "rsifgq6ni5",
+   "name": "virtuousvirtxsainted_",
+   "discordId": "",
+   "roblox": "",
+   "teamId": "miqYlLEjJe",
+   "position": "",
+   "number": "",
+   "base": {
+    "goals": 0,
+    "assists": 0,
+    "cleanSheets": 0,
+    "tackles": 0,
+    "saves": 0
+   },
+   "active": true,
+   "createdAt": "2026-11-29T12:20:15.138Z"
+  },
+  {
+   "id": "rv8kqz3fy4",
+   "name": "King_R4kzrx",
+   "discordId": "",
+   "roblox": "garfield_326",
+   "teamId": "miqYlLEjJe",
+   "position": "",
+   "number": "",
+   "base": {
+    "goals": 0,
+    "assists": 0,
+    "cleanSheets": 0,
+    "tackles": 0,
+    "saves": 0
+   },
+   "active": true,
+   "createdAt": "2026-11-29T12:20:15.138Z"
+  },
+  {
+   "id": "rcmljk5emf",
+   "name": "pishaaaaaaa",
+   "discordId": "1535133245283373168",
+   "roblox": "",
+   "teamId": "miqYlLEjJe",
+   "position": "",
+   "number": "",
+   "base": {
+    "goals": 0,
+    "assists": 0,
+    "cleanSheets": 0,
+    "tackles": 0,
+    "saves": 0
+   },
+   "active": true,
+   "createdAt": "2026-11-29T12:20:15.138Z"
+  },
+  {
+   "id": "rr2pwfigco",
+   "name": "apollo22",
+   "discordId": "",
+   "roblox": "oazartaon5",
+   "teamId": "miqYlLEjJe",
+   "position": "",
+   "number": "",
+   "base": {
+    "goals": 0,
+    "assists": 0,
+    "cleanSheets": 0,
+    "tackles": 0,
+    "saves": 0
+   },
+   "active": true,
+   "createdAt": "2026-11-29T12:20:15.138Z"
+  },
+  {
+   "id": "r3jv5ek06x",
+   "name": "white",
+   "discordId": "",
+   "roblox": "akirikou3",
+   "teamId": "miqYlLEjJe",
+   "position": "",
+   "number": "",
+   "base": {
+    "goals": 0,
+    "assists": 0,
+    "cleanSheets": 0,
+    "tackles": 0,
+    "saves": 0
+   },
+   "active": true,
+   "createdAt": "2026-11-29T12:20:15.138Z"
+  },
+  {
+   "id": "rf5giuoluv",
+   "name": "Neffis",
+   "discordId": "",
+   "roblox": "",
+   "teamId": "6pK8hsoDHS",
+   "position": "",
+   "number": "",
+   "base": {
+    "goals": 0,
+    "assists": 0,
+    "cleanSheets": 0,
+    "tackles": 0,
+    "saves": 0
+   },
+   "active": true,
+   "createdAt": "2026-11-29T12:20:15.138Z"
+  },
+  {
+   "id": "rgfo9o6h4b",
+   "name": "lordebarcohk19r",
+   "discordId": "",
+   "roblox": "",
+   "teamId": "6pK8hsoDHS",
+   "position": "",
+   "number": "",
+   "base": {
+    "goals": 0,
+    "assists": 0,
+    "cleanSheets": 0,
+    "tackles": 0,
+    "saves": 0
+   },
+   "active": true,
+   "createdAt": "2026-11-29T12:20:15.138Z"
+  },
+  {
+   "id": "rv0ckjvuat",
+   "name": "Sanji.michael_kaiser",
+   "discordId": "",
+   "roblox": "",
+   "teamId": "6pK8hsoDHS",
+   "position": "",
+   "number": "",
+   "base": {
+    "goals": 0,
+    "assists": 0,
+    "cleanSheets": 0,
+    "tackles": 0,
+    "saves": 0
+   },
+   "active": true,
+   "createdAt": "2026-11-29T12:20:15.138Z"
+  },
+  {
+   "id": "rvtovqwcb6",
+   "name": "kafr1s",
+   "discordId": "",
+   "roblox": "",
+   "teamId": "6pK8hsoDHS",
+   "position": "",
+   "number": "",
+   "base": {
+    "goals": 0,
+    "assists": 0,
+    "cleanSheets": 0,
+    "tackles": 0,
+    "saves": 0
+   },
+   "active": true,
+   "createdAt": "2026-11-29T12:20:15.138Z"
+  },
+  {
+   "id": "rq0lsd9myf",
+   "name": "Robotdip_pon",
+   "discordId": "",
+   "roblox": "",
+   "teamId": "6pK8hsoDHS",
+   "position": "",
+   "number": "",
+   "base": {
+    "goals": 0,
+    "assists": 0,
+    "cleanSheets": 0,
+    "tackles": 0,
+    "saves": 0
+   },
+   "active": true,
+   "createdAt": "2026-11-29T12:20:15.138Z"
+  },
+  {
+   "id": "rjouv4i4xa",
+   "name": "wawita_305",
+   "discordId": "888548078347517992",
+   "roblox": "",
+   "teamId": "6pK8hsoDHS",
+   "position": "",
+   "number": "",
+   "base": {
+    "goals": 0,
+    "assists": 0,
+    "cleanSheets": 0,
+    "tackles": 0,
+    "saves": 0
+   },
+   "active": true,
+   "createdAt": "2026-11-29T12:20:15.138Z"
+  },
+  {
+   "id": "rcedjpram2",
+   "name": "vipsone",
+   "discordId": "",
+   "roblox": "vipsone88",
+   "teamId": "rg78sKrXt7",
+   "position": "",
+   "number": "",
+   "base": {
+    "goals": 0,
+    "assists": 0,
+    "cleanSheets": 0,
+    "tackles": 0,
+    "saves": 0
+   },
+   "active": true,
+   "createdAt": "2026-11-29T12:20:15.138Z"
+  },
+  {
+   "id": "rfu4idrhlr",
+   "name": "themfz",
+   "discordId": "1014997440564306031",
+   "roblox": "",
+   "teamId": "rg78sKrXt7",
+   "position": "",
+   "number": "",
+   "base": {
+    "goals": 0,
+    "assists": 0,
+    "cleanSheets": 0,
+    "tackles": 0,
+    "saves": 0
+   },
+   "active": true,
+   "createdAt": "2026-11-29T12:20:15.138Z"
+  },
+  {
+   "id": "rw3jmgbcrj",
+   "name": "Ryuryuasdnasd",
+   "discordId": "",
+   "roblox": "",
+   "teamId": "rg78sKrXt7",
+   "position": "",
+   "number": "",
+   "base": {
+    "goals": 0,
+    "assists": 0,
+    "cleanSheets": 0,
+    "tackles": 0,
+    "saves": 0
+   },
+   "active": true,
+   "createdAt": "2026-11-29T12:20:15.138Z"
+  },
+  {
+   "id": "r6pa5fnyzb",
+   "name": "Coelho",
+   "discordId": "",
+   "roblox": "Pedro280345",
+   "teamId": "rg78sKrXt7",
+   "position": "",
+   "number": "",
+   "base": {
+    "goals": 0,
+    "assists": 0,
+    "cleanSheets": 0,
+    "tackles": 0,
+    "saves": 0
+   },
+   "active": true,
+   "createdAt": "2026-11-29T12:20:15.138Z"
+  },
+  {
+   "id": "r7ldtesymt",
+   "name": "Salsicha",
+   "discordId": "",
+   "roblox": "kaique_Profx",
+   "teamId": "rg78sKrXt7",
+   "position": "",
+   "number": "",
+   "base": {
+    "goals": 0,
+    "assists": 0,
+    "cleanSheets": 0,
+    "tackles": 0,
+    "saves": 0
+   },
+   "active": true,
+   "createdAt": "2026-11-29T12:20:15.138Z"
+  },
+  {
+   "id": "rkyojne5cv",
+   "name": "Kaaede",
+   "discordId": "",
+   "roblox": "ManLike3131",
+   "teamId": "rg78sKrXt7",
+   "position": "",
+   "number": "",
+   "base": {
+    "goals": 0,
+    "assists": 0,
+    "cleanSheets": 0,
+    "tackles": 0,
+    "saves": 0
+   },
+   "active": true,
+   "createdAt": "2026-11-29T12:20:15.138Z"
+  },
+  {
+   "id": "rtky4ybx4t",
+   "name": "PADOW",
+   "discordId": "",
+   "roblox": "DragonX16g",
+   "teamId": "rg78sKrXt7",
+   "position": "",
+   "number": "",
+   "base": {
+    "goals": 0,
+    "assists": 0,
+    "cleanSheets": 0,
+    "tackles": 0,
+    "saves": 0
+   },
+   "active": true,
+   "createdAt": "2026-11-29T12:20:15.138Z"
+  },
+  {
+   "id": "r5uz3oama6",
+   "name": "👽 | SuperThyme",
+   "discordId": "",
+   "roblox": "",
+   "teamId": "rg78sKrXt7",
+   "position": "",
+   "number": "",
+   "base": {
+    "goals": 0,
+    "assists": 0,
+    "cleanSheets": 0,
+    "tackles": 0,
+    "saves": 0
+   },
+   "active": true,
+   "createdAt": "2026-11-29T12:20:15.138Z"
+  },
+  {
+   "id": "r7uko07thf",
+   "name": "EXU_Ttblackkreidafastflags",
+   "discordId": "",
+   "roblox": "",
+   "teamId": "rg78sKrXt7",
+   "position": "",
+   "number": "",
+   "base": {
+    "goals": 0,
+    "assists": 0,
+    "cleanSheets": 0,
+    "tackles": 0,
+    "saves": 0
+   },
+   "active": true,
+   "createdAt": "2026-11-29T12:20:15.138Z"
+  },
+  {
+   "id": "rcla716yeu",
+   "name": "Dem10",
+   "discordId": "",
+   "roblox": "",
+   "teamId": "rg78sKrXt7",
+   "position": "",
+   "number": "",
+   "base": {
+    "goals": 0,
+    "assists": 0,
+    "cleanSheets": 0,
+    "tackles": 0,
+    "saves": 0
+   },
+   "active": true,
+   "createdAt": "2026-11-29T12:20:15.138Z"
+  },
+  {
+   "id": "rubde18q5l",
+   "name": "k_iw711",
+   "discordId": "1318552389615091804",
+   "roblox": "",
+   "teamId": "rg78sKrXt7",
+   "position": "",
+   "number": "",
+   "base": {
+    "goals": 0,
+    "assists": 0,
+    "cleanSheets": 0,
+    "tackles": 0,
+    "saves": 0
+   },
+   "active": true,
+   "createdAt": "2026-11-29T12:20:15.138Z"
+  },
+  {
+   "id": "rvlkvioyj9",
+   "name": "walora",
+   "discordId": "",
+   "roblox": "XD_EARLYGOLD",
+   "teamId": "rg78sKrXt7",
+   "position": "",
+   "number": "",
+   "base": {
+    "goals": 0,
+    "assists": 0,
+    "cleanSheets": 0,
+    "tackles": 0,
+    "saves": 0
+   },
+   "active": true,
+   "createdAt": "2026-11-29T12:20:15.138Z"
   }
  ],
  "matches": [
