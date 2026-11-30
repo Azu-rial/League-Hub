@@ -13,7 +13,7 @@ const remote = !!(REDIS_URL && REDIS_TOKEN);
 const KEY = 'league:db', VER = 'league:ver';
 
 const defaults = {
-  admins: [], teams: [], players: [], matches: [], news: [],
+  admins: [], teams: [], players: [], matches: [], news: [], transactions: [],
   settings: {
     leagueName: 'Champions League', seasonName: 'Season 2',
     tagline: 'Fixtures. Results. Standings. One place.',

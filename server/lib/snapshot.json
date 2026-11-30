@@ -22,7 +22,7 @@
    "name": "Real Madrid",
    "shortName": "Real Madrid",
    "tag": "RMA",
-   "owner": "Vacant",
+   "owner": "Crazy_Normal",
    "color": "#febe10",
    "ownerDiscordId": "",
    "roleId": "",
@@ -87,7 +87,7 @@
    "name": "Manchester United",
    "shortName": "Man United",
    "tag": "MUN",
-   "owner": "Neshee",
+   "owner": "omurna",
    "color": "#da291c",
    "ownerDiscordId": "",
    "roleId": "",
@@ -96,7 +96,8 @@
    "description": "",
    "slug": "manchester-united",
    "active": true,
-   "createdAt": "2026-11-28T22:17:46.312Z"
+   "createdAt": "2026-11-28T22:17:46.312Z",
+   "goalResetRound": 4
   },
   {
    "id": "YxCiDrNTnK",
@@ -283,7 +284,7 @@
    "name": "Neshee",
    "discordId": "",
    "roblox": "xxSlashee",
-   "teamId": "rg78sKrXt7",
+   "teamId": "",
    "position": "",
    "number": "",
    "base": {
@@ -295,14 +296,14 @@
    },
    "active": true,
    "createdAt": "2026-11-06T05:56:00.000Z",
-   "role": "Manager"
+   "role": ""
   },
   {
    "id": "WvgR0p4h2D",
    "name": "CrossFIT",
    "discordId": "",
    "roblox": "",
-   "teamId": "rg78sKrXt7",
+   "teamId": "",
    "position": "",
    "number": "",
    "base": {
@@ -313,14 +314,15 @@
     "saves": 0
    },
    "active": true,
-   "createdAt": "2026-11-06T05:56:00.000Z"
+   "createdAt": "2026-11-06T05:56:00.000Z",
+   "role": ""
   },
   {
    "id": "IJmQD51j66",
    "name": "blud",
    "discordId": "",
    "roblox": "Robloxian98954639",
-   "teamId": "rg78sKrXt7",
+   "teamId": "",
    "position": "",
    "number": "",
    "base": {
@@ -331,7 +333,8 @@
     "saves": 0
    },
    "active": true,
-   "createdAt": "2026-11-06T05:56:00.000Z"
+   "createdAt": "2026-11-06T05:56:00.000Z",
+   "role": ""
   },
   {
    "id": "EqZNEfbsEF",
@@ -356,7 +359,7 @@
    "name": "Texis",
    "discordId": "",
    "roblox": "SlashRTexis",
-   "teamId": "rg78sKrXt7",
+   "teamId": "",
    "position": "",
    "number": "",
    "base": {
@@ -367,7 +370,8 @@
     "saves": 0
    },
    "active": true,
-   "createdAt": "2026-11-06T05:56:00.000Z"
+   "createdAt": "2026-11-06T05:56:00.000Z",
+   "role": ""
   },
   {
    "id": "v2C1AA2bXZ",
@@ -518,7 +522,7 @@
    "name": "ZIUTEK",
    "discordId": "",
    "roblox": "zygzusiek",
-   "teamId": "uNpSd3gzM3",
+   "teamId": "YxCiDrNTnK",
    "position": "",
    "number": "",
    "base": {
@@ -660,9 +664,9 @@
   {
    "id": "553FRj50sZ",
    "name": "Santzware",
-   "discordId": "",
+   "discordId": "969392323056255017",
    "roblox": "santi_241134",
-   "teamId": "miqYlLEjJe",
+   "teamId": "",
    "position": "",
    "number": "",
    "base": {
@@ -698,7 +702,7 @@
    "name": "Crazy_Normal",
    "discordId": "",
    "roblox": "Fullynormal2",
-   "teamId": "",
+   "teamId": "dAU7f_xfOl",
    "position": "",
    "number": "",
    "base": {
@@ -709,14 +713,15 @@
     "saves": 0
    },
    "active": true,
-   "createdAt": "2026-11-08T19:11:00.000Z"
+   "createdAt": "2026-11-08T19:11:00.000Z",
+   "role": "Manager"
   },
   {
    "id": "ufifVQXebg",
    "name": "xeerien",
-   "discordId": "",
+   "discordId": "1407871074170962074",
    "roblox": "",
-   "teamId": "dAU7f_xfOl",
+   "teamId": "miqYlLEjJe",
    "position": "RB",
    "number": "",
    "base": {
@@ -787,7 +792,7 @@
   {
    "id": "8BF38BOHZ-",
    "name": "Domates",
-   "discordId": "",
+   "discordId": "1539244125990297730",
    "roblox": "kaya4513",
    "teamId": "YxCiDrNTnK",
    "position": "LF",
@@ -915,7 +920,7 @@
    "name": "tekky",
    "discordId": "",
    "roblox": "10kingfromsea3",
-   "teamId": "rg78sKrXt7",
+   "teamId": "",
    "position": "",
    "number": "",
    "base": {
@@ -926,7 +931,8 @@
     "saves": 0
    },
    "active": true,
-   "createdAt": "2026-11-11T17:41:00.000Z"
+   "createdAt": "2026-11-11T17:41:00.000Z",
+   "role": ""
   },
   {
    "id": "ayIhMyU56t",
@@ -949,7 +955,7 @@
   {
    "id": "UcT9rqjyZq",
    "name": "yGouzinn",
-   "discordId": "",
+   "discordId": "490892485464424459",
    "roblox": "yGouzinn",
    "teamId": "W5UWC79tOv",
    "position": "",
@@ -1021,9 +1027,9 @@
   {
    "id": "HIdzjfw2UE",
    "name": "yum",
-   "discordId": "",
+   "discordId": "628158385271078932",
    "roblox": "inviu3",
-   "teamId": "YxCiDrNTnK",
+   "teamId": "6pK8hsoDHS",
    "position": "LB",
    "number": "",
    "base": {
@@ -1075,9 +1081,9 @@
   {
    "id": "NIIOsdRgok",
    "name": "Slender",
-   "discordId": "",
+   "discordId": "1008798731975544942",
    "roblox": "superslender000s",
-   "teamId": "dAU7f_xfOl",
+   "teamId": "miqYlLEjJe",
    "position": "",
    "number": "",
    "base": {
@@ -1294,7 +1300,7 @@
    "name": "Razaryn",
    "discordId": "",
    "roblox": "",
-   "teamId": "rg78sKrXt7",
+   "teamId": "",
    "position": "",
    "number": "",
    "base": {
@@ -1305,7 +1311,8 @@
     "saves": 0
    },
    "active": true,
-   "createdAt": "2026-11-15T23:34:00.000Z"
+   "createdAt": "2026-11-15T23:34:00.000Z",
+   "role": ""
   },
   {
    "id": "FBfDyJSa4w",
@@ -1889,7 +1896,7 @@
    "name": "Fin",
    "discordId": "",
    "roblox": "Tgrbart",
-   "teamId": "rg78sKrXt7",
+   "teamId": "",
    "position": "RB/LB",
    "number": "",
    "base": {
@@ -1900,7 +1907,8 @@
     "saves": 0
    },
    "active": true,
-   "createdAt": "2026-11-24T20:59:00.000Z"
+   "createdAt": "2026-11-24T20:59:00.000Z",
+   "role": ""
   },
   {
    "id": "fQgMe9qyBE",
@@ -1923,7 +1931,7 @@
   {
    "id": "UadyB__Rr6",
    "name": "JiraiyaIsDihGreat",
-   "discordId": "",
+   "discordId": "892725692981207040",
    "roblox": "",
    "teamId": "rg78sKrXt7",
    "position": "LF/GK",
@@ -1937,7 +1945,7 @@
    },
    "active": true,
    "createdAt": "2026-11-24T20:59:00.000Z",
-   "role": "Assistant Manager"
+   "role": ""
   },
   {
    "id": "IW8TgJy7hJ",
@@ -2196,9 +2204,9 @@
   {
    "id": "C2s9WDxoNt",
    "name": "neco",
-   "discordId": "",
+   "discordId": "1479139183195853001",
    "roblox": "2owua",
-   "teamId": "dAU7f_xfOl",
+   "teamId": "",
    "position": "LF",
    "number": "",
    "base": {
@@ -2521,9 +2529,9 @@
   {
    "id": "rbq4idn6mm",
    "name": "DANYBALL",
-   "discordId": "",
+   "discordId": "980652757281280073",
    "roblox": "",
-   "teamId": "W5UWC79tOv",
+   "teamId": "6pK8hsoDHS",
    "position": "",
    "number": "",
    "base": {
@@ -2665,9 +2673,9 @@
   },
   {
    "id": "rrfbt5x544",
-   "name": "Thkenarki_",
+   "name": "kenarkiqy",
    "discordId": "",
-   "roblox": "",
+   "roblox": "kenarki30",
    "teamId": "S2oi42eoZB",
    "position": "",
    "number": "",
@@ -2684,9 +2692,9 @@
   {
    "id": "re315r8tvd",
    "name": "Josueeesito",
-   "discordId": "",
+   "discordId": "1401735797849194579",
    "roblox": "",
-   "teamId": "S2oi42eoZB",
+   "teamId": "",
    "position": "",
    "number": "",
    "base": {
@@ -2792,9 +2800,9 @@
   {
    "id": "r39co3lh3e",
    "name": "ksglazixlt",
-   "discordId": "",
+   "discordId": "798585216947191880",
    "roblox": "",
-   "teamId": "S2oi42eoZB",
+   "teamId": "",
    "position": "",
    "number": "",
    "base": {
@@ -3028,9 +3036,9 @@
   {
    "id": "r4h0p8ka44",
    "name": "Vorvos",
-   "discordId": "",
+   "discordId": "742677543504707645",
    "roblox": "",
-   "teamId": "miqYlLEjJe",
+   "teamId": "",
    "position": "",
    "number": "",
    "base": {
@@ -3046,9 +3054,9 @@
   {
    "id": "r14iirqits",
    "name": "ownedbybolacha",
-   "discordId": "",
+   "discordId": "1090698960965992683",
    "roblox": "seiadz",
-   "teamId": "miqYlLEjJe",
+   "teamId": "",
    "position": "",
    "number": "",
    "base": {
@@ -3190,9 +3198,9 @@
   {
    "id": "rsifgq6ni5",
    "name": "virtuousvirtxsainted_",
-   "discordId": "",
+   "discordId": "980276372389888010",
    "roblox": "",
-   "teamId": "miqYlLEjJe",
+   "teamId": "",
    "position": "",
    "number": "",
    "base": {
@@ -3390,7 +3398,7 @@
    "name": "vipsone",
    "discordId": "",
    "roblox": "vipsone88",
-   "teamId": "rg78sKrXt7",
+   "teamId": "",
    "position": "",
    "number": "",
    "base": {
@@ -3401,14 +3409,15 @@
     "saves": 0
    },
    "active": true,
-   "createdAt": "2026-11-29T12:20:15.138Z"
+   "createdAt": "2026-11-29T12:20:15.138Z",
+   "role": ""
   },
   {
    "id": "rfu4idrhlr",
    "name": "themfz",
    "discordId": "1014997440564306031",
    "roblox": "",
-   "teamId": "rg78sKrXt7",
+   "teamId": "",
    "position": "",
    "number": "",
    "base": {
@@ -3419,14 +3428,15 @@
     "saves": 0
    },
    "active": true,
-   "createdAt": "2026-11-29T12:20:15.138Z"
+   "createdAt": "2026-11-29T12:20:15.138Z",
+   "role": ""
   },
   {
    "id": "rw3jmgbcrj",
    "name": "Ryuryuasdnasd",
    "discordId": "",
    "roblox": "",
-   "teamId": "rg78sKrXt7",
+   "teamId": "",
    "position": "",
    "number": "",
    "base": {
@@ -3437,14 +3447,15 @@
     "saves": 0
    },
    "active": true,
-   "createdAt": "2026-11-29T12:20:15.138Z"
+   "createdAt": "2026-11-29T12:20:15.138Z",
+   "role": ""
   },
   {
    "id": "r6pa5fnyzb",
    "name": "Coelho",
    "discordId": "",
    "roblox": "Pedro280345",
-   "teamId": "rg78sKrXt7",
+   "teamId": "",
    "position": "",
    "number": "",
    "base": {
@@ -3455,14 +3466,15 @@
     "saves": 0
    },
    "active": true,
-   "createdAt": "2026-11-29T12:20:15.138Z"
+   "createdAt": "2026-11-29T12:20:15.138Z",
+   "role": ""
   },
   {
    "id": "r7ldtesymt",
    "name": "Salsicha",
    "discordId": "",
    "roblox": "kaique_Profx",
-   "teamId": "rg78sKrXt7",
+   "teamId": "",
    "position": "",
    "number": "",
    "base": {
@@ -3473,14 +3485,15 @@
     "saves": 0
    },
    "active": true,
-   "createdAt": "2026-11-29T12:20:15.138Z"
+   "createdAt": "2026-11-29T12:20:15.138Z",
+   "role": ""
   },
   {
    "id": "rkyojne5cv",
    "name": "Kaaede",
    "discordId": "",
    "roblox": "ManLike3131",
-   "teamId": "rg78sKrXt7",
+   "teamId": "",
    "position": "",
    "number": "",
    "base": {
@@ -3491,14 +3504,15 @@
     "saves": 0
    },
    "active": true,
-   "createdAt": "2026-11-29T12:20:15.138Z"
+   "createdAt": "2026-11-29T12:20:15.138Z",
+   "role": ""
   },
   {
    "id": "rtky4ybx4t",
    "name": "PADOW",
    "discordId": "",
    "roblox": "DragonX16g",
-   "teamId": "rg78sKrXt7",
+   "teamId": "",
    "position": "",
    "number": "",
    "base": {
@@ -3509,14 +3523,15 @@
     "saves": 0
    },
    "active": true,
-   "createdAt": "2026-11-29T12:20:15.138Z"
+   "createdAt": "2026-11-29T12:20:15.138Z",
+   "role": ""
   },
   {
    "id": "r5uz3oama6",
    "name": "👽 | SuperThyme",
    "discordId": "",
    "roblox": "",
-   "teamId": "rg78sKrXt7",
+   "teamId": "",
    "position": "",
    "number": "",
    "base": {
@@ -3527,14 +3542,15 @@
     "saves": 0
    },
    "active": true,
-   "createdAt": "2026-11-29T12:20:15.138Z"
+   "createdAt": "2026-11-29T12:20:15.138Z",
+   "role": ""
   },
   {
    "id": "r7uko07thf",
    "name": "EXU_Ttblackkreidafastflags",
    "discordId": "",
    "roblox": "",
-   "teamId": "rg78sKrXt7",
+   "teamId": "",
    "position": "",
    "number": "",
    "base": {
@@ -3545,7 +3561,8 @@
     "saves": 0
    },
    "active": true,
-   "createdAt": "2026-11-29T12:20:15.138Z"
+   "createdAt": "2026-11-29T12:20:15.138Z",
+   "role": ""
   },
   {
    "id": "rcla716yeu",
@@ -3563,7 +3580,8 @@
     "saves": 0
    },
    "active": true,
-   "createdAt": "2026-11-29T12:20:15.138Z"
+   "createdAt": "2026-11-29T12:20:15.138Z",
+   "role": ""
   },
   {
    "id": "rubde18q5l",
@@ -3581,12 +3599,13 @@
     "saves": 0
    },
    "active": true,
-   "createdAt": "2026-11-29T12:20:15.138Z"
+   "createdAt": "2026-11-29T12:20:15.138Z",
+   "role": ""
   },
   {
    "id": "rvlkvioyj9",
    "name": "walora",
-   "discordId": "",
+   "discordId": "785174936649072650",
    "roblox": "XD_EARLYGOLD",
    "teamId": "rg78sKrXt7",
    "position": "",
@@ -3599,7 +3618,316 @@
     "saves": 0
    },
    "active": true,
-   "createdAt": "2026-11-29T12:20:15.138Z"
+   "createdAt": "2026-11-29T12:20:15.138Z",
+   "role": ""
+  },
+  {
+   "id": "t16qqiskw",
+   "name": "qmazed",
+   "discordId": "891075101859119104",
+   "roblox": "",
+   "teamId": "W5UWC79tOv",
+   "position": "",
+   "number": "",
+   "base": {
+    "goals": 0,
+    "assists": 0,
+    "cleanSheets": 0,
+    "tackles": 0,
+    "saves": 0
+   },
+   "active": true,
+   "createdAt": "2026-11-29T22:42:00+08:00"
+  },
+  {
+   "id": "ta72q74lb",
+   "name": "BeYourself",
+   "discordId": "",
+   "roblox": "yourself2399",
+   "teamId": "dAU7f_xfOl",
+   "position": "",
+   "number": "",
+   "base": {
+    "goals": 0,
+    "assists": 0,
+    "cleanSheets": 0,
+    "tackles": 0,
+    "saves": 0
+   },
+   "active": true,
+   "createdAt": "2026-11-30T00:20:00+08:00"
+  },
+  {
+   "id": "toqjk31l5",
+   "name": "cabao",
+   "discordId": "",
+   "roblox": "cabaofofaokawaizao",
+   "teamId": "S2oi42eoZB",
+   "position": "",
+   "number": "",
+   "base": {
+    "goals": 0,
+    "assists": 0,
+    "cleanSheets": 0,
+    "tackles": 0,
+    "saves": 0
+   },
+   "active": true,
+   "createdAt": "2026-11-30T00:40:00+08:00"
+  },
+  {
+   "id": "tji8z6r2a",
+   "name": "omurna",
+   "discordId": "1432744091862569000",
+   "roblox": "",
+   "teamId": "rg78sKrXt7",
+   "position": "",
+   "number": "",
+   "base": {
+    "goals": 0,
+    "assists": 0,
+    "cleanSheets": 0,
+    "tackles": 0,
+    "saves": 0
+   },
+   "active": true,
+   "createdAt": "2026-11-30T01:27:00+08:00",
+   "role": "Manager"
+  },
+  {
+   "id": "t7pxvf9oc",
+   "name": "Zukushika",
+   "discordId": "",
+   "roblox": "",
+   "teamId": "rg78sKrXt7",
+   "position": "",
+   "number": "",
+   "base": {
+    "goals": 0,
+    "assists": 0,
+    "cleanSheets": 0,
+    "tackles": 0,
+    "saves": 0
+   },
+   "active": true,
+   "createdAt": "2026-11-30T01:27:00+08:00",
+   "role": "Assistant Manager"
+  },
+  {
+   "id": "trgk3xl3u",
+   "name": "bradinyo",
+   "discordId": "",
+   "roblox": "Prestone913",
+   "teamId": "rg78sKrXt7",
+   "position": "",
+   "number": "",
+   "base": {
+    "goals": 0,
+    "assists": 0,
+    "cleanSheets": 0,
+    "tackles": 0,
+    "saves": 0
+   },
+   "active": true,
+   "createdAt": "2026-11-30T01:35:00+08:00"
+  },
+  {
+   "id": "tsnesihuo",
+   "name": "Ghost_55",
+   "discordId": "",
+   "roblox": "DARKNESS_99yan1",
+   "teamId": "rg78sKrXt7",
+   "position": "",
+   "number": "",
+   "base": {
+    "goals": 0,
+    "assists": 0,
+    "cleanSheets": 0,
+    "tackles": 0,
+    "saves": 0
+   },
+   "active": true,
+   "createdAt": "2026-11-30T01:35:00+08:00"
+  },
+  {
+   "id": "ta8tu8422",
+   "name": "batuhan29",
+   "discordId": "398436235296899074",
+   "roblox": "",
+   "teamId": "rg78sKrXt7",
+   "position": "",
+   "number": "",
+   "base": {
+    "goals": 0,
+    "assists": 0,
+    "cleanSheets": 0,
+    "tackles": 0,
+    "saves": 0
+   },
+   "active": true,
+   "createdAt": "2026-11-30T01:35:00+08:00"
+  },
+  {
+   "id": "tw3goygmd",
+   "name": "bulloxas",
+   "discordId": "",
+   "roblox": "GoatMessi_Ronaldo",
+   "teamId": "rg78sKrXt7",
+   "position": "",
+   "number": "",
+   "base": {
+    "goals": 0,
+    "assists": 0,
+    "cleanSheets": 0,
+    "tackles": 0,
+    "saves": 0
+   },
+   "active": true,
+   "createdAt": "2026-11-30T01:42:00+08:00"
+  },
+  {
+   "id": "t7egmatg0",
+   "name": "Yxhee",
+   "discordId": "",
+   "roblox": "",
+   "teamId": "rg78sKrXt7",
+   "position": "",
+   "number": "",
+   "base": {
+    "goals": 0,
+    "assists": 0,
+    "cleanSheets": 0,
+    "tackles": 0,
+    "saves": 0
+   },
+   "active": true,
+   "createdAt": "2026-11-30T01:49:00+08:00"
+  },
+  {
+   "id": "tb59uitx5",
+   "name": "2_ms",
+   "discordId": "797754090410999828",
+   "roblox": "",
+   "teamId": "dAU7f_xfOl",
+   "position": "",
+   "number": "",
+   "base": {
+    "goals": 0,
+    "assists": 0,
+    "cleanSheets": 0,
+    "tackles": 0,
+    "saves": 0
+   },
+   "active": true,
+   "createdAt": "2026-11-30T01:49:00+08:00"
+  },
+  {
+   "id": "t7fozqdf3",
+   "name": "ikrozy",
+   "discordId": "1411337363036180593",
+   "roblox": "",
+   "teamId": "rg78sKrXt7",
+   "position": "",
+   "number": "",
+   "base": {
+    "goals": 0,
+    "assists": 0,
+    "cleanSheets": 0,
+    "tackles": 0,
+    "saves": 0
+   },
+   "active": true,
+   "createdAt": "2026-11-30T01:49:00+08:00"
+  },
+  {
+   "id": "t18x7d3re",
+   "name": "ownedbyrio",
+   "discordId": "1119967961885704252",
+   "roblox": "",
+   "teamId": "rg78sKrXt7",
+   "position": "",
+   "number": "",
+   "base": {
+    "goals": 0,
+    "assists": 0,
+    "cleanSheets": 0,
+    "tackles": 0,
+    "saves": 0
+   },
+   "active": true,
+   "createdAt": "2026-11-30T01:58:00+08:00"
+  },
+  {
+   "id": "terdc1hn5",
+   "name": "realestheart",
+   "discordId": "1524138651947106325",
+   "roblox": "",
+   "teamId": "rg78sKrXt7",
+   "position": "",
+   "number": "",
+   "base": {
+    "goals": 0,
+    "assists": 0,
+    "cleanSheets": 0,
+    "tackles": 0,
+    "saves": 0
+   },
+   "active": true,
+   "createdAt": "2026-11-30T02:19:00+08:00"
+  },
+  {
+   "id": "ttqiu1onx",
+   "name": "lol20001982",
+   "discordId": "1174672481475375246",
+   "roblox": "",
+   "teamId": "rg78sKrXt7",
+   "position": "",
+   "number": "",
+   "base": {
+    "goals": 0,
+    "assists": 0,
+    "cleanSheets": 0,
+    "tackles": 0,
+    "saves": 0
+   },
+   "active": true,
+   "createdAt": "2026-11-30T03:29:00+08:00"
+  },
+  {
+   "id": "t2cu0q5pm",
+   "name": "ttvfico106",
+   "discordId": "861286350832533516",
+   "roblox": "",
+   "teamId": "S2oi42eoZB",
+   "position": "",
+   "number": "",
+   "base": {
+    "goals": 0,
+    "assists": 0,
+    "cleanSheets": 0,
+    "tackles": 0,
+    "saves": 0
+   },
+   "active": true,
+   "createdAt": "2026-11-30T03:39:00+08:00"
+  },
+  {
+   "id": "tbr6b2qgo",
+   "name": "n3well",
+   "discordId": "",
+   "roblox": "",
+   "teamId": "rg78sKrXt7",
+   "position": "",
+   "number": "",
+   "base": {
+    "goals": 0,
+    "assists": 0,
+    "cleanSheets": 0,
+    "tackles": 0,
+    "saves": 0
+   },
+   "active": true,
+   "createdAt": "2026-11-30T04:05:00+08:00"
   }
  ],
  "matches": [
@@ -5028,16 +5356,17 @@
   },
   {
    "id": "gw40hpsi13",
-   "homeTeamId": "dAU7f_xfOl",
-   "awayTeamId": "uNpSd3gzM3",
+   "homeTeamId": "uNpSd3gzM3",
+   "awayTeamId": "dAU7f_xfOl",
    "venue": "",
    "createdAt": "2026-11-27T12:00:00+08:00",
    "round": "Gameweek 4",
    "scheduledAt": "2026-11-29T19:15:00.000Z",
-   "status": "scheduled",
-   "homeScore": null,
-   "awayScore": null,
-   "notes": "Result by: Rain"
+   "status": "completed",
+   "homeScore": 7,
+   "awayScore": 0,
+   "notes": "Result by: Rain",
+   "resultPublishedAt": "2026-11-29T19:15:00.000Z"
   },
   {
    "id": "gw41yvy582",
@@ -5047,23 +5376,35 @@
    "createdAt": "2026-11-27T12:00:00+08:00",
    "round": "Gameweek 4",
    "scheduledAt": "2026-11-29T18:00:00.000Z",
-   "status": "scheduled",
-   "homeScore": null,
-   "awayScore": null,
-   "notes": "Referee: NAZARI0_RONALDO | Commentator: NAZARI0_RONALDO | Broadcaster: Rain (maybe) | Result by: Rain"
+   "status": "completed",
+   "homeScore": 15,
+   "awayScore": 13,
+   "notes": "Referee: NAZARI0_RONALDO | Commentator: NAZARI0_RONALDO | Broadcaster: Rain (maybe) | Result by: Rain | Two-legged tie, first leg 9-3. Dortmund awarded +3 goals after PSG fielded two loaned players | MVP: Rubii (29 saves)",
+   "resultPublishedAt": "2026-11-29T18:00:00.000Z",
+   "stats": [
+    {
+     "playerId": "rtcvej04be",
+     "goals": 0,
+     "assists": 0,
+     "cleanSheets": 0,
+     "tackles": 0,
+     "saves": 29
+    }
+   ]
   },
   {
    "id": "gw42c16yrv",
-   "homeTeamId": "W5UWC79tOv",
-   "awayTeamId": "S2oi42eoZB",
+   "homeTeamId": "S2oi42eoZB",
+   "awayTeamId": "W5UWC79tOv",
    "venue": "",
    "createdAt": "2026-11-27T12:00:00+08:00",
    "round": "Gameweek 4",
-   "scheduledAt": "2026-12-01T04:00:00.000Z",
-   "status": "scheduled",
-   "homeScore": null,
-   "awayScore": null,
-   "notes": "Time to be decided (window 27 Nov - 1 Dec)"
+   "scheduledAt": "2026-11-29T20:15:00.000Z",
+   "status": "completed",
+   "homeScore": 14,
+   "awayScore": 11,
+   "notes": "Referee: Sphyxaa | Result by: Rain",
+   "resultPublishedAt": "2026-11-29T20:15:00.000Z"
   },
   {
    "id": "gw43id8nl9",
@@ -5072,11 +5413,64 @@
    "venue": "",
    "createdAt": "2026-11-27T12:00:00+08:00",
    "round": "Gameweek 4",
-   "scheduledAt": "2026-12-01T04:00:00.000Z",
+   "scheduledAt": "2026-11-29T17:00:00.000Z",
+   "status": "completed",
+   "homeScore": 7,
+   "awayScore": 0,
+   "notes": "Referee: Rain | Commentator: Rain | Broadcaster: Rain | Result by: Rain",
+   "resultPublishedAt": "2026-11-29T17:00:00.000Z"
+  },
+  {
+   "id": "gw5gizd7x96",
+   "homeTeamId": "dAU7f_xfOl",
+   "awayTeamId": "YxCiDrNTnK",
+   "venue": "",
+   "createdAt": "2026-11-30T12:12:00.000Z",
+   "round": "Gameweek 5",
+   "scheduledAt": "2026-12-09T04:00:00.000Z",
    "status": "scheduled",
    "homeScore": null,
    "awayScore": null,
-   "notes": "Time to be decided (window 27 Nov - 1 Dec)"
+   "notes": "Time to be decided (deadline 4 Dec, 11:00 PM; window posted as 5-9 Dec)"
+  },
+  {
+   "id": "gw5nixi0kx1",
+   "homeTeamId": "W5UWC79tOv",
+   "awayTeamId": "6pK8hsoDHS",
+   "venue": "",
+   "createdAt": "2026-11-30T12:12:00.000Z",
+   "round": "Gameweek 5",
+   "scheduledAt": "2026-12-09T04:00:00.000Z",
+   "status": "scheduled",
+   "homeScore": null,
+   "awayScore": null,
+   "notes": "Time to be decided (deadline 4 Dec, 11:00 PM; window posted as 5-9 Dec)"
+  },
+  {
+   "id": "gw531p1p8qo",
+   "homeTeamId": "uNpSd3gzM3",
+   "awayTeamId": "rg78sKrXt7",
+   "venue": "",
+   "createdAt": "2026-11-30T12:12:00.000Z",
+   "round": "Gameweek 5",
+   "scheduledAt": "2026-12-09T04:00:00.000Z",
+   "status": "scheduled",
+   "homeScore": null,
+   "awayScore": null,
+   "notes": "Time to be decided (deadline 4 Dec, 11:00 PM; window posted as 5-9 Dec)"
+  },
+  {
+   "id": "gw5gvev85xd",
+   "homeTeamId": "miqYlLEjJe",
+   "awayTeamId": "S2oi42eoZB",
+   "venue": "",
+   "createdAt": "2026-11-30T12:12:00.000Z",
+   "round": "Gameweek 5",
+   "scheduledAt": "2026-12-09T04:00:00.000Z",
+   "status": "scheduled",
+   "homeScore": null,
+   "awayScore": null,
+   "notes": "Time to be decided (deadline 4 Dec, 11:00 PM; window posted as 5-9 Dec)"
   }
  ],
  "news": [
@@ -5153,16 +5547,40 @@
    "author": "League Staff"
   },
   {
-   "id": "GDn3mJNXyn",
-   "slug": "gameweek4fixtures-Od2W2",
-   "title": "Gameweek 4 fixtures",
-   "excerpt": "Real Madrid v Barcelona and Dortmund v PSG are set for Monday 30 November.",
-   "body": "Real Madrid vs Barcelona: Monday 30 November, 3:15 AM\nBorussia Dortmund vs Paris Saint-Germain: Monday 30 November, 2:00 AM\nAC Milan vs Inter Milan: time to be decided\nChelsea vs Manchester United: time to be decided\n\nTimes are Singapore time. Managers and assistant managers must agree a time by 28 November. Matches can be played from 27 November to 1 December.",
+   "id": "n11pdld0t",
+   "slug": "rubis-heroics-piy0lny1",
+   "title": "UCL Exclusive: Rubi's heroics secure Dortmund a dramatic victory",
+   "category": "UCL Exclusive",
+   "published": true,
+   "publishedAt": "2026-11-30T10:00:00+08:00",
+   "author": "League Staff",
+   "imageUrl": "/img/rubii-gk.jpg",
+   "excerpt": "Borussia Dortmund beat Paris Saint-Germain 15-13 over two legs, with goalkeeper Rubii making 29 saves.",
+   "body": "Borussia Dortmund 15-13 Paris Saint-Germain\n\nBorussia Dortmund emerged victorious in a thrilling two-legged encounter against Paris Saint-Germain, featuring incredible individual performances, an extraordinary comeback and post-match controversy.\n\nFIRST LEG: DORTMUND DOMINATION\nBorussia Dortmund took complete control of the opening leg, establishing an impressive 9-3 lead. The exceptional chemistry between Vexintii (CF) and kArALaLL (LF) proved difficult for PSG to handle, while k4isermdrrrrrr's outstanding defensive performance kept the opposition frustrated throughout the leg.\n\nSECOND LEG: PSG FIGHT BACK\nPlaying on their home region, PSG mounted an incredible comeback, bringing the aggregate score to 12-12 before converting a penalty to take a 13-12 lead.\n\nHowever, following the match, Borussia Dortmund presented evidence that PSG had fielded two loaned players. In accordance with UCL regulations, Dortmund were awarded three additional goals, securing a dramatic 15-13 victory.\n\nDespite the controversy, one player stood above the rest. Borussia Dortmund goalkeeper Rubii delivered an extraordinary performance, recording a remarkable 29 saves, including a crucial penalty save in the first leg.\n\nHis exceptional reflexes, composure under pressure and incredible shot-stopping ability proved instrumental in Dortmund's victory. Without his heroics between the posts, the outcome could have been entirely different. A true masterclass in the art of goalkeeping.\n\n29 SAVES. ONE PENALTY DENIED. ONE UNFORGETTABLE PERFORMANCE.\n\nDortmund's Guardian Between the Posts.\n\nGFX credit: Vexintii"
+  },
+  {
+   "id": "n0bnvsbpl",
+   "slug": "gw4-results-jw6c3mi2",
+   "title": "Gameweek 4 results",
+   "category": "Results",
+   "published": true,
+   "publishedAt": "2026-11-30T09:00:00+08:00",
+   "author": "League Staff",
    "imageUrl": "",
+   "excerpt": "Chelsea go 4 for 4 and lead the table on 12 points.",
+   "body": "Barcelona 7-0 Real Madrid\nChelsea 7-0 Manchester United\nBorussia Dortmund 15-13 Paris Saint-Germain\nInter Milan 14-11 AC Milan\n\nTable after Gameweek 4: Chelsea 12, Barcelona 9, Borussia Dortmund 9, AC Milan 6, Inter Milan 6, Paris Saint-Germain 3, Manchester United 3, Real Madrid 0.\n\nManchester United's goal difference has been reset to 0 after the appointment of a new manager."
+  },
+  {
+   "id": "ntgpa4rwd",
+   "slug": "gw5-fixtures-rabjlyvl",
+   "title": "Gameweek 5 fixtures",
    "category": "Fixtures",
    "published": true,
-   "publishedAt": "2026-11-27T12:00:00+08:00",
-   "author": "League Staff"
+   "publishedAt": "2026-11-30T20:12:00+08:00",
+   "author": "League Staff",
+   "imageUrl": "",
+   "excerpt": "Real Madrid v Chelsea, AC Milan v PSG, Barcelona v Man United and Dortmund v Inter.",
+   "body": "Real Madrid vs Chelsea\nAC Milan vs Paris Saint-Germain\nBarcelona vs Manchester United\nBorussia Dortmund vs Inter Milan\n\nManagers and assistant managers must agree a time by 4 December at 11:00 PM."
   }
  ],
  "settings": {
@@ -5175,5 +5593,1779 @@
   "pointsWin": 3,
   "pointsDraw": 1,
   "pointsLoss": 0
- }
+ },
+ "transactions": [
+  {
+   "id": "xz4osfym6",
+   "ts": "2026-11-30T07:49:00.000Z",
+   "type": "demand",
+   "team": "Real Madrid",
+   "teamId": "dAU7f_xfOl",
+   "cap": 16,
+   "player": "neco",
+   "playerId": "C2s9WDxoNt",
+   "roblox": "2owua",
+   "note": ""
+  },
+  {
+   "id": "x3nz3uafl",
+   "ts": "2026-11-29T21:10:00.000Z",
+   "type": "signed",
+   "team": "Chelsea",
+   "teamId": "YxCiDrNTnK",
+   "cap": 20,
+   "player": "Domates",
+   "playerId": "8BF38BOHZ-",
+   "roblox": "kaya4513",
+   "note": ""
+  },
+  {
+   "id": "xx82730t1",
+   "ts": "2026-11-29T21:09:00.000Z",
+   "type": "demand",
+   "team": "Inter Milan",
+   "teamId": "S2oi42eoZB",
+   "cap": 22,
+   "player": "Domates",
+   "playerId": "8BF38BOHZ-",
+   "roblox": "kaya4513",
+   "note": ""
+  },
+  {
+   "id": "xet7x40ro",
+   "ts": "2026-11-29T20:05:00.000Z",
+   "type": "signed",
+   "team": "Manchester United",
+   "teamId": "rg78sKrXt7",
+   "cap": 16,
+   "player": "n3well",
+   "playerId": "tbr6b2qgo",
+   "roblox": "",
+   "note": ""
+  },
+  {
+   "id": "xn4q2v6v9",
+   "ts": "2026-11-29T19:55:00.000Z",
+   "type": "demand",
+   "team": "Chelsea",
+   "teamId": "YxCiDrNTnK",
+   "cap": 19,
+   "player": "cabao",
+   "playerId": "toqjk31l5",
+   "roblox": "cabaofofaokawaizao",
+   "note": ""
+  },
+  {
+   "id": "xntqntqyt",
+   "ts": "2026-11-29T19:55:00.000Z",
+   "type": "signed",
+   "team": "Inter Milan",
+   "teamId": "S2oi42eoZB",
+   "cap": 24,
+   "player": "cabao",
+   "playerId": "toqjk31l5",
+   "roblox": "cabaofofaokawaizao",
+   "note": ""
+  },
+  {
+   "id": "xp0yj3sc3",
+   "ts": "2026-11-29T19:55:00.000Z",
+   "type": "released",
+   "team": "Inter Milan",
+   "teamId": "S2oi42eoZB",
+   "cap": 23,
+   "player": "Josueeesito",
+   "playerId": "re315r8tvd",
+   "roblox": "",
+   "note": ""
+  },
+  {
+   "id": "xmjs4cj10",
+   "ts": "2026-11-29T19:47:00.000Z",
+   "type": "released",
+   "team": "Inter Milan",
+   "teamId": "S2oi42eoZB",
+   "cap": 22,
+   "player": "ksglazixlt",
+   "playerId": "r39co3lh3e",
+   "roblox": "",
+   "note": ""
+  },
+  {
+   "id": "x8cr1xk0m",
+   "ts": "2026-11-29T19:47:00.000Z",
+   "type": "signed",
+   "team": "Inter Milan",
+   "teamId": "S2oi42eoZB",
+   "cap": 23,
+   "player": "kenarkiqy",
+   "playerId": "rrfbt5x544",
+   "roblox": "kenarki30",
+   "note": ""
+  },
+  {
+   "id": "x16mv361o",
+   "ts": "2026-11-29T19:46:00.000Z",
+   "type": "demand",
+   "team": "Chelsea",
+   "teamId": "YxCiDrNTnK",
+   "cap": 20,
+   "player": "kenarkiqy",
+   "playerId": "rrfbt5x544",
+   "roblox": "kenarki30",
+   "note": ""
+  },
+  {
+   "id": "xswavpp61",
+   "ts": "2026-11-29T19:39:00.000Z",
+   "type": "signed",
+   "team": "Inter Milan",
+   "teamId": "S2oi42eoZB",
+   "cap": 23,
+   "player": "ttvfico106",
+   "playerId": "t2cu0q5pm",
+   "roblox": "",
+   "note": ""
+  },
+  {
+   "id": "xswmyvfda",
+   "ts": "2026-11-29T19:29:00.000Z",
+   "type": "demand",
+   "team": "Borussia Dortmund",
+   "teamId": "miqYlLEjJe",
+   "cap": 21,
+   "player": "Rubii",
+   "playerId": "rtcvej04be",
+   "roblox": "xR4_bii",
+   "note": ""
+  },
+  {
+   "id": "x7ra7fw8k",
+   "ts": "2026-11-29T19:29:00.000Z",
+   "type": "signed",
+   "team": "Manchester United",
+   "teamId": "rg78sKrXt7",
+   "cap": 15,
+   "player": "lol20001982",
+   "playerId": "ttqiu1onx",
+   "roblox": "",
+   "note": ""
+  },
+  {
+   "id": "x97974uhn",
+   "ts": "2026-11-29T19:29:00.000Z",
+   "type": "signed",
+   "team": "Inter Milan",
+   "teamId": "S2oi42eoZB",
+   "cap": 22,
+   "player": "Rubii",
+   "playerId": "rtcvej04be",
+   "roblox": "xR4_bii",
+   "note": ""
+  },
+  {
+   "id": "xzkb7i969",
+   "ts": "2026-11-29T19:21:00.000Z",
+   "type": "signed",
+   "team": "Manchester United",
+   "teamId": "rg78sKrXt7",
+   "cap": 14,
+   "player": "Dem10",
+   "playerId": "rcla716yeu",
+   "roblox": "",
+   "note": ""
+  },
+  {
+   "id": "xj34hkeuh",
+   "ts": "2026-11-29T19:11:00.000Z",
+   "type": "signed",
+   "team": "Borussia Dortmund",
+   "teamId": "miqYlLEjJe",
+   "cap": 22,
+   "player": "Rubii",
+   "playerId": "rtcvej04be",
+   "roblox": "xR4_bii",
+   "note": ""
+  },
+  {
+   "id": "xae2trvig",
+   "ts": "2026-11-29T19:09:00.000Z",
+   "type": "demand",
+   "team": "Borussia Dortmund",
+   "teamId": "miqYlLEjJe",
+   "cap": 21,
+   "player": "Rubii",
+   "playerId": "rtcvej04be",
+   "roblox": "xR4_bii",
+   "note": ""
+  },
+  {
+   "id": "xq19bmvr0",
+   "ts": "2026-11-29T18:27:00.000Z",
+   "type": "signed",
+   "team": "Manchester United",
+   "teamId": "rg78sKrXt7",
+   "cap": 12,
+   "player": "k_iw711",
+   "playerId": "rubde18q5l",
+   "roblox": "",
+   "note": ""
+  },
+  {
+   "id": "x6dhi8s3w",
+   "ts": "2026-11-29T18:27:00.000Z",
+   "type": "signed",
+   "team": "Manchester United",
+   "teamId": "rg78sKrXt7",
+   "cap": 13,
+   "player": "JiraiyaIsDihGreat",
+   "playerId": "UadyB__Rr6",
+   "roblox": "",
+   "note": ""
+  },
+  {
+   "id": "xs2nyprpi",
+   "ts": "2026-11-29T18:19:00.000Z",
+   "type": "signed",
+   "team": "Manchester United",
+   "teamId": "rg78sKrXt7",
+   "cap": 11,
+   "player": "realestheart",
+   "playerId": "terdc1hn5",
+   "roblox": "",
+   "note": ""
+  },
+  {
+   "id": "x775mid77",
+   "ts": "2026-11-29T18:06:00.000Z",
+   "type": "demand",
+   "team": "Borussia Dortmund",
+   "teamId": "miqYlLEjJe",
+   "cap": 22,
+   "player": "virtuousvirtxsainted_",
+   "playerId": "rsifgq6ni5",
+   "roblox": "",
+   "note": ""
+  },
+  {
+   "id": "x9i5e5nq0",
+   "ts": "2026-11-29T17:58:00.000Z",
+   "type": "signed",
+   "team": "Manchester United",
+   "teamId": "rg78sKrXt7",
+   "cap": 10,
+   "player": "ownedbyrio",
+   "playerId": "t18x7d3re",
+   "roblox": "",
+   "note": ""
+  },
+  {
+   "id": "xrrz4268c",
+   "ts": "2026-11-29T17:49:00.000Z",
+   "type": "signed",
+   "team": "Manchester United",
+   "teamId": "rg78sKrXt7",
+   "cap": 8,
+   "player": "Yxhee",
+   "playerId": "t7egmatg0",
+   "roblox": "",
+   "note": ""
+  },
+  {
+   "id": "xmsy3gspn",
+   "ts": "2026-11-29T17:49:00.000Z",
+   "type": "signed",
+   "team": "Real Madrid",
+   "teamId": "dAU7f_xfOl",
+   "cap": 17,
+   "player": "2_ms",
+   "playerId": "tb59uitx5",
+   "roblox": "",
+   "note": ""
+  },
+  {
+   "id": "xc2mr23fq",
+   "ts": "2026-11-29T17:49:00.000Z",
+   "type": "signed",
+   "team": "Manchester United",
+   "teamId": "rg78sKrXt7",
+   "cap": 9,
+   "player": "ikrozy",
+   "playerId": "t7fozqdf3",
+   "roblox": "",
+   "note": ""
+  },
+  {
+   "id": "x9xar7qkb",
+   "ts": "2026-11-29T17:42:00.000Z",
+   "type": "signed",
+   "team": "Manchester United",
+   "teamId": "rg78sKrXt7",
+   "cap": 7,
+   "player": "bulloxas",
+   "playerId": "tw3goygmd",
+   "roblox": "GoatMessi_Ronaldo",
+   "note": ""
+  },
+  {
+   "id": "xyp3dp9f3",
+   "ts": "2026-11-29T17:42:00.000Z",
+   "type": "signed",
+   "team": "Paris Saint-Germain",
+   "teamId": "6pK8hsoDHS",
+   "cap": 14,
+   "player": "Alex",
+   "playerId": "",
+   "roblox": "roblox_user_1772462699",
+   "note": "Reverted: cannot sign within 15 minutes of a game",
+   "reverted": true
+  },
+  {
+   "id": "xviklmk3e",
+   "ts": "2026-11-29T17:35:00.000Z",
+   "type": "signed",
+   "team": "Manchester United",
+   "teamId": "rg78sKrXt7",
+   "cap": 4,
+   "player": "bradinyo",
+   "playerId": "trgk3xl3u",
+   "roblox": "Prestone913",
+   "note": ""
+  },
+  {
+   "id": "xbsqmcazq",
+   "ts": "2026-11-29T17:35:00.000Z",
+   "type": "signed",
+   "team": "Manchester United",
+   "teamId": "rg78sKrXt7",
+   "cap": 5,
+   "player": "Ghost_55",
+   "playerId": "tsnesihuo",
+   "roblox": "DARKNESS_99yan1",
+   "note": ""
+  },
+  {
+   "id": "xe6guyoj6",
+   "ts": "2026-11-29T17:35:00.000Z",
+   "type": "signed",
+   "team": "Paris Saint-Germain",
+   "teamId": "6pK8hsoDHS",
+   "cap": 13,
+   "player": "yum",
+   "playerId": "HIdzjfw2UE",
+   "roblox": "inviu3",
+   "note": ""
+  },
+  {
+   "id": "x0fs0ljb2",
+   "ts": "2026-11-29T17:35:00.000Z",
+   "type": "signed",
+   "team": "Manchester United",
+   "teamId": "rg78sKrXt7",
+   "cap": 6,
+   "player": "batuhan29",
+   "playerId": "ta8tu8422",
+   "roblox": "",
+   "note": ""
+  },
+  {
+   "id": "xml6yo8fy",
+   "ts": "2026-11-29T17:29:00.000Z",
+   "type": "demand",
+   "team": "Chelsea",
+   "teamId": "YxCiDrNTnK",
+   "cap": 22,
+   "player": "Domates",
+   "playerId": "8BF38BOHZ-",
+   "roblox": "kaya4513",
+   "note": ""
+  },
+  {
+   "id": "xky70has0",
+   "ts": "2026-11-29T17:29:00.000Z",
+   "type": "demand",
+   "team": "AC Milan",
+   "teamId": "W5UWC79tOv",
+   "cap": 20,
+   "player": "DANYBALL",
+   "playerId": "rbq4idn6mm",
+   "roblox": "",
+   "note": ""
+  },
+  {
+   "id": "xj21kjsr6",
+   "ts": "2026-11-29T17:29:00.000Z",
+   "type": "demand",
+   "team": "Chelsea",
+   "teamId": "YxCiDrNTnK",
+   "cap": 21,
+   "player": "yum",
+   "playerId": "HIdzjfw2UE",
+   "roblox": "inviu3",
+   "note": ""
+  },
+  {
+   "id": "xrms9xwoh",
+   "ts": "2026-11-29T17:27:00.000Z",
+   "type": "disbanded",
+   "team": "Manchester United",
+   "teamId": "rg78sKrXt7",
+   "player": "Manchester United",
+   "playerId": "",
+   "roblox": "",
+   "note": "Franchise disbanded"
+  },
+  {
+   "id": "x8kc2vleb",
+   "ts": "2026-11-29T17:27:00.000Z",
+   "type": "manager",
+   "team": "Manchester United",
+   "teamId": "rg78sKrXt7",
+   "player": "omurna",
+   "playerId": "tji8z6r2a",
+   "roblox": "",
+   "note": "Appointed Manager"
+  },
+  {
+   "id": "x3jpkm4wd",
+   "ts": "2026-11-29T17:27:00.000Z",
+   "type": "signed",
+   "team": "Inter Milan",
+   "teamId": "S2oi42eoZB",
+   "cap": 21,
+   "player": "Domates",
+   "playerId": "8BF38BOHZ-",
+   "roblox": "kaya4513",
+   "note": ""
+  },
+  {
+   "id": "xggt8b61w",
+   "ts": "2026-11-29T17:27:00.000Z",
+   "type": "signed",
+   "team": "Manchester United",
+   "teamId": "rg78sKrXt7",
+   "cap": 2,
+   "player": "walora",
+   "playerId": "rvlkvioyj9",
+   "roblox": "XD_EARLYGOLD",
+   "note": ""
+  },
+  {
+   "id": "xik7845hj",
+   "ts": "2026-11-29T17:27:00.000Z",
+   "type": "signed",
+   "team": "Manchester United",
+   "teamId": "rg78sKrXt7",
+   "cap": 3,
+   "player": "Zukushika",
+   "playerId": "t7pxvf9oc",
+   "roblox": "",
+   "note": ""
+  },
+  {
+   "id": "xte4ps0pr",
+   "ts": "2026-11-29T17:27:00.000Z",
+   "type": "signed",
+   "team": "Paris Saint-Germain",
+   "teamId": "6pK8hsoDHS",
+   "cap": 12,
+   "player": "DANYBALL",
+   "playerId": "rbq4idn6mm",
+   "roblox": "",
+   "note": ""
+  },
+  {
+   "id": "xgr014x8y",
+   "ts": "2026-11-29T17:27:00.000Z",
+   "type": "promoted",
+   "team": "Manchester United",
+   "teamId": "rg78sKrXt7",
+   "player": "Zukushika",
+   "playerId": "t7pxvf9oc",
+   "roblox": "",
+   "note": "Promoted to Assistant Manager"
+  },
+  {
+   "id": "xt1yx9xz5",
+   "ts": "2026-11-29T17:02:00.000Z",
+   "type": "released",
+   "team": "Borussia Dortmund",
+   "teamId": "miqYlLEjJe",
+   "cap": 22,
+   "player": "Santzware",
+   "playerId": "553FRj50sZ",
+   "roblox": "santi_241134",
+   "note": ""
+  },
+  {
+   "id": "x5ltm9nup",
+   "ts": "2026-11-29T17:02:00.000Z",
+   "type": "signed",
+   "team": "Borussia Dortmund",
+   "teamId": "miqYlLEjJe",
+   "cap": 23,
+   "player": "xeerien",
+   "playerId": "ufifVQXebg",
+   "roblox": "",
+   "note": ""
+  },
+  {
+   "id": "xn23az51s",
+   "ts": "2026-11-29T17:01:00.000Z",
+   "type": "demand",
+   "team": "Real Madrid",
+   "teamId": "dAU7f_xfOl",
+   "cap": 16,
+   "player": "xeerien",
+   "playerId": "ufifVQXebg",
+   "roblox": "",
+   "note": ""
+  },
+  {
+   "id": "x0rr4n1yb",
+   "ts": "2026-11-29T16:40:00.000Z",
+   "type": "signed",
+   "team": "Chelsea",
+   "teamId": "YxCiDrNTnK",
+   "cap": 23,
+   "player": "cabao",
+   "playerId": "toqjk31l5",
+   "roblox": "cabaofofaokawaizao",
+   "note": ""
+  },
+  {
+   "id": "xeo7iwtsm",
+   "ts": "2026-11-29T16:23:00.000Z",
+   "type": "demand",
+   "team": "Inter Milan",
+   "teamId": "S2oi42eoZB",
+   "cap": 20,
+   "player": "kenarkiqy",
+   "playerId": "rrfbt5x544",
+   "roblox": "kenarki30",
+   "note": ""
+  },
+  {
+   "id": "x27hb4jh0",
+   "ts": "2026-11-29T16:20:00.000Z",
+   "type": "signed",
+   "team": "Real Madrid",
+   "teamId": "dAU7f_xfOl",
+   "cap": 17,
+   "player": "BeYourself",
+   "playerId": "ta72q74lb",
+   "roblox": "yourself2399",
+   "note": ""
+  },
+  {
+   "id": "x6xh4cw39",
+   "ts": "2026-11-29T16:20:00.000Z",
+   "type": "signed",
+   "team": "Chelsea",
+   "teamId": "YxCiDrNTnK",
+   "cap": 22,
+   "player": "kenarkiqy",
+   "playerId": "rrfbt5x544",
+   "roblox": "kenarki30",
+   "note": ""
+  },
+  {
+   "id": "xbgczc49v",
+   "ts": "2026-11-29T16:02:00.000Z",
+   "type": "manager",
+   "team": "Real Madrid",
+   "teamId": "dAU7f_xfOl",
+   "player": "Crazy_Normal",
+   "playerId": "6uzhYgKfYM",
+   "roblox": "Fullynormal2",
+   "note": "Appointed Manager"
+  },
+  {
+   "id": "x2zw84o4z",
+   "ts": "2026-11-29T16:02:00.000Z",
+   "type": "released",
+   "team": "Borussia Dortmund",
+   "teamId": "miqYlLEjJe",
+   "cap": 22,
+   "player": "ownedbybolacha",
+   "playerId": "r14iirqits",
+   "roblox": "seiadz",
+   "note": ""
+  },
+  {
+   "id": "xujwg2vl6",
+   "ts": "2026-11-29T16:02:00.000Z",
+   "type": "signed",
+   "team": "Borussia Dortmund",
+   "teamId": "miqYlLEjJe",
+   "cap": 23,
+   "player": "Rubii",
+   "playerId": "rtcvej04be",
+   "roblox": "xR4_bii",
+   "note": ""
+  },
+  {
+   "id": "xfc5if92c",
+   "ts": "2026-11-29T16:02:00.000Z",
+   "type": "demand",
+   "team": "Inter Milan",
+   "teamId": "S2oi42eoZB",
+   "cap": 21,
+   "player": "Rubii",
+   "playerId": "rtcvej04be",
+   "roblox": "xR4_bii",
+   "note": ""
+  },
+  {
+   "id": "xbcwszs4p",
+   "ts": "2026-11-29T15:09:00.000Z",
+   "type": "demand",
+   "team": "Chelsea",
+   "teamId": "YxCiDrNTnK",
+   "cap": 21,
+   "player": "yGouzinn",
+   "playerId": "UcT9rqjyZq",
+   "roblox": "yGouzinn",
+   "note": ""
+  },
+  {
+   "id": "xtatn6xfu",
+   "ts": "2026-11-29T15:04:00.000Z",
+   "type": "signed",
+   "team": "Borussia Dortmund",
+   "teamId": "miqYlLEjJe",
+   "cap": 23,
+   "player": "Slender",
+   "playerId": "NIIOsdRgok",
+   "roblox": "superslender000s",
+   "note": ""
+  },
+  {
+   "id": "xvviydzky",
+   "ts": "2026-11-29T15:04:00.000Z",
+   "type": "signed",
+   "team": "AC Milan",
+   "teamId": "W5UWC79tOv",
+   "cap": 21,
+   "player": "yGouzinn",
+   "playerId": "UcT9rqjyZq",
+   "roblox": "yGouzinn",
+   "note": ""
+  },
+  {
+   "id": "x3x59umti",
+   "ts": "2026-11-29T14:56:00.000Z",
+   "type": "demand",
+   "team": "AC Milan",
+   "teamId": "W5UWC79tOv",
+   "cap": 20,
+   "player": "yGouzinn",
+   "playerId": "UcT9rqjyZq",
+   "roblox": "yGouzinn",
+   "note": ""
+  },
+  {
+   "id": "xbyh91bki",
+   "ts": "2026-11-29T14:56:00.000Z",
+   "type": "released",
+   "team": "Borussia Dortmund",
+   "teamId": "miqYlLEjJe",
+   "cap": 22,
+   "player": "Vorvos",
+   "playerId": "r4h0p8ka44",
+   "roblox": "",
+   "note": ""
+  },
+  {
+   "id": "x5mfvsnsw",
+   "ts": "2026-11-29T14:56:00.000Z",
+   "type": "signed",
+   "team": "Chelsea",
+   "teamId": "YxCiDrNTnK",
+   "cap": 22,
+   "player": "yGouzinn",
+   "playerId": "UcT9rqjyZq",
+   "roblox": "yGouzinn",
+   "note": ""
+  },
+  {
+   "id": "xq5c3nhg8",
+   "ts": "2026-11-29T14:48:00.000Z",
+   "type": "demand",
+   "team": "Real Madrid",
+   "teamId": "dAU7f_xfOl",
+   "cap": 15,
+   "player": "Slender",
+   "playerId": "NIIOsdRgok",
+   "roblox": "superslender000s",
+   "note": ""
+  },
+  {
+   "id": "xxloyep2p",
+   "ts": "2026-11-29T14:42:00.000Z",
+   "type": "signed",
+   "team": "AC Milan",
+   "teamId": "W5UWC79tOv",
+   "cap": 21,
+   "player": "qmazed",
+   "playerId": "t16qqiskw",
+   "roblox": "",
+   "note": ""
+  },
+  {
+   "id": "xvb1y9l86",
+   "ts": "2026-11-29T12:50:00.000Z",
+   "type": "signed",
+   "team": "Chelsea",
+   "teamId": "YxCiDrNTnK",
+   "cap": 21,
+   "player": "ZIUTEK",
+   "playerId": "d7U2UPWdW_",
+   "roblox": "zygzusiek",
+   "note": ""
+  },
+  {
+   "id": "xw166wi2j",
+   "ts": "2026-11-29T12:47:00.000Z",
+   "type": "demand",
+   "team": "Barcelona",
+   "teamId": "uNpSd3gzM3",
+   "cap": 19,
+   "player": "ZIUTEK",
+   "playerId": "d7U2UPWdW_",
+   "roblox": "zygzusiek",
+   "note": ""
+  },
+  {
+   "id": "x5c6a4rox",
+   "ts": "2026-11-29T06:08:00.000Z",
+   "type": "signed",
+   "team": "Borussia Dortmund",
+   "teamId": "miqYlLEjJe",
+   "cap": 23,
+   "player": "Santzware",
+   "playerId": "553FRj50sZ",
+   "roblox": "santi_241134",
+   "note": ""
+  },
+  {
+   "id": "xmviv35d4",
+   "ts": "2026-11-29T06:07:00.000Z",
+   "type": "demand",
+   "team": "Real Madrid",
+   "teamId": "dAU7f_xfOl",
+   "cap": null,
+   "player": "Santzware",
+   "playerId": "553FRj50sZ",
+   "roblox": "santi_241134",
+   "note": ""
+  },
+  {
+   "id": "xnlxpeq33",
+   "ts": "2026-11-29T05:03:00.000Z",
+   "type": "owner-left",
+   "team": "Real Madrid",
+   "teamId": "dAU7f_xfOl",
+   "player": "iHxrveyST",
+   "playerId": "",
+   "roblox": "",
+   "note": "The Manager left the server"
+  },
+  {
+   "id": "xm3ikf36v",
+   "ts": "2026-11-29T03:42:00.000Z",
+   "type": "signed",
+   "team": "AC Milan",
+   "teamId": "W5UWC79tOv",
+   "cap": 20,
+   "player": "pedro",
+   "playerId": "rcm2gixwav",
+   "roblox": "",
+   "note": ""
+  },
+  {
+   "id": "x2boznlsf",
+   "ts": "2026-11-28T22:45:00.000Z",
+   "type": "signed",
+   "team": "Paris Saint-Germain",
+   "teamId": "6pK8hsoDHS",
+   "cap": 11,
+   "player": "Sanji.michael_kaiser",
+   "playerId": "rv0ckjvuat",
+   "roblox": "",
+   "note": ""
+  },
+  {
+   "id": "xh0nooqni",
+   "ts": "2026-11-28T22:05:00.000Z",
+   "type": "demand",
+   "team": "Real Madrid",
+   "teamId": "dAU7f_xfOl",
+   "cap": null,
+   "player": "Sanji.michael_kaiser",
+   "playerId": "rv0ckjvuat",
+   "roblox": "",
+   "note": ""
+  },
+  {
+   "id": "xzzuisab0",
+   "ts": "2026-11-28T21:52:00.000Z",
+   "type": "released",
+   "team": "Inter Milan",
+   "teamId": "S2oi42eoZB",
+   "cap": 22,
+   "player": "cabao",
+   "playerId": "",
+   "roblox": "cabaofofaokawaizao",
+   "note": ""
+  },
+  {
+   "id": "x8fccjzsd",
+   "ts": "2026-11-28T21:44:00.000Z",
+   "type": "demand",
+   "team": "Real Madrid",
+   "teamId": "dAU7f_xfOl",
+   "cap": null,
+   "player": "idealsitczzdnxtdoor0187",
+   "playerId": "",
+   "roblox": "",
+   "note": ""
+  },
+  {
+   "id": "xt0t1rorn",
+   "ts": "2026-11-28T19:36:00.000Z",
+   "type": "demand",
+   "team": "AC Milan",
+   "teamId": "W5UWC79tOv",
+   "cap": null,
+   "player": "Honour",
+   "playerId": "cAvzZhZe_J",
+   "roblox": "9cdsg",
+   "note": ""
+  },
+  {
+   "id": "x0tmcfbhw",
+   "ts": "2026-11-28T19:25:00.000Z",
+   "type": "demand",
+   "team": "Real Madrid",
+   "teamId": "dAU7f_xfOl",
+   "cap": null,
+   "player": "Honour",
+   "playerId": "cAvzZhZe_J",
+   "roblox": "9cdsg",
+   "note": ""
+  },
+  {
+   "id": "x4ov3xskw",
+   "ts": "2026-11-28T19:25:00.000Z",
+   "type": "demand",
+   "team": "Borussia Dortmund",
+   "teamId": "miqYlLEjJe",
+   "cap": null,
+   "player": "Honour",
+   "playerId": "cAvzZhZe_J",
+   "roblox": "9cdsg",
+   "note": ""
+  },
+  {
+   "id": "x9c5qnjul",
+   "ts": "2026-11-28T19:25:00.000Z",
+   "type": "signed",
+   "team": "Borussia Dortmund",
+   "teamId": "miqYlLEjJe",
+   "cap": 23,
+   "player": "Honour",
+   "playerId": "cAvzZhZe_J",
+   "roblox": "9cdsg",
+   "note": ""
+  },
+  {
+   "id": "x7kl0iem5",
+   "ts": "2026-11-28T19:25:00.000Z",
+   "type": "signed",
+   "team": "AC Milan",
+   "teamId": "W5UWC79tOv",
+   "cap": 19,
+   "player": "Honour",
+   "playerId": "cAvzZhZe_J",
+   "roblox": "9cdsg",
+   "note": ""
+  },
+  {
+   "id": "xmsudh46q",
+   "ts": "2026-11-28T18:33:00.000Z",
+   "type": "signed",
+   "team": "Borussia Dortmund",
+   "teamId": "miqYlLEjJe",
+   "cap": 22,
+   "player": "white",
+   "playerId": "r3jv5ek06x",
+   "roblox": "akirikou3",
+   "note": ""
+  },
+  {
+   "id": "xq5e5mawx",
+   "ts": "2026-11-28T18:06:00.000Z",
+   "type": "signed",
+   "team": "Borussia Dortmund",
+   "teamId": "miqYlLEjJe",
+   "cap": 21,
+   "player": "sumtemplze",
+   "playerId": "rqaj99nfbl",
+   "roblox": "",
+   "note": ""
+  },
+  {
+   "id": "x0kb5xugq",
+   "ts": "2026-11-28T18:06:00.000Z",
+   "type": "signed",
+   "team": "AC Milan",
+   "teamId": "W5UWC79tOv",
+   "cap": 18,
+   "player": "cross",
+   "playerId": "8k3aGWZyZZ",
+   "roblox": "Faith_born",
+   "note": ""
+  },
+  {
+   "id": "xzvafwyi2",
+   "ts": "2026-11-28T16:41:00.000Z",
+   "type": "signed",
+   "team": "Inter Milan",
+   "teamId": "S2oi42eoZB",
+   "cap": 23,
+   "player": "cabao",
+   "playerId": "",
+   "roblox": "cabaofofaokawaizao",
+   "note": ""
+  },
+  {
+   "id": "xg870h5sn",
+   "ts": "2026-11-28T16:00:00.000Z",
+   "type": "released",
+   "team": "Inter Milan",
+   "teamId": "S2oi42eoZB",
+   "cap": 21,
+   "player": "ozzyozalt9",
+   "playerId": "",
+   "roblox": "",
+   "note": ""
+  },
+  {
+   "id": "xjq25xyno",
+   "ts": "2026-11-28T16:00:00.000Z",
+   "type": "signed",
+   "team": "Inter Milan",
+   "teamId": "S2oi42eoZB",
+   "cap": 22,
+   "player": "kenarkiqy",
+   "playerId": "rrfbt5x544",
+   "roblox": "kenarki30",
+   "note": ""
+  },
+  {
+   "id": "xuumrj016",
+   "ts": "2026-11-28T12:46:00.000Z",
+   "type": "released",
+   "team": "Borussia Dortmund",
+   "teamId": "miqYlLEjJe",
+   "cap": 20,
+   "player": "kenichizerr",
+   "playerId": "",
+   "roblox": "",
+   "note": ""
+  },
+  {
+   "id": "x4a430bxa",
+   "ts": "2026-11-27T19:22:00.000Z",
+   "type": "signed",
+   "team": "Chelsea",
+   "teamId": "YxCiDrNTnK",
+   "cap": 20,
+   "player": "alguemlegal123",
+   "playerId": "racaxm0wqu",
+   "roblox": "",
+   "note": ""
+  },
+  {
+   "id": "xnuytwsij",
+   "ts": "2026-11-27T13:11:00.000Z",
+   "type": "released",
+   "team": "Borussia Dortmund",
+   "teamId": "miqYlLEjJe",
+   "cap": 22,
+   "player": "kenarkiqy",
+   "playerId": "rrfbt5x544",
+   "roblox": "kenarki30",
+   "note": ""
+  },
+  {
+   "id": "x9ttnmrjp",
+   "ts": "2026-11-26T02:39:00.000Z",
+   "type": "signed",
+   "team": "AC Milan",
+   "teamId": "W5UWC79tOv",
+   "cap": 17,
+   "player": "Northpole",
+   "playerId": "eg9_EtqdBX",
+   "roblox": "V4LNW",
+   "note": ""
+  },
+  {
+   "id": "xow0x2qrw",
+   "ts": "2026-11-25T18:33:00.000Z",
+   "type": "released",
+   "team": "Borussia Dortmund",
+   "teamId": "miqYlLEjJe",
+   "cap": 22,
+   "player": "lol20001982",
+   "playerId": "",
+   "roblox": "",
+   "note": ""
+  },
+  {
+   "id": "xrslbov7h",
+   "ts": "2026-11-25T18:33:00.000Z",
+   "type": "signed",
+   "team": "Borussia Dortmund",
+   "teamId": "miqYlLEjJe",
+   "cap": 23,
+   "player": "shidokzh",
+   "playerId": "rz0e820q7m",
+   "roblox": "",
+   "note": ""
+  },
+  {
+   "id": "x3gjw6xr9",
+   "ts": "2026-11-24T21:13:00.000Z",
+   "type": "signed",
+   "team": "Real Madrid",
+   "teamId": "dAU7f_xfOl",
+   "cap": 20,
+   "player": "neco",
+   "playerId": "C2s9WDxoNt",
+   "roblox": "2owua",
+   "note": ""
+  },
+  {
+   "id": "x236dlv0t",
+   "ts": "2026-11-24T21:13:00.000Z",
+   "type": "signed",
+   "team": "Real Madrid",
+   "teamId": "dAU7f_xfOl",
+   "cap": 21,
+   "player": "red1zk",
+   "playerId": "S6LPbLY7yR",
+   "roblox": "Red_RobloxTeOdio",
+   "note": ""
+  },
+  {
+   "id": "xi8bsl77k",
+   "ts": "2026-11-24T21:12:00.000Z",
+   "type": "demand",
+   "team": "Barcelona",
+   "teamId": "uNpSd3gzM3",
+   "cap": null,
+   "player": "neco",
+   "playerId": "C2s9WDxoNt",
+   "roblox": "2owua",
+   "note": ""
+  },
+  {
+   "id": "x8q66xxs9",
+   "ts": "2026-11-24T21:01:00.000Z",
+   "type": "demand",
+   "team": "Manchester United",
+   "teamId": "rg78sKrXt7",
+   "cap": null,
+   "player": "𝚉painofshame",
+   "playerId": "",
+   "roblox": "",
+   "note": ""
+  },
+  {
+   "id": "xo2a3k5tr",
+   "ts": "2026-11-24T19:29:00.000Z",
+   "type": "signed",
+   "team": "Borussia Dortmund",
+   "teamId": "miqYlLEjJe",
+   "cap": 23,
+   "player": "kArALaLL",
+   "playerId": "r808x11f35",
+   "roblox": "iumeirah",
+   "note": ""
+  },
+  {
+   "id": "x4hhbw8lr",
+   "ts": "2026-11-24T19:28:00.000Z",
+   "type": "demand",
+   "team": "Real Madrid",
+   "teamId": "dAU7f_xfOl",
+   "cap": null,
+   "player": "kArALaLL",
+   "playerId": "r808x11f35",
+   "roblox": "iumeirah",
+   "note": ""
+  },
+  {
+   "id": "xn1ec79zn",
+   "ts": "2026-11-24T18:58:00.000Z",
+   "type": "signed",
+   "team": "Chelsea",
+   "teamId": "YxCiDrNTnK",
+   "cap": 19,
+   "player": "Inestrie",
+   "playerId": "M_s2hgKv5j",
+   "roblox": "",
+   "note": ""
+  },
+  {
+   "id": "xlhf93jfv",
+   "ts": "2026-11-24T18:58:00.000Z",
+   "type": "released",
+   "team": "Barcelona",
+   "teamId": "uNpSd3gzM3",
+   "cap": 21,
+   "player": "recex1",
+   "playerId": "",
+   "roblox": "",
+   "note": ""
+  },
+  {
+   "id": "xritaw84k",
+   "ts": "2026-11-24T18:58:00.000Z",
+   "type": "signed",
+   "team": "Barcelona",
+   "teamId": "uNpSd3gzM3",
+   "cap": 22,
+   "player": "Ryo",
+   "playerId": "_0YUxpORwn",
+   "roblox": "koichikunuwubaaka",
+   "note": ""
+  },
+  {
+   "id": "xx4fz5fca",
+   "ts": "2026-11-24T18:55:00.000Z",
+   "type": "demand",
+   "team": "Borussia Dortmund",
+   "teamId": "miqYlLEjJe",
+   "cap": null,
+   "player": "Ryo",
+   "playerId": "_0YUxpORwn",
+   "roblox": "koichikunuwubaaka",
+   "note": ""
+  },
+  {
+   "id": "x0mqxpp1g",
+   "ts": "2026-11-24T18:46:00.000Z",
+   "type": "signed",
+   "team": "Borussia Dortmund",
+   "teamId": "miqYlLEjJe",
+   "cap": 23,
+   "player": "Vexintii",
+   "playerId": "IYewPqzDTr",
+   "roblox": "",
+   "note": ""
+  },
+  {
+   "id": "xgbolkfae",
+   "ts": "2026-11-24T18:46:00.000Z",
+   "type": "signed",
+   "team": "Chelsea",
+   "teamId": "YxCiDrNTnK",
+   "cap": 18,
+   "player": "yopu",
+   "playerId": "TtgyDg9cM-",
+   "roblox": "Y0PU",
+   "note": ""
+  },
+  {
+   "id": "xut5d3s6l",
+   "ts": "2026-11-23T23:43:00.000Z",
+   "type": "released",
+   "team": "Real Madrid",
+   "teamId": "dAU7f_xfOl",
+   "cap": 22,
+   "player": "Vexintii",
+   "playerId": "IYewPqzDTr",
+   "roblox": "",
+   "note": ""
+  },
+  {
+   "id": "xk97nrqxz",
+   "ts": "2026-11-23T22:39:00.000Z",
+   "type": "signed",
+   "team": "Real Madrid",
+   "teamId": "dAU7f_xfOl",
+   "cap": 23,
+   "player": "Kachuga",
+   "playerId": "FBfDyJSa4w",
+   "roblox": "gabrieltong31",
+   "note": ""
+  },
+  {
+   "id": "xf7a42jr8",
+   "ts": "2026-11-23T19:01:00.000Z",
+   "type": "demand",
+   "team": "Paris Saint-Germain",
+   "teamId": "6pK8hsoDHS",
+   "cap": null,
+   "player": "yum",
+   "playerId": "HIdzjfw2UE",
+   "roblox": "inviu3",
+   "note": ""
+  },
+  {
+   "id": "xot4xss8d",
+   "ts": "2026-11-23T03:41:00.000Z",
+   "type": "demand",
+   "team": "Paris Saint-Germain",
+   "teamId": "6pK8hsoDHS",
+   "cap": null,
+   "player": "Matiks",
+   "playerId": "KPCABetcsF",
+   "roblox": "its_matik",
+   "note": ""
+  },
+  {
+   "id": "xn8b3ulhc",
+   "ts": "2026-11-22T21:03:00.000Z",
+   "type": "demand",
+   "team": "Borussia Dortmund",
+   "teamId": "miqYlLEjJe",
+   "cap": null,
+   "player": "Honour",
+   "playerId": "cAvzZhZe_J",
+   "roblox": "9cdsg",
+   "note": ""
+  },
+  {
+   "id": "xgktxj9u0",
+   "ts": "2026-11-22T19:56:00.000Z",
+   "type": "demand",
+   "team": "Real Madrid",
+   "teamId": "dAU7f_xfOl",
+   "cap": null,
+   "player": "Honour",
+   "playerId": "cAvzZhZe_J",
+   "roblox": "9cdsg",
+   "note": ""
+  },
+  {
+   "id": "x5piod8ar",
+   "ts": "2026-11-22T19:35:00.000Z",
+   "type": "demand",
+   "team": "Real Madrid",
+   "teamId": "dAU7f_xfOl",
+   "cap": null,
+   "player": "Matiks",
+   "playerId": "KPCABetcsF",
+   "roblox": "its_matik",
+   "note": ""
+  },
+  {
+   "id": "xzbrr8j5k",
+   "ts": "2026-11-22T19:03:00.000Z",
+   "type": "demand",
+   "team": "Chelsea",
+   "teamId": "YxCiDrNTnK",
+   "cap": null,
+   "player": "WhoAreYou",
+   "playerId": "Z955zLfMwj",
+   "roblox": "hiyourese",
+   "note": ""
+  },
+  {
+   "id": "x31fk8z3z",
+   "ts": "2026-11-21T23:17:00.000Z",
+   "type": "demand",
+   "team": "Real Madrid",
+   "teamId": "dAU7f_xfOl",
+   "cap": null,
+   "player": "Jav",
+   "playerId": "cvB4G87m3z",
+   "roblox": "BH_jav",
+   "note": ""
+  },
+  {
+   "id": "xo0cmvk79",
+   "ts": "2026-11-15T19:40:00.000Z",
+   "type": "demand",
+   "team": "AC Milan",
+   "teamId": "W5UWC79tOv",
+   "cap": null,
+   "player": "⃟9s58",
+   "playerId": "",
+   "roblox": "",
+   "note": ""
+  },
+  {
+   "id": "xt33lo5h3",
+   "ts": "2026-11-15T19:37:00.000Z",
+   "type": "demand",
+   "team": "Paris Saint-Germain",
+   "teamId": "6pK8hsoDHS",
+   "cap": null,
+   "player": "Rarikenaki__99",
+   "playerId": "",
+   "roblox": "",
+   "note": ""
+  },
+  {
+   "id": "x9dfdtd2c",
+   "ts": "2026-11-15T19:18:00.000Z",
+   "type": "demand",
+   "team": "Borussia Dortmund",
+   "teamId": "miqYlLEjJe",
+   "cap": null,
+   "player": "ZIUTEK",
+   "playerId": "d7U2UPWdW_",
+   "roblox": "zygzusiek",
+   "note": ""
+  },
+  {
+   "id": "xyl1pebt0",
+   "ts": "2026-11-15T18:21:00.000Z",
+   "type": "demand",
+   "team": "Barcelona",
+   "teamId": "uNpSd3gzM3",
+   "cap": null,
+   "player": "ttnear",
+   "playerId": "r952ooof2q",
+   "roblox": "near12000",
+   "note": ""
+  },
+  {
+   "id": "x9uxcle3c",
+   "ts": "2026-11-15T17:54:00.000Z",
+   "type": "demand",
+   "team": "Paris Saint-Germain",
+   "teamId": "6pK8hsoDHS",
+   "cap": null,
+   "player": "Lolet",
+   "playerId": "1ZRN2SZ6sf",
+   "roblox": "Lolet_SmallSausage",
+   "note": ""
+  },
+  {
+   "id": "xth3ii139",
+   "ts": "2026-11-15T14:20:00.000Z",
+   "type": "demand",
+   "team": "Borussia Dortmund",
+   "teamId": "miqYlLEjJe",
+   "cap": null,
+   "player": "KR_Snowy",
+   "playerId": "orEv6D9tHB",
+   "roblox": "Snxwyloafa",
+   "note": ""
+  },
+  {
+   "id": "xejp9igc3",
+   "ts": "2026-11-14T14:58:00.000Z",
+   "type": "demand",
+   "team": "Real Madrid",
+   "teamId": "dAU7f_xfOl",
+   "cap": null,
+   "player": "summrsbiggestglazerkireikireikirei",
+   "playerId": "r5pwgdn48l",
+   "roblox": "",
+   "note": ""
+  },
+  {
+   "id": "xw5rz6wct",
+   "ts": "2026-11-14T12:05:00.000Z",
+   "type": "demand",
+   "team": "Inter Milan",
+   "teamId": "S2oi42eoZB",
+   "cap": null,
+   "player": "Indribo",
+   "playerId": "rzgksvq18l",
+   "roblox": "",
+   "note": ""
+  },
+  {
+   "id": "xi1xhwfxu",
+   "ts": "2026-11-13T13:46:00.000Z",
+   "type": "demand",
+   "team": "Borussia Dortmund",
+   "teamId": "miqYlLEjJe",
+   "cap": null,
+   "player": "diegovot",
+   "playerId": "m8oFuuRs1t",
+   "roblox": "kendalhome1",
+   "note": ""
+  },
+  {
+   "id": "xaa9da3ya",
+   "ts": "2026-11-12T12:05:00.000Z",
+   "type": "demand",
+   "team": "Barcelona",
+   "teamId": "uNpSd3gzM3",
+   "cap": null,
+   "player": "thekinghbe",
+   "playerId": "",
+   "roblox": "",
+   "note": ""
+  },
+  {
+   "id": "xoavfrvqe",
+   "ts": "2026-11-11T16:32:00.000Z",
+   "type": "demand",
+   "team": "Manchester United",
+   "teamId": "rg78sKrXt7",
+   "cap": null,
+   "player": "GutiOwnsMe",
+   "playerId": "ptgBXOXFL9",
+   "roblox": "tearsfulldream",
+   "note": ""
+  },
+  {
+   "id": "xnmlegwke",
+   "ts": "2026-11-11T16:08:00.000Z",
+   "type": "demand",
+   "team": "Chelsea",
+   "teamId": "YxCiDrNTnK",
+   "cap": null,
+   "player": "Domates",
+   "playerId": "8BF38BOHZ-",
+   "roblox": "kaya4513",
+   "note": ""
+  },
+  {
+   "id": "xpxti835c",
+   "ts": "2026-11-11T15:33:00.000Z",
+   "type": "demand",
+   "team": "Manchester United",
+   "teamId": "rg78sKrXt7",
+   "cap": null,
+   "player": "Rarikenaki__99",
+   "playerId": "",
+   "roblox": "",
+   "note": ""
+  },
+  {
+   "id": "xpx1xfcly",
+   "ts": "2026-11-10T19:33:00.000Z",
+   "type": "demand",
+   "team": "Manchester United",
+   "teamId": "rg78sKrXt7",
+   "cap": null,
+   "player": "Xques",
+   "playerId": "7p4gi7MR_y",
+   "roblox": "YunaRikka1",
+   "note": ""
+  },
+  {
+   "id": "x65glgap0",
+   "ts": "2026-11-10T18:36:00.000Z",
+   "type": "demand",
+   "team": "Manchester United",
+   "teamId": "rg78sKrXt7",
+   "cap": null,
+   "player": "NEW_ARES",
+   "playerId": "_tyn0vi2QJ",
+   "roblox": "mehmetefeee2022",
+   "note": ""
+  },
+  {
+   "id": "xby7a79ph",
+   "ts": "2026-11-10T13:16:00.000Z",
+   "type": "demand",
+   "team": "Manchester United",
+   "teamId": "rg78sKrXt7",
+   "cap": null,
+   "player": "lord",
+   "playerId": "B9Kzz94Exo",
+   "roblox": "ManhuntRockLee",
+   "note": ""
+  },
+  {
+   "id": "xtbbzjhbo",
+   "ts": "2026-11-09T20:12:00.000Z",
+   "type": "demand",
+   "team": "Real Madrid",
+   "teamId": "dAU7f_xfOl",
+   "cap": null,
+   "player": "Indribo",
+   "playerId": "rzgksvq18l",
+   "roblox": "",
+   "note": ""
+  },
+  {
+   "id": "xbu5sqeqw",
+   "ts": "2026-11-09T19:28:00.000Z",
+   "type": "demand",
+   "team": "Inter Milan",
+   "teamId": "S2oi42eoZB",
+   "cap": null,
+   "player": "Slender",
+   "playerId": "NIIOsdRgok",
+   "roblox": "superslender000s",
+   "note": ""
+  },
+  {
+   "id": "x524oqlwq",
+   "ts": "2026-11-09T18:32:00.000Z",
+   "type": "demand",
+   "team": "Inter Milan",
+   "teamId": "S2oi42eoZB",
+   "cap": null,
+   "player": "jvsplexx",
+   "playerId": "p9eTPxB9PI",
+   "roblox": "sllvrnn",
+   "note": ""
+  },
+  {
+   "id": "xgjskdevg",
+   "ts": "2026-11-08T18:44:00.000Z",
+   "type": "demand",
+   "team": "Inter Milan",
+   "teamId": "S2oi42eoZB",
+   "cap": null,
+   "player": "sousa.sousa87",
+   "playerId": "",
+   "roblox": "",
+   "note": ""
+  },
+  {
+   "id": "xuojvjes3",
+   "ts": "2026-11-08T17:06:00.000Z",
+   "type": "demand",
+   "team": "Paris Saint-Germain",
+   "teamId": "6pK8hsoDHS",
+   "cap": null,
+   "player": "sousa.sousa87",
+   "playerId": "",
+   "roblox": "",
+   "note": ""
+  },
+  {
+   "id": "xrminvfmp",
+   "ts": "2026-11-08T17:06:00.000Z",
+   "type": "demand",
+   "team": "Paris Saint-Germain",
+   "teamId": "6pK8hsoDHS",
+   "cap": null,
+   "player": "tekky",
+   "playerId": "mprP83LP3x",
+   "roblox": "10kingfromsea3",
+   "note": ""
+  },
+  {
+   "id": "xu9iw4syl",
+   "ts": "2026-11-07T19:49:00.000Z",
+   "type": "demand",
+   "team": "Paris Saint-Germain",
+   "teamId": "6pK8hsoDHS",
+   "cap": null,
+   "player": "Rarikenaki__99",
+   "playerId": "",
+   "roblox": "",
+   "note": ""
+  },
+  {
+   "id": "xwffzwzt7",
+   "ts": "2026-11-07T08:37:00.000Z",
+   "type": "demand",
+   "team": "Chelsea",
+   "teamId": "YxCiDrNTnK",
+   "cap": null,
+   "player": "ZIUTEK",
+   "playerId": "d7U2UPWdW_",
+   "roblox": "zygzusiek",
+   "note": ""
+  },
+  {
+   "id": "xjdpqp28b",
+   "ts": "2026-11-07T06:14:00.000Z",
+   "type": "demand",
+   "team": "Real Madrid",
+   "teamId": "dAU7f_xfOl",
+   "cap": null,
+   "player": "ztannhauseeer",
+   "playerId": "",
+   "roblox": "",
+   "note": ""
+  },
+  {
+   "id": "xa9onl3go",
+   "ts": "2026-11-06T20:38:00.000Z",
+   "type": "demand",
+   "team": "Real Madrid",
+   "teamId": "dAU7f_xfOl",
+   "cap": null,
+   "player": "Seeyun",
+   "playerId": "rph7ukgm7o",
+   "roblox": "09988676",
+   "note": ""
+  },
+  {
+   "id": "xvpegans5",
+   "ts": "2026-11-05T21:00:00.000Z",
+   "type": "demand",
+   "team": "Borussia Dortmund",
+   "teamId": "miqYlLEjJe",
+   "cap": null,
+   "player": "Scrypted",
+   "playerId": "",
+   "roblox": "ScryptedSaints",
+   "note": ""
+  },
+  {
+   "id": "xmopzsp1n",
+   "ts": "2026-11-03T15:47:00.000Z",
+   "type": "demand",
+   "team": "Inter Milan",
+   "teamId": "S2oi42eoZB",
+   "cap": null,
+   "player": "Vorvos",
+   "playerId": "r4h0p8ka44",
+   "roblox": "",
+   "note": ""
+  },
+  {
+   "id": "x4wz8whzi",
+   "ts": "2026-11-02T16:36:00.000Z",
+   "type": "demand",
+   "team": "Borussia Dortmund",
+   "teamId": "miqYlLEjJe",
+   "cap": null,
+   "player": "xeerien",
+   "playerId": "ufifVQXebg",
+   "roblox": "",
+   "note": ""
+  },
+  {
+   "id": "xcgnssooi",
+   "ts": "2026-11-01T20:04:00.000Z",
+   "type": "demand",
+   "team": "Barcelona",
+   "teamId": "uNpSd3gzM3",
+   "cap": null,
+   "player": "KR_Snowy",
+   "playerId": "orEv6D9tHB",
+   "roblox": "Snxwyloafa",
+   "note": ""
+  },
+  {
+   "id": "xg6in0n2z",
+   "ts": "2026-11-01T18:56:00.000Z",
+   "type": "demand",
+   "team": "Real Madrid",
+   "teamId": "dAU7f_xfOl",
+   "cap": null,
+   "player": "kArALaLL",
+   "playerId": "r808x11f35",
+   "roblox": "iumeirah",
+   "note": ""
+  },
+  {
+   "id": "xsjkpm4px",
+   "ts": "2026-10-31T22:44:00.000Z",
+   "type": "demand",
+   "team": "Inter Milan",
+   "teamId": "S2oi42eoZB",
+   "cap": null,
+   "player": "ryze0361",
+   "playerId": "",
+   "roblox": "",
+   "note": ""
+  },
+  {
+   "id": "x2yixj29z",
+   "ts": "2026-10-31T18:23:00.000Z",
+   "type": "demand",
+   "team": "Borussia Dortmund",
+   "teamId": "miqYlLEjJe",
+   "cap": null,
+   "player": "jvsplexx",
+   "playerId": "p9eTPxB9PI",
+   "roblox": "sllvrnn",
+   "note": ""
+  },
+  {
+   "id": "x8brnlih9",
+   "ts": "2026-10-31T11:28:00.000Z",
+   "type": "demand",
+   "team": "Inter Milan",
+   "teamId": "S2oi42eoZB",
+   "cap": null,
+   "player": "jvsplexx",
+   "playerId": "p9eTPxB9PI",
+   "roblox": "sllvrnn",
+   "note": ""
+  },
+  {
+   "id": "x7yubfr3a",
+   "ts": "2026-10-28T20:04:00.000Z",
+   "type": "demand",
+   "team": "Paris Saint-Germain",
+   "teamId": "6pK8hsoDHS",
+   "cap": null,
+   "player": "Invo",
+   "playerId": "",
+   "roblox": "Innnvictus",
+   "note": ""
+  },
+  {
+   "id": "x30q1klt1",
+   "ts": "2026-10-26T09:14:00.000Z",
+   "type": "demand",
+   "team": "Borussia Dortmund",
+   "teamId": "miqYlLEjJe",
+   "cap": null,
+   "player": "jvsplexx",
+   "playerId": "p9eTPxB9PI",
+   "roblox": "sllvrnn",
+   "note": ""
+  },
+  {
+   "id": "xxm7uj0va",
+   "ts": "2026-10-26T08:51:00.000Z",
+   "type": "demand",
+   "team": "Paris Saint-Germain",
+   "teamId": "6pK8hsoDHS",
+   "cap": null,
+   "player": "Lolet",
+   "playerId": "1ZRN2SZ6sf",
+   "roblox": "Lolet_SmallSausage",
+   "note": ""
+  },
+  {
+   "id": "xs310tpki",
+   "ts": "2026-10-25T22:44:00.000Z",
+   "type": "demand",
+   "team": "Inter Milan",
+   "teamId": "S2oi42eoZB",
+   "cap": null,
+   "player": "jvsplexx",
+   "playerId": "p9eTPxB9PI",
+   "roblox": "sllvrnn",
+   "note": ""
+  },
+  {
+   "id": "xqvn3np6n",
+   "ts": "2026-10-25T21:29:00.000Z",
+   "type": "demand",
+   "team": "Inter Milan",
+   "teamId": "S2oi42eoZB",
+   "cap": null,
+   "player": "tekky",
+   "playerId": "mprP83LP3x",
+   "roblox": "10kingfromsea3",
+   "note": ""
+  },
+  {
+   "id": "xljh3j6mm",
+   "ts": "2026-10-25T21:19:00.000Z",
+   "type": "demand",
+   "team": "Paris Saint-Germain",
+   "teamId": "6pK8hsoDHS",
+   "cap": null,
+   "player": "tekky",
+   "playerId": "mprP83LP3x",
+   "roblox": "10kingfromsea3",
+   "note": ""
+  }
+ ]
 }
