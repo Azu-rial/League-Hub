@@ -263,7 +263,7 @@
   },
   {
    "id": "7nh5fAupp0",
-   "name": "unknown-user (AC Milan)",
+   "name": "9s58",
    "discordId": "",
    "roblox": "",
    "teamId": "",
@@ -1857,9 +1857,9 @@
   },
   {
    "id": "cAvzZhZe_J",
-   "name": "Honour",
+   "name": "Koezy",
    "discordId": "",
-   "roblox": "9cdsg",
+   "roblox": "lunariiddd",
    "teamId": "W5UWC79tOv",
    "position": "GK",
    "number": "",
@@ -3928,6 +3928,24 @@
    },
    "active": true,
    "createdAt": "2026-11-30T04:05:00+08:00"
+  },
+  {
+   "id": "kl8dkhcuj",
+   "name": "Kroos",
+   "discordId": "",
+   "roblox": "Goldnuxx",
+   "teamId": "6pK8hsoDHS",
+   "position": "",
+   "number": "",
+   "base": {
+    "goals": 0,
+    "assists": 0,
+    "cleanSheets": 0,
+    "tackles": 0,
+    "saves": 0
+   },
+   "active": true,
+   "createdAt": "2026-12-01T10:59:50.030Z"
   }
  ],
  "matches": [
@@ -5383,12 +5401,44 @@
    "resultPublishedAt": "2026-11-29T18:00:00.000Z",
    "stats": [
     {
+     "playerId": "IYewPqzDTr",
+     "goals": 0,
+     "assists": 6,
+     "cleanSheets": 0,
+     "tackles": 11,
+     "saves": 0
+    },
+    {
+     "playerId": "HIdzjfw2UE",
+     "goals": 0,
+     "assists": 0,
+     "cleanSheets": 0,
+     "tackles": 1,
+     "saves": 0
+    },
+    {
+     "playerId": "kl8dkhcuj",
+     "goals": 0,
+     "assists": 0,
+     "cleanSheets": 0,
+     "tackles": 9,
+     "saves": 0
+    },
+    {
      "playerId": "rtcvej04be",
      "goals": 0,
      "assists": 0,
      "cleanSheets": 0,
      "tackles": 0,
-     "saves": 29
+     "saves": 26
+    },
+    {
+     "playerId": "m8oFuuRs1t",
+     "goals": 0,
+     "assists": 0,
+     "cleanSheets": 0,
+     "tackles": 0,
+     "saves": 10
     }
    ]
   },
@@ -5404,7 +5454,49 @@
    "homeScore": 14,
    "awayScore": 11,
    "notes": "Referee: Sphyxaa | Result by: Rain",
-   "resultPublishedAt": "2026-11-29T20:15:00.000Z"
+   "resultPublishedAt": "2026-11-29T20:15:00.000Z",
+   "stats": [
+    {
+     "playerId": "dZ7-9clv9w",
+     "goals": 7,
+     "assists": 0,
+     "cleanSheets": 0,
+     "tackles": 0,
+     "saves": 0
+    },
+    {
+     "playerId": "8BF38BOHZ-",
+     "goals": 5,
+     "assists": 4,
+     "cleanSheets": 0,
+     "tackles": 0,
+     "saves": 0
+    },
+    {
+     "playerId": "_tyn0vi2QJ",
+     "goals": 8,
+     "assists": 1,
+     "cleanSheets": 0,
+     "tackles": 3,
+     "saves": 0
+    },
+    {
+     "playerId": "_0mUIPZYQA",
+     "goals": 0,
+     "assists": 0,
+     "cleanSheets": 0,
+     "tackles": 2,
+     "saves": 0
+    },
+    {
+     "playerId": "cAvzZhZe_J",
+     "goals": 0,
+     "assists": 0,
+     "cleanSheets": 0,
+     "tackles": 0,
+     "saves": 17
+    }
+   ]
   },
   {
    "id": "gw43id8nl9",
@@ -5535,18 +5627,6 @@
    "author": "League Staff"
   },
   {
-   "id": "t7W34gPzbg",
-   "slug": "gameweek3playerandteamoftheweekcomingsoo-7KjEI",
-   "title": "Gameweek 3: Player and Team of the Week coming soon",
-   "excerpt": "The Gameweek 3 awards are on the way. Here are the performances getting everyone talking.",
-   "body": "The Player of the Week and Team of the Week for Gameweek 3 are on the way. While we wait, here are the performances everyone is talking about:\n\nWinny (Chelsea): 7 goals, 2 assists and 4 tackles in the 12-11 win over Barcelona, and man of the match\nq7q (Borussia Dortmund): 8 goals and 2 assists in the 19-8 win over Manchester United, and man of the match\nJav (Paris Saint-Germain): 6 goals and 2 assists in the 12-6 win over Inter Milan, and man of the match\nwyrez (Barcelona): 7 goals and 4 assists in a narrow defeat to Chelsea\nawex (Chelsea): 17 saves in goal\n\nWho takes the award? Stay tuned.",
-   "imageUrl": "",
-   "category": "Awards",
-   "published": true,
-   "publishedAt": "2026-11-29T09:00:00+08:00",
-   "author": "League Staff"
-  },
-  {
    "id": "n11pdld0t",
    "slug": "rubis-heroics-piy0lny1",
    "title": "UCL Exclusive: Rubi's heroics secure Dortmund a dramatic victory",
@@ -5581,6 +5661,30 @@
    "imageUrl": "",
    "excerpt": "Real Madrid v Chelsea, AC Milan v PSG, Barcelona v Man United and Dortmund v Inter.",
    "body": "Real Madrid vs Chelsea\nAC Milan vs Paris Saint-Germain\nBarcelona vs Manchester United\nBorussia Dortmund vs Inter Milan\n\nManagers and assistant managers must agree a time by 4 December at 11:00 PM."
+  },
+  {
+   "id": "nf4whwne6",
+   "slug": "potw-gw3-winny-bja3kbdi",
+   "title": "Player of the Week, Gameweek 3: Winny",
+   "category": "Awards",
+   "published": true,
+   "publishedAt": "2026-11-30T07:12:00+08:00",
+   "author": "League Staff",
+   "imageUrl": "/img/potw-winny.jpg",
+   "excerpt": "Chelsea's Winny is crowned Player of the Week after 7 goals, 2 assists and 4 tackles against Barcelona.",
+   "body": "After an amazing Gameweek 3, Winny has been recognised and been outstanding.\n\nWinny CROWNED PLAYER OF THE WEEK! After an outstanding performance against Barcelona, Chelsea's Winny has officially earned the POTW title!\n\nIn a thrilling 12-11 victory over Barcelona, Winny proved exactly why he deserves this recognition. Recording an incredible 7 GOALS, 2 ASSISTS and 4 TACKLES, alongside earning Man of the Match, he was one of the biggest reasons behind Chelsea's victory.\n\nWhat made Winny's performance even more impressive was his overall contribution to the game. His exceptional playmaking, outstanding dribbling and ability to create attacking opportunities constantly caused problems for Barcelona's defence.\n\nWinny wasn't just finishing attacks; he was often the player starting them, controlling the tempo and creating chances for his teammates. His involvement across the pitch made him a constant threat throughout the match.\n\nWith goals, assists, defensive contributions and brilliant individual quality, Winny delivered a complete performance.\n\nCongratulations to Winny on becoming this week's PLAYER OF THE WEEK! A well-deserved recognition for an incredible display in Chelsea's victory!\n\nGFX credit: Vexintii"
+  },
+  {
+   "id": "nawiz9bk9",
+   "slug": "totw-gw4-k77pavb7",
+   "title": "Team of the Week, Gameweek 4",
+   "category": "Awards",
+   "published": true,
+   "publishedAt": "2026-12-01T05:39:00+08:00",
+   "author": "League Staff",
+   "imageUrl": "/img/totw-gw4.jpg",
+   "excerpt": "Inter Milan and Borussia Dortmund dominate the Gameweek 4 Team of the Week.",
+   "body": "After an amazing Gameweek 4, and an amazing show of skills by all players, these players stood out the most and proved why they are the best.\n\nCF: NEW_ARES (Inter Milan)\nRF: wyrez (Barcelona)\nLF: Domates (Inter Milan)\nCAM: Vexintii (Borussia Dortmund)\nCM: k4isermdrrrrrr (Borussia Dortmund)\nCM: q7q (Borussia Dortmund)\nRB: Cristophere Karambus (Inter Milan)\nCB: fico (Inter Milan)\nCB: yum (Chelsea)\nLB: Kroos (Paris Saint-Germain)\nGK: Rubii (Borussia Dortmund)\n\nGFX credit: Vexintii"
   }
  ],
  "settings": {
@@ -6438,9 +6542,9 @@
    "team": "AC Milan",
    "teamId": "W5UWC79tOv",
    "cap": null,
-   "player": "Honour",
+   "player": "Koezy",
    "playerId": "cAvzZhZe_J",
-   "roblox": "9cdsg",
+   "roblox": "lunariiddd",
    "note": ""
   },
   {
@@ -6450,9 +6554,9 @@
    "team": "Real Madrid",
    "teamId": "dAU7f_xfOl",
    "cap": null,
-   "player": "Honour",
+   "player": "Koezy",
    "playerId": "cAvzZhZe_J",
-   "roblox": "9cdsg",
+   "roblox": "lunariiddd",
    "note": ""
   },
   {
@@ -6462,9 +6566,9 @@
    "team": "Borussia Dortmund",
    "teamId": "miqYlLEjJe",
    "cap": null,
-   "player": "Honour",
+   "player": "Koezy",
    "playerId": "cAvzZhZe_J",
-   "roblox": "9cdsg",
+   "roblox": "lunariiddd",
    "note": ""
   },
   {
@@ -6474,9 +6578,9 @@
    "team": "Borussia Dortmund",
    "teamId": "miqYlLEjJe",
    "cap": 23,
-   "player": "Honour",
+   "player": "Koezy",
    "playerId": "cAvzZhZe_J",
-   "roblox": "9cdsg",
+   "roblox": "lunariiddd",
    "note": ""
   },
   {
@@ -6486,9 +6590,9 @@
    "team": "AC Milan",
    "teamId": "W5UWC79tOv",
    "cap": 19,
-   "player": "Honour",
+   "player": "Koezy",
    "playerId": "cAvzZhZe_J",
-   "roblox": "9cdsg",
+   "roblox": "lunariiddd",
    "note": ""
   },
   {
@@ -6834,9 +6938,9 @@
    "team": "Borussia Dortmund",
    "teamId": "miqYlLEjJe",
    "cap": null,
-   "player": "Honour",
+   "player": "Koezy",
    "playerId": "cAvzZhZe_J",
-   "roblox": "9cdsg",
+   "roblox": "lunariiddd",
    "note": ""
   },
   {
@@ -6846,9 +6950,9 @@
    "team": "Real Madrid",
    "teamId": "dAU7f_xfOl",
    "cap": null,
-   "player": "Honour",
+   "player": "Koezy",
    "playerId": "cAvzZhZe_J",
-   "roblox": "9cdsg",
+   "roblox": "lunariiddd",
    "note": ""
   },
   {
